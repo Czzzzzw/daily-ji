@@ -2,7 +2,9 @@
 import type { AppData, Habit, CheckIn, Mood, MoodConfig } from '@/types'
 import { formatDate, offsetDate, pad } from './date'
 
-export const STORAGE_KEY = 'strong_mood_data_v1'
+// v2: 旧版(v1)会自动预置演示数据写入本地存储。升级 key 让旧数据自动失效，
+// 保证首次打开是空数据。旧数据仍留在浏览器中，不主动删除，需要时可在控制台清理。
+export const STORAGE_KEY = 'strong_mood_data_v2'
 
 export const MOODS: MoodConfig[] = [
   { level: 5, name: '开心', emoji: '😊', color: '#FFB74D', soft: '#FFF3E0' },
