@@ -1,1 +1,17 @@
-aW1wb3J0IHsgZGVmaW5lQ29uZmlnIH0gZnJvbSAndml0ZScKaW1wb3J0IHZ1ZSBmcm9tICdAdml0ZWpzL3BsdWdpbi12dWUnCmltcG9ydCB7IGZpbGVVUkxUb1BhdGgsIFVSTCB9IGZyb20gJ25vZGU6dXJsJwoKLy8gR2l0SHViIFBhZ2VzIOmhueebrumhtemDqOe9suWcqCAvPHJlcG8+LyDlrZDot6/lvoTkuIvvvIxiYXNlIOS9v+eUqOebuOWvuei3r+W+hApleHBvcnQgZGVmYXVsdCBkZWZpbmVDb25maWcoewogIGJhc2U6ICcuLycsCiAgcGx1Z2luczogW3Z1ZSgpXSwKICByZXNvbHZlOiB7CiAgICBhbGlhczogewogICAgICAnQCc6IGZpbGVVUkxUb1BhdGgobmV3IFVSTCgnLi9zcmMnLCBpbXBvcnQubWV0YS51cmwpKQogICAgfQogIH0sCiAgYnVpbGQ6IHsKICAgIG91dERpcjogJ2Rpc3QnCiAgfQp9KQo=
+import { defineConfig } from 'vite'
+import vue from '@vitejs/plugin-vue'
+import { fileURLToPath, URL } from 'node:url'
+
+// GitHub Pages 项目页部署在 /<repo>/ 子路径下，base 使用相对路径
+export default defineConfig({
+  base: './',
+  plugins: [vue()],
+  resolve: {
+    alias: {
+      '@': fileURLToPath(new URL('./src', import.meta.url))
+    }
+  },
+  build: {
+    outDir: 'dist'
+  }
+})

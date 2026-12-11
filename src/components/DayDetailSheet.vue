@@ -1,1 +1,109 @@
-PHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCB7IGNvbXB1dGVkLCB3YXRjaCwgcmVmIH0gZnJvbSAndnVlJwppbXBvcnQgeyB1c2VEYXRhU3RvcmUgfSBmcm9tICdAL3N0b3Jlcy9kYXRhJwppbXBvcnQgeyBkYXRlSGVhZGluZywgZm9ybWF0RGF0ZSB9IGZyb20gJ0AvdXRpbHMvZGF0ZScKaW1wb3J0IEhhYml0SXRlbSBmcm9tICcuL0hhYml0SXRlbS52dWUnCmltcG9ydCBNb29kUGlja2VyIGZyb20gJy4vTW9vZFBpY2tlci52dWUnCgpjb25zdCBwcm9wcyA9IGRlZmluZVByb3BzPHsgc2hvdzogYm9vbGVhbjsgZGF0ZTogc3RyaW5nIH0+KCkKY29uc3QgZW1pdCA9IGRlZmluZUVtaXRzPHsgY2xvc2U6IFtdOyBjaGFuZ2VkOiBbXSB9PigpCgpjb25zdCBzdG9yZSA9IHVzZURhdGFTdG9yZSgpCmNvbnN0IG1vb2RMZXZlbCA9IHJlZigwKQpjb25zdCByZW1hcmsgPSByZWYoJycpCgpjb25zdCBjYW5FZGl0ID0gY29tcHV0ZWQoKCkgPT4gcHJvcHMuZGF0ZSA8PSBmb3JtYXREYXRlKG5ldyBEYXRlKCkpKQoKY29uc3QgaGFiaXRMaXN0ID0gY29tcHV0ZWQoKCkgPT4gc3RvcmUuaGFiaXRzLm1hcCgoaCkgPT4gewogIGNvbnN0IGNoZWNrZWQgPSBzdG9yZS5jaGVja2VkKGguaWQsIHByb3BzLmRhdGUpCiAgY29uc3Qgc3RyZWFrID0gc3RvcmUuc3RyZWFrKGguaWQpCiAgcmV0dXJuIHsKICAgIGhhYml0OiBoLAogICAgY2hlY2tlZCwKICAgIHN1YnRpdGxlOiBjaGVja2VkID8gKHN0cmVhayA+IDAgPyBg5bey6L+e57utICR7c3RyZWFrfSDlpKlgIDogJ+W3suWujOaIkCcpIDogJ+acquWujOaIkCcKICB9Cn0pKQoKd2F0Y2goKCkgPT4gW3Byb3BzLnNob3csIHByb3BzLmRhdGVdLCAoKSA9PiB7CiAgaWYgKHByb3BzLnNob3cgJiYgcHJvcHMuZGF0ZSkgewogICAgY29uc3QgbSA9IHN0b3JlLm1vb2RPZihwcm9wcy5kYXRlKQogICAgbW9vZExldmVsLnZhbHVlID0gbT8ubGV2ZWwgfHwgMAogICAgcmVtYXJrLnZhbHVlID0gbT8ucmVtYXJrIHx8ICcnCiAgfQp9LCB7IGltbWVkaWF0ZTogdHJ1ZSB9KQoKZnVuY3Rpb24gdG9nZ2xlKGhhYml0SWQ6IHN0cmluZykgewogIGlmICghY2FuRWRpdC52YWx1ZSkgcmV0dXJuCiAgc3RvcmUudG9nZ2xlQ2hlY2tJbihoYWJpdElkLCBwcm9wcy5kYXRlKQogIGVtaXQoJ2NoYW5nZWQnKQp9CgpmdW5jdGlvbiBvbk1vb2RDaGFuZ2UobGV2ZWw6IG51bWJlcikgewogIGlmICghY2FuRWRpdC52YWx1ZSkgcmV0dXJuCiAgbW9vZExldmVsLnZhbHVlID0gbGV2ZWwKICBpZiAobGV2ZWwgPT09IDApIHN0b3JlLnJlbW92ZU1vb2QocHJvcHMuZGF0ZSkKICBlbHNlIHN0b3JlLnNldE1vb2QocHJvcHMuZGF0ZSwgbGV2ZWwsIHJlbWFyay52YWx1ZSkKICBlbWl0KCdjaGFuZ2VkJykKfQoKZnVuY3Rpb24gb25SZW1hcmtDaGFuZ2UodmFsdWU6IHN0cmluZykgewogIHJlbWFyay52YWx1ZSA9IHZhbHVlCiAgaWYgKG1vb2RMZXZlbC52YWx1ZSA+IDAgJiYgY2FuRWRpdC52YWx1ZSkgc3RvcmUuc2V0TW9vZChwcm9wcy5kYXRlLCBtb29kTGV2ZWwudmFsdWUsIHZhbHVlKQogIGVtaXQoJ2NoYW5nZWQnKQp9Cjwvc2NyaXB0PgoKPHRlbXBsYXRlPgogIDxkaXYgdi1pZj0ic2hvdyIgY2xhc3M9Im1hc2siIEBjbGljay5zZWxmPSJlbWl0KCdjbG9zZScpIj4KICAgIDxkaXYgY2xhc3M9ImJvdHRvbS1zaGVldCI+CiAgICAgIDxkaXYgY2xhc3M9InNoZWV0LWhhbmRsZSI+PC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9InNoZWV0LWhlYWRlciI+CiAgICAgICAgPHNwYW4gY2xhc3M9InNoZWV0LXRpdGxlIj57eyBkYXRlSGVhZGluZyhkYXRlKSB9fTwvc3Bhbj4KICAgICAgICA8ZGl2IGNsYXNzPSJoZWFkZXItcmlnaHQiPgogICAgICAgICAgPHNwYW4gdi1pZj0iY2FuRWRpdCIgY2xhc3M9ImVkaXRhYmxlLXRhZyI+5Y+v6KGl5Y2hPC9zcGFuPgogICAgICAgICAgPGJ1dHRvbiBjbGFzcz0iY2xvc2UtYnRuIiBAY2xpY2s9ImVtaXQoJ2Nsb3NlJykiPsOXPC9idXR0b24+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJzaGVldC1ib2R5Ij4KICAgICAgICA8ZGl2IGNsYXNzPSJzaGVldC1zZWN0aW9uIj4KICAgICAgICAgIDxkaXYgY2xhc3M9InNlY3Rpb24tbGFiZWwiPuS5oOaDr+aJk+WNoTwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0iaGFiaXQtbGlzdCBjYXJkIj4KICAgICAgICAgICAgPEhhYml0SXRlbQogICAgICAgICAgICAgIHYtZm9yPSJpdGVtIGluIGhhYml0TGlzdCIgOmtleT0iaXRlbS5oYWJpdC5pZCIKICAgICAgICAgICAgICA6aGFiaXQ9Iml0ZW0uaGFiaXQiIDpjaGVja2VkPSJpdGVtLmNoZWNrZWQiIDpzdWJ0aXRsZT0iaXRlbS5zdWJ0aXRsZSIKICAgICAgICAgICAgICBAdG9nZ2xlPSJ0b2dnbGUoaXRlbS5oYWJpdC5pZCkiCiAgICAgICAgICAgIC8+CiAgICAgICAgICAgIDxkaXYgdi1pZj0iaGFiaXRMaXN0Lmxlbmd0aCA9PT0gMCIgY2xhc3M9Im5vLWhhYml0Ij7mmoLml6DkuaDmg688L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9InNoZWV0LXNlY3Rpb24iPgogICAgICAgICAgPGRpdiBjbGFzcz0ic2VjdGlvbi1sYWJlbCI+5b2T5pel5b+D5oOFPC9kaXY+CiAgICAgICAgICA8ZGl2IGNsYXNzPSJtb29kLWJveCBjYXJkIj4KICAgICAgICAgICAgPE1vb2RQaWNrZXIKICAgICAgICAgICAgICA6bW9kZWwtdmFsdWU9Im1vb2RMZXZlbCIgOnJlbWFyaz0icmVtYXJrIiA6ZWRpdGFibGU9ImNhbkVkaXQiCiAgICAgICAgICAgICAgcGxhY2Vob2xkZXI9IuW9k+aXpeWkh+azqO+8iOmAieWhq++8jOacgOWkmiAyMDAg5a2X77yJIgogICAgICAgICAgICAgIEB1cGRhdGU6bW9kZWwtdmFsdWU9Im9uTW9vZENoYW5nZSIKICAgICAgICAgICAgICBAdXBkYXRlOnJlbWFyaz0ib25SZW1hcmtDaGFuZ2UiCiAgICAgICAgICAgIC8+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJzaGVldC10aXAiPuWOhuWPsuihpeWNoeayoeacieaXtumXtOiMg+WbtOmZkOWItu+8m+WNleaXpeWQjOS4gOS5oOaDr+S7heWPr+aJk+WNoeS4gOasoeOAgjwvZGl2PgogICAgICA8L2Rpdj4KICAgIDwvZGl2PgogIDwvZGl2Pgo8L3RlbXBsYXRlPgoKPHN0eWxlIHNjb3BlZD4KLnNoZWV0LWhlYWRlciB7IGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBjZW50ZXI7IGp1c3RpZnktY29udGVudDogc3BhY2UtYmV0d2VlbjsgcGFkZGluZzogMTJweCAyMHB4IDEwcHg7IGJvcmRlci1ib3R0b206IDFweCBzb2xpZCB2YXIoLS1ib3JkZXIpOyB9Ci5zaGVldC10aXRsZSB7IGZvbnQtc2l6ZTogMTZweDsgZm9udC13ZWlnaHQ6IDcwMDsgY29sb3I6IHZhcigtLXRleHQtMSk7IH0KLmhlYWRlci1yaWdodCB7IGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBjZW50ZXI7IGdhcDogOHB4OyB9Ci5lZGl0YWJsZS10YWcgeyBmb250LXNpemU6IDExcHg7IGNvbG9yOiB2YXIoLS1wcmltYXJ5KTsgYmFja2dyb3VuZDogdmFyKC0tcHJpbWFyeS1zb2Z0KTsgcGFkZGluZzogMnB4IDhweDsgYm9yZGVyLXJhZGl1czogNnB4OyB9Ci5jbG9zZS1idG4geyB3aWR0aDogMjhweDsgaGVpZ2h0OiAyOHB4OyBib3JkZXItcmFkaXVzOiA1MCU7IGJvcmRlcjogbm9uZTsgYmFja2dyb3VuZDogdmFyKC0tYm9yZGVyKTsgY29sb3I6IHZhcigtLXRleHQtMyk7IGZvbnQtc2l6ZTogMThweDsgfQouc2hlZXQtYm9keSB7IHBhZGRpbmc6IDEycHggMjBweCAyNHB4OyBvdmVyZmxvdy15OiBhdXRvOyBtYXgtaGVpZ2h0OiA2NnZoOyB9Ci5zaGVldC1zZWN0aW9uIHsgbWFyZ2luLWJvdHRvbTogMTZweDsgfQouc2VjdGlvbi1sYWJlbCB7IGZvbnQtc2l6ZTogMTJweDsgY29sb3I6IHZhcigtLXRleHQtMyk7IG1hcmdpbi1ib3R0b206IDZweDsgfQouaGFiaXQtbGlzdCB7IHBhZGRpbmc6IDJweCAxNHB4OyB9Ci5uby1oYWJpdCB7IHRleHQtYWxpZ246IGNlbnRlcjsgY29sb3I6IHZhcigtLXRleHQtMyk7IHBhZGRpbmc6IDIwcHg7IGZvbnQtc2l6ZTogMTNweDsgfQoubW9vZC1ib3ggeyBwYWRkaW5nOiAxNHB4OyB9Ci5zaGVldC10aXAgeyBmb250LXNpemU6IDExcHg7IGNvbG9yOiB2YXIoLS10ZXh0LTMpOyBsaW5lLWhlaWdodDogMS42OyB9Cjwvc3R5bGU+Cg==
+<script setup lang="ts">
+import { computed, watch, ref } from 'vue'
+import { useDataStore } from '@/stores/data'
+import { dateHeading, formatDate } from '@/utils/date'
+import HabitItem from './HabitItem.vue'
+import MoodPicker from './MoodPicker.vue'
+
+const props = defineProps<{ show: boolean; date: string }>()
+const emit = defineEmits<{ close: []; changed: [] }>()
+
+const store = useDataStore()
+const moodLevel = ref(0)
+const remark = ref('')
+
+const canEdit = computed(() => props.date <= formatDate(new Date()))
+
+const habitList = computed(() => store.habits.map((h) => {
+  const checked = store.checked(h.id, props.date)
+  const streak = store.streak(h.id)
+  return {
+    habit: h,
+    checked,
+    subtitle: checked ? (streak > 0 ? `已连续 ${streak} 天` : '已完成') : '未完成'
+  }
+}))
+
+watch(() => [props.show, props.date], () => {
+  if (props.show && props.date) {
+    const m = store.moodOf(props.date)
+    moodLevel.value = m?.level || 0
+    remark.value = m?.remark || ''
+  }
+}, { immediate: true })
+
+function toggle(habitId: string) {
+  if (!canEdit.value) return
+  store.toggleCheckIn(habitId, props.date)
+  emit('changed')
+}
+
+function onMoodChange(level: number) {
+  if (!canEdit.value) return
+  moodLevel.value = level
+  if (level === 0) store.removeMood(props.date)
+  else store.setMood(props.date, level, remark.value)
+  emit('changed')
+}
+
+function onRemarkChange(value: string) {
+  remark.value = value
+  if (moodLevel.value > 0 && canEdit.value) store.setMood(props.date, moodLevel.value, value)
+  emit('changed')
+}
+</script>
+
+<template>
+  <div v-if="show" class="mask" @click.self="emit('close')">
+    <div class="bottom-sheet">
+      <div class="sheet-handle"></div>
+      <div class="sheet-header">
+        <span class="sheet-title">{{ dateHeading(date) }}</span>
+        <div class="header-right">
+          <span v-if="canEdit" class="editable-tag">可补卡</span>
+          <button class="close-btn" @click="emit('close')">×</button>
+        </div>
+      </div>
+      <div class="sheet-body">
+        <div class="sheet-section">
+          <div class="section-label">习惯打卡</div>
+          <div class="habit-list card">
+            <HabitItem
+              v-for="item in habitList" :key="item.habit.id"
+              :habit="item.habit" :checked="item.checked" :subtitle="item.subtitle"
+              @toggle="toggle(item.habit.id)"
+            />
+            <div v-if="habitList.length === 0" class="no-habit">暂无习惯</div>
+          </div>
+        </div>
+        <div class="sheet-section">
+          <div class="section-label">当日心情</div>
+          <div class="mood-box card">
+            <MoodPicker
+              :model-value="moodLevel" :remark="remark" :editable="canEdit"
+              placeholder="当日备注（选填，最多 200 字）"
+              @update:model-value="onMoodChange"
+              @update:remark="onRemarkChange"
+            />
+          </div>
+        </div>
+        <div class="sheet-tip">历史补卡没有时间范围限制；单日同一习惯仅可打卡一次。</div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+.sheet-header { display: flex; align-items: center; justify-content: space-between; padding: 12px 20px 10px; border-bottom: 1px solid var(--border); }
+.sheet-title { font-size: 16px; font-weight: 700; color: var(--text-1); }
+.header-right { display: flex; align-items: center; gap: 8px; }
+.editable-tag { font-size: 11px; color: var(--primary); background: var(--primary-soft); padding: 2px 8px; border-radius: 6px; }
+.close-btn { width: 28px; height: 28px; border-radius: 50%; border: none; background: var(--border); color: var(--text-3); font-size: 18px; }
+.sheet-body { padding: 12px 20px 24px; overflow-y: auto; max-height: 66vh; }
+.sheet-section { margin-bottom: 16px; }
+.section-label { font-size: 12px; color: var(--text-3); margin-bottom: 6px; }
+.habit-list { padding: 2px 14px; }
+.no-habit { text-align: center; color: var(--text-3); padding: 20px; font-size: 13px; }
+.mood-box { padding: 14px; }
+.sheet-tip { font-size: 11px; color: var(--text-3); line-height: 1.6; }
+</style>

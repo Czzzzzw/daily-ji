@@ -1,1 +1,23 @@
-ewogICJuYW1lIjogImRhaWx5LXJlY29yZC1oNSIsCiAgInByaXZhdGUiOiB0cnVlLAogICJ2ZXJzaW9uIjogIjEuMC4wIiwKICAidHlwZSI6ICJtb2R1bGUiLAogICJzY3JpcHRzIjogewogICAgImRldiI6ICJ2aXRlIiwKICAgICJidWlsZCI6ICJ2dWUtdHNjIC0tbm9FbWl0ICYmIHZpdGUgYnVpbGQiLAogICAgInByZXZpZXciOiAidml0ZSBwcmV2aWV3IgogIH0sCiAgImRlcGVuZGVuY2llcyI6IHsKICAgICJwaW5pYSI6ICJeMi4yLjYiLAogICAgInZ1ZSI6ICJeMy41LjEzIiwKICAgICJ2dWUtcm91dGVyIjogIl40LjUuMCIKICB9LAogICJkZXZEZXBlbmRlbmNpZXMiOiB7CiAgICAiQHR5cGVzL25vZGUiOiAiXjI2LjYuMTEiLAogICAgIkB2aXRlanMvcGx1Z2luLXZ1ZSI6ICJeNS4yLjEiLAogICAgInR5cGVzY3JpcHQiOiAifjUuNy4yIiwKICAgICJ2aXRlIjogIl42LjAuNSIsCiAgICAidnVlLXRzYyI6ICJeMi4yLjAiCiAgfQp9Cg==
+{
+  "name": "daily-record-h5",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "pinia": "^2.2.6",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@vitejs/plugin-vue": "^5.2.1",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.5",
+    "vue-tsc": "^2.2.0"
+  }
+}

@@ -1,1 +1,177 @@
-PHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCB7IGNvbXB1dGVkLCByZWYgfSBmcm9tICd2dWUnCmltcG9ydCB7IHVzZVJvdXRlciB9IGZyb20gJ3Z1ZS1yb3V0ZXInCmltcG9ydCB7IHVzZURhdGFTdG9yZSB9IGZyb20gJ0Avc3RvcmVzL2RhdGEnCmltcG9ydCB7IGRhdGVIZWFkaW5nLCBncmVldGluZyB9IGZyb20gJ0AvdXRpbHMvZGF0ZScKaW1wb3J0IHsgTU9PRFMgfSBmcm9tICdAL3V0aWxzL3N0b3JhZ2UnCmltcG9ydCBIYWJpdEl0ZW0gZnJvbSAnQC9jb21wb25lbnRzL0hhYml0SXRlbS52dWUnCmltcG9ydCBNb29kUGlja2VyIGZyb20gJ0AvY29tcG9uZW50cy9Nb29kUGlja2VyLnZ1ZScKCmNvbnN0IHN0b3JlID0gdXNlRGF0YVN0b3JlKCkKY29uc3Qgcm91dGVyID0gdXNlUm91dGVyKCkKCmNvbnN0IG1vb2RMZXZlbCA9IGNvbXB1dGVkKHsKICBnZXQ6ICgpID0+IHN0b3JlLm1vb2RPZihzdG9yZS50b2RheSk/LmxldmVsIHx8IDAsCiAgc2V0OiAobGV2ZWw6IG51bWJlcikgPT4gewogICAgaWYgKGxldmVsID09PSAwKSBzdG9yZS5yZW1vdmVNb29kKHN0b3JlLnRvZGF5KQogICAgZWxzZSBzdG9yZS5zZXRNb29kKHN0b3JlLnRvZGF5LCBsZXZlbCwgcmVtYXJrLnZhbHVlKQogIH0KfSkKY29uc3QgcmVtYXJrID0gY29tcHV0ZWQoewogIGdldDogKCkgPT4gc3RvcmUubW9vZE9mKHN0b3JlLnRvZGF5KT8ucmVtYXJrIHx8ICcnLAogIHNldDogKHZhbHVlOiBzdHJpbmcpID0+IHsKICAgIGlmIChtb29kTGV2ZWwudmFsdWUgPiAwKSBzdG9yZS5zZXRNb29kKHN0b3JlLnRvZGF5LCBtb29kTGV2ZWwudmFsdWUsIHZhbHVlKQogIH0KfSkKCmNvbnN0IGhhYml0TGlzdCA9IGNvbXB1dGVkKCgpID0+IHN0b3JlLmhhYml0cy5tYXAoKGgpID0+IHsKICBjb25zdCBjaGVja2VkID0gc3RvcmUuY2hlY2tlZChoLmlkLCBzdG9yZS50b2RheSkKICBjb25zdCBzdHJlYWsgPSBzdG9yZS5zdHJlYWsoaC5pZCkKICByZXR1cm4gewogICAgaGFiaXQ6IGgsCiAgICBjaGVja2VkLAogICAgc3VidGl0bGU6IHN0cmVhayA+IDAgPyBg5bey6L+e57utICR7c3RyZWFrfSDlpKlgIDogJ+S7iuWkqei/mOayoeaJk+WNoScKICB9Cn0pKQoKY29uc3QgZG9uZUNvdW50ID0gY29tcHV0ZWQoKCkgPT4gaGFiaXRMaXN0LnZhbHVlLmZpbHRlcigoaCkgPT4gaC5jaGVja2VkKS5sZW5ndGgpCmNvbnN0IHRvdGFsQ291bnQgPSBjb21wdXRlZCgoKSA9PiBoYWJpdExpc3QudmFsdWUubGVuZ3RoKQpjb25zdCBwcm9ncmVzcyA9IGNvbXB1dGVkKCgpID0+IHRvdGFsQ291bnQudmFsdWUgPyBNYXRoLnJvdW5kKGRvbmVDb3VudC52YWx1ZSAvIHRvdGFsQ291bnQudmFsdWUgKiAxMDApIDogMCkKY29uc3QgbG9uZ2VzdFN0cmVhayA9IGNvbXB1dGVkKCgpID0+IE1hdGgubWF4KDAsIC4uLnN0b3JlLmhhYml0cy5tYXAoKGgpID0+IHN0b3JlLnN0cmVhayhoLmlkKSkpKQpjb25zdCBzdW1tYXJ5VGV4dCA9IGNvbXB1dGVkKCgpID0+IHsKICBpZiAodG90YWxDb3VudC52YWx1ZSA9PT0gMCkgcmV0dXJuICfku47mt7vliqDnrKzkuIDkuKrkuaDmg6/lvIDlp4vlkKfjgIInCiAgaWYgKGRvbmVDb3VudC52YWx1ZSA9PT0gMCkgcmV0dXJuICfmlrDnmoTkuIDlpKnvvIzku47kuIDpobnlsI/kuaDmg6/lvIDlp4vjgIInCiAgaWYgKGRvbmVDb3VudC52YWx1ZSA9PT0gdG90YWxDb3VudC52YWx1ZSkgcmV0dXJuICfku4rml6Xlhajpg6jlrozmiJDvvIzlpKrmo5LkuobvvIEnCiAgcmV0dXJuIGDlt7Lnu4/lrozmiJAgJHtkb25lQ291bnQudmFsdWV9IOmhue+8jOS/neaMgei/meS4quiKguWlj+OAgmAKfSkKCi8vIOS4i+aLieWIt+aWsApjb25zdCBwdWxsWSA9IHJlZigwKQpjb25zdCByZWZyZXNoaW5nID0gcmVmKGZhbHNlKQpsZXQgc3RhcnRZID0gMApmdW5jdGlvbiBvblRvdWNoU3RhcnQoZTogVG91Y2hFdmVudCkgewogIGlmICh3aW5kb3cuc2Nyb2xsWSA+IDApIHJldHVybgogIHN0YXJ0WSA9IGUudG91Y2hlc1swXS5jbGllbnRZCn0KZnVuY3Rpb24gb25Ub3VjaE1vdmUoZTogVG91Y2hFdmVudCkgewogIGlmIChzdGFydFkgPT09IDApIHJldHVybgogIGNvbnN0IGRlbHRhID0gZS50b3VjaGVzWzBdLmNsaWVudFkgLSBzdGFydFkKICBpZiAoZGVsdGEgPiAwKSBwdWxsWS52YWx1ZSA9IE1hdGgubWluKDcwLCBkZWx0YSAqIDAuNCkKfQpmdW5jdGlvbiBvblRvdWNoRW5kKCkgewogIGlmIChwdWxsWS52YWx1ZSA+IDQwKSB7CiAgICByZWZyZXNoaW5nLnZhbHVlID0gdHJ1ZQogICAgc3RvcmUucmVsb2FkKCkKICAgIHNldFRpbWVvdXQoKCkgPT4geyByZWZyZXNoaW5nLnZhbHVlID0gZmFsc2U7IHB1bGxZLnZhbHVlID0gMDsgc3RhcnRZID0gMCB9LCA1MDApCiAgfSBlbHNlIHsKICAgIHB1bGxZLnZhbHVlID0gMAogICAgc3RhcnRZID0gMAogIH0KfQo8L3NjcmlwdD4KCjx0ZW1wbGF0ZT4KICA8ZGl2IGNsYXNzPSJ0b2RheS12aWV3IiBAdG91Y2hzdGFydC5wYXNzaXZlPSJvblRvdWNoU3RhcnQiIEB0b3VjaG1vdmUucGFzc2l2ZT0ib25Ub3VjaE1vdmUiIEB0b3VjaGVuZC5wYXNzaXZlPSJvblRvdWNoRW5kIj4KICAgIDxkaXYgY2xhc3M9InB1bGwtaGludCIgOnN0eWxlPSJ7IGhlaWdodDogcHVsbFkgKyAncHgnLCBvcGFjaXR5OiBwdWxsWSAvIDcwIH0iPgogICAgICB7eyByZWZyZXNoaW5nID8gJ+WIt+aWsOS4reKApicgOiAn5LiL5ouJ5Yi35pawJyB9fQogICAgPC9kaXY+CgogICAgPGhlYWRlciBjbGFzcz0iaGVhZGVyIj4KICAgICAgPGRpdiBjbGFzcz0iaGVhZGVyLXRvcCI+CiAgICAgICAgPGRpdiBjbGFzcz0iZGF0ZS1saW5lIj4KICAgICAgICAgIDxzcGFuIGNsYXNzPSJkYXRlLXRleHQiPnt7IGRhdGVIZWFkaW5nKHN0b3JlLnRvZGF5KSB9fTwvc3Bhbj4KICAgICAgICAgIDxzcGFuIHYtaWY9InN0b3JlLmRhdGEuZGVtbyIgY2xhc3M9ImRlbW8tdGFnIj7mvJTnpLrmlbDmja48L3NwYW4+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGJ1dHRvbiBjbGFzcz0iYWRkLWJ0biIgYXJpYS1sYWJlbD0i5paw5aKe5Lmg5oOvIiBAY2xpY2s9InJvdXRlci5wdXNoKCcvaGFiaXQtbWFuYWdlJykiPu+8izwvYnV0dG9uPgogICAgICA8L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0iZ3JlZXRpbmciPnt7IGdyZWV0aW5nKCkgfX08L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0ibW9kZS1saW5lIj48c3Bhbj7ilqI8L3NwYW4+IOacrOWcsOaooeW8jzwvZGl2PgogICAgPC9oZWFkZXI+CgogICAgPG1haW4gY2xhc3M9ImNvbnRlbnQiPgogICAgICA8c2VjdGlvbiBjbGFzcz0iYmxvY2siPgogICAgICAgIDxkaXYgY2xhc3M9ImJsb2NrLWhlYWQiPgogICAgICAgICAgPHNwYW4gY2xhc3M9InNlY3Rpb24tdGl0bGUiPuS7iuaXpeS5oOaDrzwvc3Bhbj4KICAgICAgICAgIDxzcGFuIGNsYXNzPSJwcm9ncmVzcy1jb3VudCI+e3sgZG9uZUNvdW50IH19L3t7IHRvdGFsQ291bnQgfX08L3NwYW4+CiAgICAgICAgPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0iY2FyZCBoYWJpdC1jYXJkIj4KICAgICAgICAgIDxkaXYgY2xhc3M9InByb2dyZXNzLXRyYWNrIj48ZGl2IGNsYXNzPSJwcm9ncmVzcy1maWxsIiA6c3R5bGU9Insgd2lkdGg6IHByb2dyZXNzICsgJyUnIH0iPjwvZGl2PjwvZGl2PgogICAgICAgICAgPHRlbXBsYXRlIHYtaWY9ImhhYml0TGlzdC5sZW5ndGgiPgogICAgICAgICAgICA8SGFiaXRJdGVtCiAgICAgICAgICAgICAgdi1mb3I9Iml0ZW0gaW4gaGFiaXRMaXN0IiA6a2V5PSJpdGVtLmhhYml0LmlkIgogICAgICAgICAgICAgIDpoYWJpdD0iaXRlbS5oYWJpdCIgOmNoZWNrZWQ9Iml0ZW0uY2hlY2tlZCIgOnN1YnRpdGxlPSJpdGVtLnN1YnRpdGxlIgogICAgICAgICAgICAgIEB0b2dnbGU9InN0b3JlLnRvZ2dsZUNoZWNrSW4oaXRlbS5oYWJpdC5pZCwgc3RvcmUudG9kYXkpIgogICAgICAgICAgICAvPgogICAgICAgICAgPC90ZW1wbGF0ZT4KICAgICAgICAgIDxkaXYgdi1lbHNlIGNsYXNzPSJlbXB0eS1oYWJpdCI+CiAgICAgICAgICAgIDxzcGFuIGNsYXNzPSJlbXB0eS1lbW9qaSI+8J+MsTwvc3Bhbj4KICAgICAgICAgICAgPHNwYW4gY2xhc3M9ImVtcHR5LXRleHQiPui/mOayoeacieS5oOaDr++8jOa3u+WKoOesrOS4gOS4quW8gOWni+WQpzwvc3Bhbj4KICAgICAgICAgICAgPGJ1dHRvbiBjbGFzcz0iZW1wdHktYnRuIiBAY2xpY2s9InJvdXRlci5wdXNoKCcvaGFiaXQtbWFuYWdlJykiPua3u+WKoOesrOS4gOS4quS5oOaDrzwvYnV0dG9uPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvc2VjdGlvbj4KCiAgICAgIDxzZWN0aW9uIGNsYXNzPSJibG9jayI+CiAgICAgICAgPGRpdiBjbGFzcz0iYmxvY2staGVhZCI+CiAgICAgICAgICA8c3BhbiBjbGFzcz0ic2VjdGlvbi10aXRsZSI+5LuK5pel5b+D5oOFPC9zcGFuPgogICAgICAgICAgPHNwYW4gY2xhc3M9InN1YnRsZSI+6YCJ5LiA5Liq5pyA5o6l6L+R55qEPC9zcGFuPgogICAgICAgIDwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImNhcmQgbW9vZC1jYXJkIj4KICAgICAgICAgIDxNb29kUGlja2VyIHYtbW9kZWw9Im1vb2RMZXZlbCIgdi1tb2RlbDpyZW1hcms9InJlbWFyayIgLz4KICAgICAgICA8L2Rpdj4KICAgICAgPC9zZWN0aW9uPgoKICAgICAgPHNlY3Rpb24gY2xhc3M9ImJsb2NrIj4KICAgICAgICA8ZGl2IGNsYXNzPSJibG9jay1oZWFkIj48c3BhbiBjbGFzcz0ic2VjdGlvbi10aXRsZSI+5LuK5pel5bCP57uTPC9zcGFuPjwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImNhcmQgc3VtbWFyeS1jYXJkIj4KICAgICAgICAgIDxkaXYgY2xhc3M9InN1bW1hcnktc3RhdHMiPgogICAgICAgICAgICA8ZGl2IGNsYXNzPSJzdGF0Ij48c3BhbiBjbGFzcz0ic3RhdC1udW0gcHJpbWFyeSI+e3sgZG9uZUNvdW50IH19PC9zcGFuPjxzcGFuIGNsYXNzPSJzdGF0LWxhYmVsIj7ku4rml6XlrozmiJA8L3NwYW4+PC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9InN0YXQtZGl2aWRlciI+PC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9InN0YXQiPjxzcGFuIGNsYXNzPSJzdGF0LW51bSBwcmltYXJ5Ij57eyBsb25nZXN0U3RyZWFrIH19PC9zcGFuPjxzcGFuIGNsYXNzPSJzdGF0LWxhYmVsIj7mnIDplb/ov57nu608L3NwYW4+PC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9InN0YXQtZGl2aWRlciI+PC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3M9InN0YXQgc3VtbWFyeS1ub3RlIj48c3BhbiBjbGFzcz0ibm90ZS10ZXh0Ij57eyBzdW1tYXJ5VGV4dCB9fTwvc3Bhbj48L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICA8L3NlY3Rpb24+CgogICAgICA8ZGl2IGNsYXNzPSJmb290ZXItdGlwIj7orrDlvZXmr4/kuIDlpKnvvIzmhaLmhaLlj5jmm7Tlpb08L2Rpdj4KICAgIDwvbWFpbj4KICA8L2Rpdj4KPC90ZW1wbGF0ZT4KCjxzdHlsZSBzY29wZWQ+Ci50b2RheS12aWV3IHsgbWluLWhlaWdodDogMTAwdmg7IGJhY2tncm91bmQ6IHZhcigtLWJnKTsgcGFkZGluZy1ib3R0b206IDcwcHg7IH0KLnB1bGwtaGludCB7IGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBjZW50ZXI7IGp1c3RpZnktY29udGVudDogY2VudGVyOyBvdmVyZmxvdzogaGlkZGVuOyBmb250LXNpemU6IDEycHg7IGNvbG9yOiB2YXIoLS10ZXh0LTMpOyB0cmFuc2l0aW9uOiBoZWlnaHQgMC4xczsgfQouaGVhZGVyIHsgcGFkZGluZzogMTZweCAyMHB4IDEycHg7IGJhY2tncm91bmQ6IHZhcigtLWJnKTsgfQouaGVhZGVyLXRvcCB7IGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBjZW50ZXI7IGp1c3RpZnktY29udGVudDogc3BhY2UtYmV0d2VlbjsgfQouZGF0ZS1saW5lIHsgZGlzcGxheTogZmxleDsgYWxpZ24taXRlbXM6IGNlbnRlcjsgZ2FwOiA4cHg7IH0KLmRhdGUtdGV4dCB7IGZvbnQtc2l6ZTogMTJweDsgY29sb3I6IHZhcigtLXRleHQtMyk7IH0KLmRlbW8tdGFnIHsgZm9udC1zaXplOiAxMHB4OyBjb2xvcjogdmFyKC0tcHJpbWFyeSk7IGJhY2tncm91bmQ6IHZhcigtLXByaW1hcnktc29mdCk7IHBhZGRpbmc6IDJweCA3cHg7IGJvcmRlci1yYWRpdXM6IDVweDsgfQouYWRkLWJ0biB7IHdpZHRoOiAzNnB4OyBoZWlnaHQ6IDM2cHg7IGJvcmRlci1yYWRpdXM6IDExcHg7IGJhY2tncm91bmQ6IHZhcigtLWNhcmQpOyBib3gtc2hhZG93OiAwIDJweCA4cHggcmdiYSgwLDAsMCwwLjA1KTsgYm9yZGVyOiBub25lOyBmb250LXNpemU6IDIycHg7IGNvbG9yOiB2YXIoLS10ZXh0LTIpOyB9Ci5ncmVldGluZyB7IGZvbnQtc2l6ZTogMjZweDsgZm9udC13ZWlnaHQ6IDgwMDsgY29sb3I6IHZhcigtLXRleHQtMSk7IG1hcmdpbi10b3A6IDhweDsgfQoubW9kZS1saW5lIHsgZGlzcGxheTogZmxleDsgYWxpZ24taXRlbXM6IGNlbnRlcjsgZ2FwOiA0cHg7IGNvbG9yOiB2YXIoLS10ZXh0LTMpOyBmb250LXNpemU6IDEycHg7IG1hcmdpbi10b3A6IDRweDsgfQouY29udGVudCB7IHBhZGRpbmc6IDRweCAxNnB4IDIwcHg7IH0KLmJsb2NrIHsgbWFyZ2luLWJvdHRvbTogMjBweDsgfQouYmxvY2staGVhZCB7IGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBjZW50ZXI7IGp1c3RpZnktY29udGVudDogc3BhY2UtYmV0d2VlbjsgbWFyZ2luLWJvdHRvbTogOHB4OyBwYWRkaW5nOiAwIDRweDsgfQouc2VjdGlvbi10aXRsZSB7IGZvbnQtc2l6ZTogMTdweDsgZm9udC13ZWlnaHQ6IDcwMDsgY29sb3I6IHZhcigtLXRleHQtMSk7IH0KLnByb2dyZXNzLWNvdW50IHsgZm9udC1zaXplOiAxM3B4OyBjb2xvcjogdmFyKC0tdGV4dC0zKTsgfQouc3VidGxlIHsgY29sb3I6IHZhcigtLXRleHQtMyk7IGZvbnQtc2l6ZTogMTJweDsgfQouaGFiaXQtY2FyZCB7IHBhZGRpbmc6IDE0cHggMTZweDsgfQoucHJvZ3Jlc3MtdHJhY2sgeyBoZWlnaHQ6IDVweDsgYmFja2dyb3VuZDogdmFyKC0tYm9yZGVyKTsgYm9yZGVyLXJhZGl1czogNXB4OyBvdmVyZmxvdzogaGlkZGVuOyBtYXJnaW4tYm90dG9tOiA0cHg7IH0KLnByb2dyZXNzLWZpbGwgeyBoZWlnaHQ6IDEwMCU7IGJhY2tncm91bmQ6IHZhcigtLXByaW1hcnkpOyBib3JkZXItcmFkaXVzOiA1cHg7IHRyYW5zaXRpb246IHdpZHRoIDAuM3M7IH0KLmVtcHR5LWhhYml0IHsgZGlzcGxheTogZmxleDsgZmxleC1kaXJlY3Rpb246IGNvbHVtbjsgYWxpZ24taXRlbXM6IGNlbnRlcjsgcGFkZGluZzogMzBweCAwIDE4cHg7IH0KLmVtcHR5LWVtb2ppIHsgZm9udC1zaXplOiA0MHB4OyBtYXJnaW4tYm90dG9tOiAxMHB4OyB9Ci5lbXB0eS10ZXh0IHsgZm9udC1zaXplOiAxM3B4OyBjb2xvcjogdmFyKC0tdGV4dC0zKTsgbWFyZ2luLWJvdHRvbTogMTRweDsgfQouZW1wdHktYnRuIHsgYmFja2dyb3VuZDogdmFyKC0tcHJpbWFyeSk7IGNvbG9yOiAjZmZmOyBmb250LXNpemU6IDEzcHg7IGJvcmRlcjogbm9uZTsgYm9yZGVyLXJhZGl1czogMTBweDsgcGFkZGluZzogMCAyMnB4OyBoZWlnaHQ6IDM2cHg7IH0KLm1vb2QtY2FyZCB7IHBhZGRpbmc6IDE0cHg7IH0KLnN1bW1hcnktY2FyZCB7IHBhZGRpbmc6IDE2cHggMTJweDsgfQouc3VtbWFyeS1zdGF0cyB7IGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBjZW50ZXI7IH0KLnN0YXQgeyBkaXNwbGF5OiBmbGV4OyBmbGV4LWRpcmVjdGlvbjogY29sdW1uOyBhbGlnbi1pdGVtczogY2VudGVyOyBtaW4td2lkdGg6IDc0cHg7IH0KLnN0YXQtbnVtIHsgZm9udC1zaXplOiAzMHB4OyBmb250LXdlaWdodDogODAwOyBsaW5lLWhlaWdodDogMS4xOyB9Ci5wcmltYXJ5IHsgY29sb3I6IHZhcigtLXByaW1hcnkpOyB9Ci5zdGF0LWxhYmVsIHsgZm9udC1zaXplOiAxMXB4OyBjb2xvcjogdmFyKC0tdGV4dC0zKTsgbWFyZ2luLXRvcDogM3B4OyB9Ci5zdGF0LWRpdmlkZXIgeyB3aWR0aDogMXB4OyBoZWlnaHQ6IDM0cHg7IGJhY2tncm91bmQ6IHZhcigtLWJvcmRlcik7IG1hcmdpbjogMCA2cHg7IH0KLnN1bW1hcnktbm90ZSB7IGZsZXg6IDE7IGFsaWduLWl0ZW1zOiBmbGV4LXN0YXJ0OyBwYWRkaW5nLWxlZnQ6IDhweDsgfQoubm90ZS10ZXh0IHsgZm9udC1zaXplOiAxM3B4OyBjb2xvcjogdmFyKC0tdGV4dC0yKTsgbGluZS1oZWlnaHQ6IDEuNTsgfQouZm9vdGVyLXRpcCB7IHRleHQtYWxpZ246IGNlbnRlcjsgZm9udC1zaXplOiAxMXB4OyBjb2xvcjogdmFyKC0tdGV4dC0zKTsgcGFkZGluZzogMTJweCAwIDIwcHg7IH0KPC9zdHlsZT4K
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import { useRouter } from 'vue-router'
+import { useDataStore } from '@/stores/data'
+import { dateHeading, greeting } from '@/utils/date'
+import { MOODS } from '@/utils/storage'
+import HabitItem from '@/components/HabitItem.vue'
+import MoodPicker from '@/components/MoodPicker.vue'
+
+const store = useDataStore()
+const router = useRouter()
+
+const moodLevel = computed({
+  get: () => store.moodOf(store.today)?.level || 0,
+  set: (level: number) => {
+    if (level === 0) store.removeMood(store.today)
+    else store.setMood(store.today, level, remark.value)
+  }
+})
+const remark = computed({
+  get: () => store.moodOf(store.today)?.remark || '',
+  set: (value: string) => {
+    if (moodLevel.value > 0) store.setMood(store.today, moodLevel.value, value)
+  }
+})
+
+const habitList = computed(() => store.habits.map((h) => {
+  const checked = store.checked(h.id, store.today)
+  const streak = store.streak(h.id)
+  return {
+    habit: h,
+    checked,
+    subtitle: streak > 0 ? `已连续 ${streak} 天` : '今天还没打卡'
+  }
+}))
+
+const doneCount = computed(() => habitList.value.filter((h) => h.checked).length)
+const totalCount = computed(() => habitList.value.length)
+const progress = computed(() => totalCount.value ? Math.round(doneCount.value / totalCount.value * 100) : 0)
+const longestStreak = computed(() => Math.max(0, ...store.habits.map((h) => store.streak(h.id))))
+const summaryText = computed(() => {
+  if (totalCount.value === 0) return '从添加第一个习惯开始吧。'
+  if (doneCount.value === 0) return '新的一天，从一项小习惯开始。'
+  if (doneCount.value === totalCount.value) return '今日全部完成，太棒了！'
+  return `已经完成 ${doneCount.value} 项，保持这个节奏。`
+})
+
+// 下拉刷新
+const pullY = ref(0)
+const refreshing = ref(false)
+let startY = 0
+function onTouchStart(e: TouchEvent) {
+  if (window.scrollY > 0) return
+  startY = e.touches[0].clientY
+}
+function onTouchMove(e: TouchEvent) {
+  if (startY === 0) return
+  const delta = e.touches[0].clientY - startY
+  if (delta > 0) pullY.value = Math.min(70, delta * 0.4)
+}
+function onTouchEnd() {
+  if (pullY.value > 40) {
+    refreshing.value = true
+    store.reload()
+    setTimeout(() => { refreshing.value = false; pullY.value = 0; startY = 0 }, 500)
+  } else {
+    pullY.value = 0
+    startY = 0
+  }
+}
+</script>
+
+<template>
+  <div class="today-view" @touchstart.passive="onTouchStart" @touchmove.passive="onTouchMove" @touchend.passive="onTouchEnd">
+    <div class="pull-hint" :style="{ height: pullY + 'px', opacity: pullY / 70 }">
+      {{ refreshing ? '刷新中…' : '下拉刷新' }}
+    </div>
+
+    <header class="header">
+      <div class="header-top">
+        <div class="date-line">
+          <span class="date-text">{{ dateHeading(store.today) }}</span>
+          <span v-if="store.data.demo" class="demo-tag">演示数据</span>
+        </div>
+        <button class="add-btn" aria-label="新增习惯" @click="router.push('/habit-manage')">＋</button>
+      </div>
+      <div class="greeting">{{ greeting() }}</div>
+      <div class="mode-line"><span>▢</span> 本地模式</div>
+    </header>
+
+    <main class="content">
+      <section class="block">
+        <div class="block-head">
+          <span class="section-title">今日习惯</span>
+          <span class="progress-count">{{ doneCount }}/{{ totalCount }}</span>
+        </div>
+        <div class="card habit-card">
+          <div class="progress-track"><div class="progress-fill" :style="{ width: progress + '%' }"></div></div>
+          <template v-if="habitList.length">
+            <HabitItem
+              v-for="item in habitList" :key="item.habit.id"
+              :habit="item.habit" :checked="item.checked" :subtitle="item.subtitle"
+              @toggle="store.toggleCheckIn(item.habit.id, store.today)"
+            />
+          </template>
+          <div v-else class="empty-habit">
+            <span class="empty-emoji">🌱</span>
+            <span class="empty-text">还没有习惯，添加第一个开始吧</span>
+            <button class="empty-btn" @click="router.push('/habit-manage')">添加第一个习惯</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <span class="section-title">今日心情</span>
+          <span class="subtle">选一个最接近的</span>
+        </div>
+        <div class="card mood-card">
+          <MoodPicker v-model="moodLevel" v-model:remark="remark" />
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head"><span class="section-title">今日小结</span></div>
+        <div class="card summary-card">
+          <div class="summary-stats">
+            <div class="stat"><span class="stat-num primary">{{ doneCount }}</span><span class="stat-label">今日完成</span></div>
+            <div class="stat-divider"></div>
+            <div class="stat"><span class="stat-num primary">{{ longestStreak }}</span><span class="stat-label">最长连续</span></div>
+            <div class="stat-divider"></div>
+            <div class="stat summary-note"><span class="note-text">{{ summaryText }}</span></div>
+          </div>
+        </div>
+      </section>
+
+      <div class="footer-tip">记录每一天，慢慢变更好</div>
+    </main>
+  </div>
+</template>
+
+<style scoped>
+.today-view { min-height: 100vh; background: var(--bg); padding-bottom: 70px; }
+.pull-hint { display: flex; align-items: center; justify-content: center; overflow: hidden; font-size: 12px; color: var(--text-3); transition: height 0.1s; }
+.header { padding: 16px 20px 12px; background: var(--bg); }
+.header-top { display: flex; align-items: center; justify-content: space-between; }
+.date-line { display: flex; align-items: center; gap: 8px; }
+.date-text { font-size: 12px; color: var(--text-3); }
+.demo-tag { font-size: 10px; color: var(--primary); background: var(--primary-soft); padding: 2px 7px; border-radius: 5px; }
+.add-btn { width: 36px; height: 36px; border-radius: 11px; background: var(--card); box-shadow: 0 2px 8px rgba(0,0,0,0.05); border: none; font-size: 22px; color: var(--text-2); }
+.greeting { font-size: 26px; font-weight: 800; color: var(--text-1); margin-top: 8px; }
+.mode-line { display: flex; align-items: center; gap: 4px; color: var(--text-3); font-size: 12px; margin-top: 4px; }
+.content { padding: 4px 16px 20px; }
+.block { margin-bottom: 20px; }
+.block-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; padding: 0 4px; }
+.section-title { font-size: 17px; font-weight: 700; color: var(--text-1); }
+.progress-count { font-size: 13px; color: var(--text-3); }
+.subtle { color: var(--text-3); font-size: 12px; }
+.habit-card { padding: 14px 16px; }
+.progress-track { height: 5px; background: var(--border); border-radius: 5px; overflow: hidden; margin-bottom: 4px; }
+.progress-fill { height: 100%; background: var(--primary); border-radius: 5px; transition: width 0.3s; }
+.empty-habit { display: flex; flex-direction: column; align-items: center; padding: 30px 0 18px; }
+.empty-emoji { font-size: 40px; margin-bottom: 10px; }
+.empty-text { font-size: 13px; color: var(--text-3); margin-bottom: 14px; }
+.empty-btn { background: var(--primary); color: #fff; font-size: 13px; border: none; border-radius: 10px; padding: 0 22px; height: 36px; }
+.mood-card { padding: 14px; }
+.summary-card { padding: 16px 12px; }
+.summary-stats { display: flex; align-items: center; }
+.stat { display: flex; flex-direction: column; align-items: center; min-width: 74px; }
+.stat-num { font-size: 30px; font-weight: 800; line-height: 1.1; }
+.primary { color: var(--primary); }
+.stat-label { font-size: 11px; color: var(--text-3); margin-top: 3px; }
+.stat-divider { width: 1px; height: 34px; background: var(--border); margin: 0 6px; }
+.summary-note { flex: 1; align-items: flex-start; padding-left: 8px; }
+.note-text { font-size: 13px; color: var(--text-2); line-height: 1.5; }
+.footer-tip { text-align: center; font-size: 11px; color: var(--text-3); padding: 12px 0 20px; }
+</style>

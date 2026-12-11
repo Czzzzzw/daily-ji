@@ -1,1 +1,173 @@
-aW1wb3J0IHsgZGVmaW5lU3RvcmUgfSBmcm9tICdwaW5pYScKaW1wb3J0IHsgcmVmLCBjb21wdXRlZCB9IGZyb20gJ3Z1ZScKaW1wb3J0IHR5cGUgeyBBcHBEYXRhLCBIYWJpdCwgTW9vZCB9IGZyb20gJ0AvdHlwZXMnCmltcG9ydCB7CiAgcmVhZERhdGEsIHdyaXRlRGF0YSwgdWlkLCBpc0NoZWNrZWQsIHN0cmVha09mLCB0b3RhbE9mLCBtb250aFJhdGUsCiAgdG90YWxDaGVja0luRGF5cywgZW5hYmxlZEhhYml0cywgZ2V0TW9vZCwgYnVpbGREZW1vRGF0YQp9IGZyb20gJ0AvdXRpbHMvc3RvcmFnZScKaW1wb3J0IHsgZm9ybWF0RGF0ZSB9IGZyb20gJ0AvdXRpbHMvZGF0ZScKCmV4cG9ydCBjb25zdCB1c2VEYXRhU3RvcmUgPSBkZWZpbmVTdG9yZSgnZGF0YScsICgpID0+IHsKICBjb25zdCBkYXRhID0gcmVmPEFwcERhdGE+KHJlYWREYXRhKCkpCgogIGZ1bmN0aW9uIHBlcnNpc3QoKSB7CiAgICB3cml0ZURhdGEoZGF0YS52YWx1ZSkKICB9CgogIC8vIOW8uuWItuWIt+aWsO+8iOS7jiBsb2NhbFN0b3JhZ2Ug6YeN6K+777yJCiAgZnVuY3Rpb24gcmVsb2FkKCkgewogICAgZGF0YS52YWx1ZSA9IHJlYWREYXRhKCkKICB9CgogIGNvbnN0IGhhYml0cyA9IGNvbXB1dGVkKCgpID0+IGVuYWJsZWRIYWJpdHMoZGF0YS52YWx1ZSkpCiAgY29uc3QgYWxsSGFiaXRzID0gY29tcHV0ZWQoKCkgPT4gZGF0YS52YWx1ZS5oYWJpdHMpCiAgY29uc3QgdG9kYXkgPSBjb21wdXRlZCgoKSA9PiBmb3JtYXREYXRlKG5ldyBEYXRlKCkpKQoKICBmdW5jdGlvbiB0b2dnbGVDaGVja0luKGhhYml0SWQ6IHN0cmluZywgZGF0ZTogc3RyaW5nKSB7CiAgICBjb25zdCBpZHggPSBkYXRhLnZhbHVlLmNoZWNrSW5zLmZpbmRJbmRleCgoYykgPT4gYy5oYWJpdElkID09PSBoYWJpdElkICYmIGMuZGF0ZSA9PT0gZGF0ZSkKICAgIGNvbnN0IG5vdyA9IERhdGUubm93KCkKICAgIGlmIChpZHggPj0gMCkgewogICAgICBkYXRhLnZhbHVlLmNoZWNrSW5zLnNwbGljZShpZHgsIDEpCiAgICB9IGVsc2UgewogICAgICBkYXRhLnZhbHVlLmNoZWNrSW5zLnB1c2goeyBpZDogdWlkKCksIGhhYml0SWQsIGRhdGUsIGNyZWF0ZVRpbWU6IG5vdywgdXBkYXRlVGltZTogbm93IH0pCiAgICB9CiAgICBwZXJzaXN0KCkKICB9CgogIGZ1bmN0aW9uIGNoZWNrZWQoaGFiaXRJZDogc3RyaW5nLCBkYXRlOiBzdHJpbmcpOiBib29sZWFuIHsKICAgIHJldHVybiBpc0NoZWNrZWQoZGF0YS52YWx1ZSwgaGFiaXRJZCwgZGF0ZSkKICB9CgogIGZ1bmN0aW9uIHNldE1vb2QoZGF0ZTogc3RyaW5nLCBsZXZlbDogbnVtYmVyLCByZW1hcms6IHN0cmluZykgewogICAgY29uc3QgaWR4ID0gZGF0YS52YWx1ZS5tb29kcy5maW5kSW5kZXgoKG0pID0+IG0uZGF0ZSA9PT0gZGF0ZSkKICAgIGNvbnN0IG5vdyA9IERhdGUubm93KCkKICAgIGlmIChpZHggPj0gMCkgewogICAgICBkYXRhLnZhbHVlLm1vb2RzW2lkeF0ubGV2ZWwgPSBsZXZlbAogICAgICBkYXRhLnZhbHVlLm1vb2RzW2lkeF0ucmVtYXJrID0gcmVtYXJrCiAgICAgIGRhdGEudmFsdWUubW9vZHNbaWR4XS51cGRhdGVUaW1lID0gbm93CiAgICB9IGVsc2UgewogICAgICBkYXRhLnZhbHVlLm1vb2RzLnB1c2goeyBpZDogdWlkKCksIGRhdGUsIGxldmVsLCByZW1hcmssIGNyZWF0ZVRpbWU6IG5vdywgdXBkYXRlVGltZTogbm93IH0pCiAgICB9CiAgICBwZXJzaXN0KCkKICB9CgogIGZ1bmN0aW9uIHJlbW92ZU1vb2QoZGF0ZTogc3RyaW5nKSB7CiAgICBkYXRhLnZhbHVlLm1vb2RzID0gZGF0YS52YWx1ZS5tb29kcy5maWx0ZXIoKG0pID0+IG0uZGF0ZSAhPT0gZGF0ZSkKICAgIHBlcnNpc3QoKQogIH0KCiAgZnVuY3Rpb24gbW9vZE9mKGRhdGU6IHN0cmluZyk6IE1vb2QgfCBudWxsIHsKICAgIHJldHVybiBnZXRNb29kKGRhdGEudmFsdWUsIGRhdGUpCiAgfQoKICBmdW5jdGlvbiBzdHJlYWsoaGFiaXRJZDogc3RyaW5nKTogbnVtYmVyIHsKICAgIHJldHVybiBzdHJlYWtPZihkYXRhLnZhbHVlLCBoYWJpdElkKQogIH0KCiAgZnVuY3Rpb24gdG90YWwoaGFiaXRJZDogc3RyaW5nKTogbnVtYmVyIHsKICAgIHJldHVybiB0b3RhbE9mKGRhdGEudmFsdWUsIGhhYml0SWQpCiAgfQoKICBmdW5jdGlvbiByYXRlKGhhYml0SWQ6IHN0cmluZyk6IHsgZG9uZTogbnVtYmVyOyB0b3RhbDogbnVtYmVyIH0gewogICAgcmV0dXJuIG1vbnRoUmF0ZShkYXRhLnZhbHVlLCBoYWJpdElkKQogIH0KCiAgY29uc3QgdG90YWxDaGVja0RheXMgPSBjb21wdXRlZCgoKSA9PiB0b3RhbENoZWNrSW5EYXlzKGRhdGEudmFsdWUpKQogIGNvbnN0IG1vb2REYXlzID0gY29tcHV0ZWQoKCkgPT4gZGF0YS52YWx1ZS5tb29kcy5sZW5ndGgpCgogIC8vIOS5oOaDr+WinuWIoOaUuQogIGZ1bmN0aW9uIGFkZEhhYml0KHBheWxvYWQ6IHsgbmFtZTogc3RyaW5nOyBpY29uOiBzdHJpbmc7IGNvbG9yOiBzdHJpbmcgfSkgewogICAgY29uc3Qgbm93ID0gRGF0ZS5ub3coKQogICAgZGF0YS52YWx1ZS5oYWJpdHMucHVzaCh7CiAgICAgIGlkOiB1aWQoKSwgbmFtZTogcGF5bG9hZC5uYW1lLCBpY29uOiBwYXlsb2FkLmljb24sIGNvbG9yOiBwYXlsb2FkLmNvbG9yLAogICAgICBzdGF0dXM6IDEsIGNyZWF0ZVRpbWU6IG5vdywgdXBkYXRlVGltZTogbm93CiAgICB9KQogICAgcGVyc2lzdCgpCiAgfQoKICBmdW5jdGlvbiB1cGRhdGVIYWJpdChpZDogc3RyaW5nLCBwYXlsb2FkOiB7IG5hbWU6IHN0cmluZzsgaWNvbjogc3RyaW5nOyBjb2xvcjogc3RyaW5nIH0pIHsKICAgIGNvbnN0IGggPSBkYXRhLnZhbHVlLmhhYml0cy5maW5kKCh4KSA9PiB4LmlkID09PSBpZCkKICAgIGlmIChoKSB7CiAgICAgIGgubmFtZSA9IHBheWxvYWQubmFtZQogICAgICBoLmljb24gPSBwYXlsb2FkLmljb24KICAgICAgaC5jb2xvciA9IHBheWxvYWQuY29sb3IKICAgICAgaC51cGRhdGVUaW1lID0gRGF0ZS5ub3coKQogICAgICBwZXJzaXN0KCkKICAgIH0KICB9CgogIGZ1bmN0aW9uIHRvZ2dsZUhhYml0U3RhdHVzKGlkOiBzdHJpbmcpIHsKICAgIGNvbnN0IGggPSBkYXRhLnZhbHVlLmhhYml0cy5maW5kKCh4KSA9PiB4LmlkID09PSBpZCkKICAgIGlmIChoKSB7CiAgICAgIGguc3RhdHVzID0gaC5zdGF0dXMgPT09IDEgPyAwIDogMQogICAgICBoLnVwZGF0ZVRpbWUgPSBEYXRlLm5vdygpCiAgICAgIHBlcnNpc3QoKQogICAgfQogIH0KCiAgZnVuY3Rpb24gZGVsZXRlSGFiaXQoaWQ6IHN0cmluZykgewogICAgZGF0YS52YWx1ZS5oYWJpdHMgPSBkYXRhLnZhbHVlLmhhYml0cy5maWx0ZXIoKGgpID0+IGguaWQgIT09IGlkKQogICAgZGF0YS52YWx1ZS5jaGVja0lucyA9IGRhdGEudmFsdWUuY2hlY2tJbnMuZmlsdGVyKChjKSA9PiBjLmhhYml0SWQgIT09IGlkKQogICAgcGVyc2lzdCgpCiAgfQoKICBmdW5jdGlvbiBsb2dpbihlbWFpbDogc3RyaW5nKSB7CiAgICBkYXRhLnZhbHVlLmFjY291bnQgPSB7IGxvZ2dlZEluOiB0cnVlLCBlbWFpbCB9CiAgICBwZXJzaXN0KCkKICB9CgogIGZ1bmN0aW9uIGxvZ291dCgpIHsKICAgIGRhdGEudmFsdWUuYWNjb3VudCA9IHsgbG9nZ2VkSW46IGZhbHNlLCBlbWFpbDogJycgfQogICAgcGVyc2lzdCgpCiAgfQoKICBmdW5jdGlvbiBzZXREYXJrTW9kZShvbjogYm9vbGVhbikgewogICAgZGF0YS52YWx1ZS5zZXR0aW5ncy5kYXJrTW9kZSA9IG9uCiAgICBwZXJzaXN0KCkKICAgIGFwcGx5RGFya01vZGUoKQogIH0KCiAgZnVuY3Rpb24gYXBwbHlEYXJrTW9kZSgpIHsKICAgIGNvbnN0IGRhcmsgPSBkYXRhLnZhbHVlLnNldHRpbmdzLmRhcmtNb2RlCiAgICBkb2N1bWVudC5kb2N1bWVudEVsZW1lbnQuY2xhc3NMaXN0LnRvZ2dsZSgnZGFyaycsIGRhcmspCiAgICBjb25zdCBtZXRhID0gZG9jdW1lbnQucXVlcnlTZWxlY3RvcignbWV0YVtuYW1lPSJ0aGVtZS1jb2xvciJdJykKICAgIGlmIChtZXRhKSBtZXRhLnNldEF0dHJpYnV0ZSgnY29udGVudCcsIGRhcmsgPyAnIzFBMUExQScgOiAnIzRDQUY5MycpCiAgfQoKICBmdW5jdGlvbiBjbGVhckFsbCgpIHsKICAgIGRhdGEudmFsdWUgPSB7CiAgICAgIGhhYml0czogW10sIGNoZWNrSW5zOiBbXSwgbW9vZHM6IFtdLAogICAgICBhY2NvdW50OiB7IGxvZ2dlZEluOiBmYWxzZSwgZW1haWw6ICcnIH0sCiAgICAgIHNldHRpbmdzOiB7IGRhcmtNb2RlOiBkYXRhLnZhbHVlLnNldHRpbmdzLmRhcmtNb2RlIH0sCiAgICAgIGRlbW86IGZhbHNlLCB2ZXJzaW9uOiAxCiAgICB9CiAgICBwZXJzaXN0KCkKICB9CgogIGZ1bmN0aW9uIHJlc2V0RGVtbygpIHsKICAgIGNvbnN0IGRlbW8gPSBidWlsZERlbW9EYXRhKCkKICAgIGRlbW8uc2V0dGluZ3MuZGFya01vZGUgPSBkYXRhLnZhbHVlLnNldHRpbmdzLmRhcmtNb2RlCiAgICBkYXRhLnZhbHVlID0gZGVtbwogICAgcGVyc2lzdCgpCiAgfQoKICBmdW5jdGlvbiBpbXBvcnREYXRhKHBheWxvYWQ6IEFwcERhdGEpIHsKICAgIGRhdGEudmFsdWUgPSBwYXlsb2FkCiAgICBwZXJzaXN0KCkKICAgIGFwcGx5RGFya01vZGUoKQogIH0KCiAgZnVuY3Rpb24gdG9nZ2xlRGVtb0ZsYWcoKSB7CiAgICBkYXRhLnZhbHVlLmRlbW8gPSAhZGF0YS52YWx1ZS5kZW1vCiAgICBwZXJzaXN0KCkKICB9CgogIHJldHVybiB7CiAgICBkYXRhLCBoYWJpdHMsIGFsbEhhYml0cywgdG9kYXksIHRvdGFsQ2hlY2tEYXlzLCBtb29kRGF5cywKICAgIHJlbG9hZCwgdG9nZ2xlQ2hlY2tJbiwgY2hlY2tlZCwgc2V0TW9vZCwgcmVtb3ZlTW9vZCwgbW9vZE9mLAogICAgc3RyZWFrLCB0b3RhbCwgcmF0ZSwKICAgIGFkZEhhYml0LCB1cGRhdGVIYWJpdCwgdG9nZ2xlSGFiaXRTdGF0dXMsIGRlbGV0ZUhhYml0LAogICAgbG9naW4sIGxvZ291dCwgc2V0RGFya01vZGUsIGFwcGx5RGFya01vZGUsCiAgICBjbGVhckFsbCwgcmVzZXREZW1vLCBpbXBvcnREYXRhLCB0b2dnbGVEZW1vRmxhZwogIH0KfSkK
+import { defineStore } from 'pinia'
+import { ref, computed } from 'vue'
+import type { AppData, Habit, Mood } from '@/types'
+import {
+  readData, writeData, uid, isChecked, streakOf, totalOf, monthRate,
+  totalCheckInDays, enabledHabits, getMood, buildDemoData
+} from '@/utils/storage'
+import { formatDate } from '@/utils/date'
+
+export const useDataStore = defineStore('data', () => {
+  const data = ref<AppData>(readData())
+
+  function persist() {
+    writeData(data.value)
+  }
+
+  // 强制刷新（从 localStorage 重读）
+  function reload() {
+    data.value = readData()
+  }
+
+  const habits = computed(() => enabledHabits(data.value))
+  const allHabits = computed(() => data.value.habits)
+  const today = computed(() => formatDate(new Date()))
+
+  function toggleCheckIn(habitId: string, date: string) {
+    const idx = data.value.checkIns.findIndex((c) => c.habitId === habitId && c.date === date)
+    const now = Date.now()
+    if (idx >= 0) {
+      data.value.checkIns.splice(idx, 1)
+    } else {
+      data.value.checkIns.push({ id: uid(), habitId, date, createTime: now, updateTime: now })
+    }
+    persist()
+  }
+
+  function checked(habitId: string, date: string): boolean {
+    return isChecked(data.value, habitId, date)
+  }
+
+  function setMood(date: string, level: number, remark: string) {
+    const idx = data.value.moods.findIndex((m) => m.date === date)
+    const now = Date.now()
+    if (idx >= 0) {
+      data.value.moods[idx].level = level
+      data.value.moods[idx].remark = remark
+      data.value.moods[idx].updateTime = now
+    } else {
+      data.value.moods.push({ id: uid(), date, level, remark, createTime: now, updateTime: now })
+    }
+    persist()
+  }
+
+  function removeMood(date: string) {
+    data.value.moods = data.value.moods.filter((m) => m.date !== date)
+    persist()
+  }
+
+  function moodOf(date: string): Mood | null {
+    return getMood(data.value, date)
+  }
+
+  function streak(habitId: string): number {
+    return streakOf(data.value, habitId)
+  }
+
+  function total(habitId: string): number {
+    return totalOf(data.value, habitId)
+  }
+
+  function rate(habitId: string): { done: number; total: number } {
+    return monthRate(data.value, habitId)
+  }
+
+  const totalCheckDays = computed(() => totalCheckInDays(data.value))
+  const moodDays = computed(() => data.value.moods.length)
+
+  // 习惯增删改
+  function addHabit(payload: { name: string; icon: string; color: string }) {
+    const now = Date.now()
+    data.value.habits.push({
+      id: uid(), name: payload.name, icon: payload.icon, color: payload.color,
+      status: 1, createTime: now, updateTime: now
+    })
+    persist()
+  }
+
+  function updateHabit(id: string, payload: { name: string; icon: string; color: string }) {
+    const h = data.value.habits.find((x) => x.id === id)
+    if (h) {
+      h.name = payload.name
+      h.icon = payload.icon
+      h.color = payload.color
+      h.updateTime = Date.now()
+      persist()
+    }
+  }
+
+  function toggleHabitStatus(id: string) {
+    const h = data.value.habits.find((x) => x.id === id)
+    if (h) {
+      h.status = h.status === 1 ? 0 : 1
+      h.updateTime = Date.now()
+      persist()
+    }
+  }
+
+  function deleteHabit(id: string) {
+    data.value.habits = data.value.habits.filter((h) => h.id !== id)
+    data.value.checkIns = data.value.checkIns.filter((c) => c.habitId !== id)
+    persist()
+  }
+
+  function login(email: string) {
+    data.value.account = { loggedIn: true, email }
+    persist()
+  }
+
+  function logout() {
+    data.value.account = { loggedIn: false, email: '' }
+    persist()
+  }
+
+  function setDarkMode(on: boolean) {
+    data.value.settings.darkMode = on
+    persist()
+    applyDarkMode()
+  }
+
+  function applyDarkMode() {
+    const dark = data.value.settings.darkMode
+    document.documentElement.classList.toggle('dark', dark)
+    const meta = document.querySelector('meta[name="theme-color"]')
+    if (meta) meta.setAttribute('content', dark ? '#1A1A1A' : '#4CAF93')
+  }
+
+  function clearAll() {
+    data.value = {
+      habits: [], checkIns: [], moods: [],
+      account: { loggedIn: false, email: '' },
+      settings: { darkMode: data.value.settings.darkMode },
+      demo: false, version: 1
+    }
+    persist()
+  }
+
+  function resetDemo() {
+    const demo = buildDemoData()
+    demo.settings.darkMode = data.value.settings.darkMode
+    data.value = demo
+    persist()
+  }
+
+  function importData(payload: AppData) {
+    data.value = payload
+    persist()
+    applyDarkMode()
+  }
+
+  function toggleDemoFlag() {
+    data.value.demo = !data.value.demo
+    persist()
+  }
+
+  return {
+    data, habits, allHabits, today, totalCheckDays, moodDays,
+    reload, toggleCheckIn, checked, setMood, removeMood, moodOf,
+    streak, total, rate,
+    addHabit, updateHabit, toggleHabitStatus, deleteHabit,
+    login, logout, setDarkMode, applyDarkMode,
+    clearAll, resetDemo, importData, toggleDemoFlag
+  }
+})

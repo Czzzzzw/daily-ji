@@ -1,1 +1,156 @@
-PHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCB7IGNvbXB1dGVkLCByZWYgfSBmcm9tICd2dWUnCmltcG9ydCB7IHVzZURhdGFTdG9yZSB9IGZyb20gJ0Avc3RvcmVzL2RhdGEnCmltcG9ydCB7IGJ1aWxkTW9udGhHcmlkLCBmb3JtYXREYXRlIH0gZnJvbSAnQC91dGlscy9kYXRlJwppbXBvcnQgeyBNT09EUyB9IGZyb20gJ0AvdXRpbHMvc3RvcmFnZScKaW1wb3J0IHR5cGUgeyBEYXlDZWxsIH0gZnJvbSAnQC90eXBlcycKaW1wb3J0IERheURldGFpbFNoZWV0IGZyb20gJ0AvY29tcG9uZW50cy9EYXlEZXRhaWxTaGVldC52dWUnCgpjb25zdCBzdG9yZSA9IHVzZURhdGFTdG9yZSgpCmNvbnN0IG5vdyA9IG5ldyBEYXRlKCkKY29uc3QgeWVhciA9IHJlZihub3cuZ2V0RnVsbFllYXIoKSkKY29uc3QgbW9udGggPSByZWYobm93LmdldE1vbnRoKCkgKyAxKQpjb25zdCB3ZWVrZGF5cyA9IFsn5LiAJywgJ+S6jCcsICfkuIknLCAn5ZubJywgJ+S6lCcsICflha0nLCAn5pelJ10KY29uc3Qgc2hvd0RldGFpbCA9IHJlZihmYWxzZSkKY29uc3QgZGV0YWlsRGF0ZSA9IHJlZignJykKCmNvbnN0IHRpdGxlID0gY29tcHV0ZWQoKCkgPT4gYCR7eWVhci52YWx1ZX3lubQke21vbnRoLnZhbHVlfeaciGApCmNvbnN0IGlzVG9kYXlNb250aCA9IGNvbXB1dGVkKCgpID0+IHllYXIudmFsdWUgPT09IG5vdy5nZXRGdWxsWWVhcigpICYmIG1vbnRoLnZhbHVlID09PSBub3cuZ2V0TW9udGgoKSArIDEpCgpjb25zdCBjZWxscyA9IGNvbXB1dGVkPERheUNlbGxbXT4oKCkgPT4gewogIGNvbnN0IGRhdGEgPSBzdG9yZS5kYXRhCiAgY29uc3QgY291bnRNYXA6IFJlY29yZDxzdHJpbmcsIG51bWJlcj4gPSB7fQogIGRhdGEuY2hlY2tJbnMuZm9yRWFjaCgoYykgPT4geyBjb3VudE1hcFtjLmRhdGVdID0gKGNvdW50TWFwW2MuZGF0ZV0gfHwgMCkgKyAxIH0pCiAgY29uc3QgbW9vZE1hcDogUmVjb3JkPHN0cmluZywgbnVtYmVyPiA9IHt9CiAgZGF0YS5tb29kcy5mb3JFYWNoKChtKSA9PiB7IG1vb2RNYXBbbS5kYXRlXSA9IG0ubGV2ZWwgfSkKICBjb25zdCB0b2RheSA9IGZvcm1hdERhdGUobmV3IERhdGUoKSkKCiAgcmV0dXJuIGJ1aWxkTW9udGhHcmlkKHllYXIudmFsdWUsIG1vbnRoLnZhbHVlKS5tYXAoKGMpID0+IHsKICAgIGNvbnN0IGNvdW50ID0gY291bnRNYXBbYy5kYXRlXSB8fCAwCiAgICBjb25zdCBsZXZlbCA9IG1vb2RNYXBbYy5kYXRlXSB8fCAwCiAgICBjb25zdCBtb29kID0gTU9PRFMuZmluZCgobSkgPT4gbS5sZXZlbCA9PT0gbGV2ZWwpCiAgICBjb25zdCBkb3RDb3VudCA9IE1hdGgubWluKDMsIGNvdW50KQogICAgY29uc3QgZG90czogbnVtYmVyW10gPSBbXQogICAgZm9yIChsZXQgaSA9IDA7IGkgPCBkb3RDb3VudDsgaSsrKSBkb3RzLnB1c2goaSkKICAgIHJldHVybiB7CiAgICAgIGRhdGU6IGMuZGF0ZSwgZGF5OiBjLmRheSwgY3VycmVudDogYy5jdXJyZW50LCBmdXR1cmU6IGMuZnV0dXJlLAogICAgICBpc1RvZGF5OiBjLmRhdGUgPT09IHRvZGF5LCBjb3VudCwgZG90cywgZXh0cmE6IGNvdW50ID4gMyA/IGNvdW50IC0gMyA6IDAsCiAgICAgIGxldmVsLCBtb29kQ29sb3I6IG1vb2Q/LmNvbG9yIHx8ICcnLCBtb29kU29mdDogbW9vZD8uc29mdCB8fCAnJwogICAgfQogIH0pCn0pCgpmdW5jdGlvbiBwcmV2TW9udGgoKSB7CiAgbW9udGgudmFsdWUtLQogIGlmIChtb250aC52YWx1ZSA8IDEpIHsgbW9udGgudmFsdWUgPSAxMjsgeWVhci52YWx1ZS0tIH0KfQpmdW5jdGlvbiBuZXh0TW9udGgoKSB7CiAgbW9udGgudmFsdWUrKwogIGlmIChtb250aC52YWx1ZSA+IDEyKSB7IG1vbnRoLnZhbHVlID0gMTsgeWVhci52YWx1ZSsrIH0KfQpmdW5jdGlvbiBiYWNrVG9Ub2RheSgpIHsKICBjb25zdCBkID0gbmV3IERhdGUoKQogIHllYXIudmFsdWUgPSBkLmdldEZ1bGxZZWFyKCkKICBtb250aC52YWx1ZSA9IGQuZ2V0TW9udGgoKSArIDEKfQpmdW5jdGlvbiBvbkRheVRhcChjZWxsOiBEYXlDZWxsKSB7CiAgaWYgKGNlbGwuZnV0dXJlKSByZXR1cm4KICBkZXRhaWxEYXRlLnZhbHVlID0gY2VsbC5kYXRlCiAgc2hvd0RldGFpbC52YWx1ZSA9IHRydWUKfQoKLy8g5bem5Y+z5ruR5Yqo5YiH5pyICmxldCBzdGFydFggPSAwLCBzdGFydFkgPSAwCmZ1bmN0aW9uIG9uVG91Y2hTdGFydChlOiBUb3VjaEV2ZW50KSB7CiAgc3RhcnRYID0gZS50b3VjaGVzWzBdLmNsaWVudFgKICBzdGFydFkgPSBlLnRvdWNoZXNbMF0uY2xpZW50WQp9CmZ1bmN0aW9uIG9uVG91Y2hFbmQoZTogVG91Y2hFdmVudCkgewogIGNvbnN0IGR4ID0gZS5jaGFuZ2VkVG91Y2hlc1swXS5jbGllbnRYIC0gc3RhcnRYCiAgY29uc3QgZHkgPSBlLmNoYW5nZWRUb3VjaGVzWzBdLmNsaWVudFkgLSBzdGFydFkKICBpZiAoTWF0aC5hYnMoZHgpID4gNjAgJiYgTWF0aC5hYnMoZHgpID4gTWF0aC5hYnMoZHkpICogMS41KSB7CiAgICBkeCA8IDAgPyBuZXh0TW9udGgoKSA6IHByZXZNb250aCgpCiAgfQp9Cjwvc2NyaXB0PgoKPHRlbXBsYXRlPgogIDxkaXYgY2xhc3M9ImNhbGVuZGFyLXZpZXciIEB0b3VjaHN0YXJ0LnBhc3NpdmU9Im9uVG91Y2hTdGFydCIgQHRvdWNoZW5kLnBhc3NpdmU9Im9uVG91Y2hFbmQiPgogICAgPGhlYWRlciBjbGFzcz0iaGVhZGVyIj4KICAgICAgPGRpdiBjbGFzcz0iaGVhZGVyLXRvcCI+CiAgICAgICAgPHNwYW4gY2xhc3M9ImhlYWRlci10aXRsZSI+e3sgdGl0bGUgfX08L3NwYW4+CiAgICAgICAgPGRpdiBjbGFzcz0ibmF2LWJ0bnMiPgogICAgICAgICAgPGJ1dHRvbiBjbGFzcz0ibmF2LWJ0biIgYXJpYS1sYWJlbD0i5LiK5LiA5pyIIiBAY2xpY2s9InByZXZNb250aCI+4oC5PC9idXR0b24+CiAgICAgICAgICA8YnV0dG9uIGNsYXNzPSJuYXYtYnRuIiBhcmlhLWxhYmVsPSLkuIvkuIDmnIgiIEBjbGljaz0ibmV4dE1vbnRoIj7igLo8L2J1dHRvbj4KICAgICAgICA8L2Rpdj4KICAgICAgPC9kaXY+CiAgICAgIDxidXR0b24gdi1pZj0iIWlzVG9kYXlNb250aCIgY2xhc3M9InRvZGF5LWxpbmsiIEBjbGljaz0iYmFja1RvVG9kYXkiPuWbnuWIsOS7iuWkqTwvYnV0dG9uPgogICAgPC9oZWFkZXI+CgogICAgPG1haW4gY2xhc3M9ImNvbnRlbnQiPgogICAgICA8ZGl2IGNsYXNzPSJjYXJkIGNhbGVuZGFyLWNhcmQiPgogICAgICAgIDxkaXYgY2xhc3M9IndlZWtkYXlzIj48c3BhbiB2LWZvcj0idyBpbiB3ZWVrZGF5cyIgOmtleT0idyIgY2xhc3M9IndlZWtkYXkiPnt7IHcgfX08L3NwYW4+PC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0iZ3JpZCI+CiAgICAgICAgICA8ZGl2CiAgICAgICAgICAgIHYtZm9yPSJjZWxsIGluIGNlbGxzIiA6a2V5PSJjZWxsLmRhdGUiCiAgICAgICAgICAgIGNsYXNzPSJjZWxsIgogICAgICAgICAgICA6Y2xhc3M9Insgb3RoZXI6ICFjZWxsLmN1cnJlbnQsIGZ1dHVyZTogY2VsbC5mdXR1cmUsIHRvZGF5OiBjZWxsLmlzVG9kYXkgfSIKICAgICAgICAgICAgOnN0eWxlPSJ7IGJhY2tncm91bmQ6IGNlbGwuY3VycmVudCAmJiBjZWxsLm1vb2RTb2Z0ID8gY2VsbC5tb29kU29mdCA6ICd0cmFuc3BhcmVudCcgfSIKICAgICAgICAgICAgQGNsaWNrPSJvbkRheVRhcChjZWxsKSIKICAgICAgICAgID4KICAgICAgICAgICAgPHNwYW4gY2xhc3M9ImRheS1udW0iPnt7IGNlbGwuZGF5IH19PC9zcGFuPgogICAgICAgICAgICA8ZGl2IHYtaWY9ImNlbGwuY291bnQgPiAwICYmICFjZWxsLmZ1dHVyZSIgY2xhc3M9ImRvdHMiPgogICAgICAgICAgICAgIDxzcGFuIHYtZm9yPSJkIGluIGNlbGwuZG90cyIgOmtleT0iZCIgY2xhc3M9ImRvdCIgOnN0eWxlPSJ7IGJhY2tncm91bmQ6IGNlbGwubW9vZENvbG9yIHx8ICd2YXIoLS1wcmltYXJ5KScgfSI+PC9zcGFuPgogICAgICAgICAgICAgIDxzcGFuIHYtaWY9ImNlbGwuZXh0cmEgPiAwIiBjbGFzcz0ibW9yZSI+K3t7IGNlbGwuZXh0cmEgfX08L3NwYW4+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PgoKICAgICAgPGRpdiBjbGFzcz0ibGVnZW5kIj4KICAgICAgICA8ZGl2IHYtZm9yPSJtIGluIE1PT0RTIiA6a2V5PSJtLmxldmVsIiBjbGFzcz0ibGVnZW5kLWl0ZW0iPgogICAgICAgICAgPHNwYW4gY2xhc3M9ImxlZ2VuZC1kb3QiIDpzdHlsZT0ieyBiYWNrZ3JvdW5kOiBtLnNvZnQsIGJvcmRlckNvbG9yOiBtLmNvbG9yIH0iPjwvc3Bhbj4KICAgICAgICAgIDxzcGFuIGNsYXNzPSJsZWdlbmQtdGV4dCI+e3sgbS5uYW1lIH19PC9zcGFuPgogICAgICAgIDwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImxlZ2VuZC1pdGVtIj4KICAgICAgICAgIDxzcGFuIGNsYXNzPSJsZWdlbmQtZG90IGNoZWNrLWRvdCI+PC9zcGFuPgogICAgICAgICAgPHNwYW4gY2xhc3M9ImxlZ2VuZC10ZXh0Ij7lnIbngrkgPSDlrozmiJDnmoTkuaDmg688L3NwYW4+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PgoKICAgICAgPGRpdiBjbGFzcz0idGlwIj7ngrnlh7vml6XmnJ/mn6XnnIvmmI7nu4bvvIzlj6/ooaXljaHkuI7kv67mlLnlv4Pmg4XvvJvlt6blj7Pmu5Hliqjml6XljobliIfmjaLmnIjku73jgII8L2Rpdj4KICAgIDwvbWFpbj4KCiAgICA8RGF5RGV0YWlsU2hlZXQgOnNob3c9InNob3dEZXRhaWwiIDpkYXRlPSJkZXRhaWxEYXRlIiBAY2xvc2U9InNob3dEZXRhaWwgPSBmYWxzZSIgLz4KICA8L2Rpdj4KPC90ZW1wbGF0ZT4KCjxzdHlsZSBzY29wZWQ+Ci5jYWxlbmRhci12aWV3IHsgbWluLWhlaWdodDogMTAwdmg7IGJhY2tncm91bmQ6IHZhcigtLWJnKTsgcGFkZGluZy1ib3R0b206IDcwcHg7IH0KLmhlYWRlciB7IHBhZGRpbmc6IDE2cHggMjBweCAxMnB4OyBiYWNrZ3JvdW5kOiB2YXIoLS1iZyk7IH0KLmhlYWRlci10b3AgeyBkaXNwbGF5OiBmbGV4OyBhbGlnbi1pdGVtczogY2VudGVyOyBqdXN0aWZ5LWNvbnRlbnQ6IHNwYWNlLWJldHdlZW47IH0KLmhlYWRlci10aXRsZSB7IGZvbnQtc2l6ZTogMjBweDsgZm9udC13ZWlnaHQ6IDgwMDsgY29sb3I6IHZhcigtLXRleHQtMSk7IH0KLm5hdi1idG5zIHsgZGlzcGxheTogZmxleDsgZ2FwOiA2cHg7IH0KLm5hdi1idG4geyB3aWR0aDogMzRweDsgaGVpZ2h0OiAzNHB4OyBib3JkZXItcmFkaXVzOiAxMHB4OyBiYWNrZ3JvdW5kOiB2YXIoLS1jYXJkKTsgYm94LXNoYWRvdzogMCAycHggNnB4IHJnYmEoMCwwLDAsMC4wNCk7IGJvcmRlcjogbm9uZTsgZm9udC1zaXplOiAyNHB4OyBjb2xvcjogdmFyKC0tdGV4dC0yKTsgbGluZS1oZWlnaHQ6IDE7IH0KLnRvZGF5LWxpbmsgeyBkaXNwbGF5OiBibG9jazsgbWFyZ2luLXRvcDogOHB4OyBmb250LXNpemU6IDEycHg7IGNvbG9yOiB2YXIoLS1wcmltYXJ5KTsgYmFja2dyb3VuZDogdHJhbnNwYXJlbnQ7IGJvcmRlcjogbm9uZTsgcGFkZGluZzogMDsgfQouY29udGVudCB7IHBhZGRpbmc6IDRweCAxNnB4IDIwcHg7IH0KLmNhbGVuZGFyLWNhcmQgeyBwYWRkaW5nOiAxMnB4IDhweCAxMHB4OyB9Ci53ZWVrZGF5cyB7IGRpc3BsYXk6IGZsZXg7IHBhZGRpbmc6IDAgNHB4IDhweDsgfQoud2Vla2RheSB7IGZsZXg6IDE7IHRleHQtYWxpZ246IGNlbnRlcjsgZm9udC1zaXplOiAxMnB4OyBjb2xvcjogdmFyKC0tdGV4dC0zKTsgfQouZ3JpZCB7IGRpc3BsYXk6IGZsZXg7IGZsZXgtd3JhcDogd3JhcDsgfQouY2VsbCB7IHdpZHRoOiBjYWxjKDEwMCUgLyA3KTsgaGVpZ2h0OiA1NHB4OyBkaXNwbGF5OiBmbGV4OyBmbGV4LWRpcmVjdGlvbjogY29sdW1uOyBhbGlnbi1pdGVtczogY2VudGVyOyBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsgYm9yZGVyLXJhZGl1czogOHB4OyBwb3NpdGlvbjogcmVsYXRpdmU7IGN1cnNvcjogcG9pbnRlcjsgfQouY2VsbC5vdGhlciAuZGF5LW51bSB7IGNvbG9yOiAjRDBEMEQwOyB9Ci5jZWxsLmZ1dHVyZSAuZGF5LW51bSB7IGNvbG9yOiAjQzhDQ0NFOyB9Ci5jZWxsLmZ1dHVyZSB7IGN1cnNvcjogZGVmYXVsdDsgfQouY2VsbC50b2RheSB7IGJvcmRlcjogMnB4IHNvbGlkIHZhcigtLXByaW1hcnkpOyB9Ci5kYXktbnVtIHsgZm9udC1zaXplOiAxNHB4OyBjb2xvcjogdmFyKC0tdGV4dC0xKTsgfQouZG90cyB7IGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBjZW50ZXI7IGdhcDogMnB4OyBtYXJnaW4tdG9wOiAzcHg7IGhlaWdodDogOHB4OyB9Ci5kb3QgeyB3aWR0aDogNXB4OyBoZWlnaHQ6IDVweDsgYm9yZGVyLXJhZGl1czogNTAlOyB9Ci5tb3JlIHsgZm9udC1zaXplOiA5cHg7IGNvbG9yOiB2YXIoLS10ZXh0LTIpOyB9Ci5sZWdlbmQgeyBkaXNwbGF5OiBmbGV4OyBmbGV4LXdyYXA6IHdyYXA7IGdhcDogN3B4IDEwcHg7IHBhZGRpbmc6IDEycHggNHB4IDZweDsgfQoubGVnZW5kLWl0ZW0geyBkaXNwbGF5OiBmbGV4OyBhbGlnbi1pdGVtczogY2VudGVyOyBnYXA6IDNweDsgfQoubGVnZW5kLWRvdCB7IHdpZHRoOiAxMHB4OyBoZWlnaHQ6IDEwcHg7IGJvcmRlci1yYWRpdXM6IDUwJTsgYm9yZGVyOiAxcHggc29saWQ7IH0KLmxlZ2VuZC1kb3QuY2hlY2stZG90IHsgYmFja2dyb3VuZDogdmFyKC0tcHJpbWFyeSk7IGJvcmRlci1jb2xvcjogdmFyKC0tcHJpbWFyeSk7IH0KLmxlZ2VuZC10ZXh0IHsgZm9udC1zaXplOiAxMXB4OyBjb2xvcjogdmFyKC0tdGV4dC0zKTsgfQoudGlwIHsgZm9udC1zaXplOiAxMXB4OyBjb2xvcjogdmFyKC0tdGV4dC0zKTsgbGluZS1oZWlnaHQ6IDEuNjsgcGFkZGluZzogOHB4IDRweDsgfQo8L3N0eWxlPgo=
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import { useDataStore } from '@/stores/data'
+import { buildMonthGrid, formatDate } from '@/utils/date'
+import { MOODS } from '@/utils/storage'
+import type { DayCell } from '@/types'
+import DayDetailSheet from '@/components/DayDetailSheet.vue'
+
+const store = useDataStore()
+const now = new Date()
+const year = ref(now.getFullYear())
+const month = ref(now.getMonth() + 1)
+const weekdays = ['一', '二', '三', '四', '五', '六', '日']
+const showDetail = ref(false)
+const detailDate = ref('')
+
+const title = computed(() => `${year.value}年${month.value}月`)
+const isTodayMonth = computed(() => year.value === now.getFullYear() && month.value === now.getMonth() + 1)
+
+const cells = computed<DayCell[]>(() => {
+  const data = store.data
+  const countMap: Record<string, number> = {}
+  data.checkIns.forEach((c) => { countMap[c.date] = (countMap[c.date] || 0) + 1 })
+  const moodMap: Record<string, number> = {}
+  data.moods.forEach((m) => { moodMap[m.date] = m.level })
+  const today = formatDate(new Date())
+
+  return buildMonthGrid(year.value, month.value).map((c) => {
+    const count = countMap[c.date] || 0
+    const level = moodMap[c.date] || 0
+    const mood = MOODS.find((m) => m.level === level)
+    const dotCount = Math.min(3, count)
+    const dots: number[] = []
+    for (let i = 0; i < dotCount; i++) dots.push(i)
+    return {
+      date: c.date, day: c.day, current: c.current, future: c.future,
+      isToday: c.date === today, count, dots, extra: count > 3 ? count - 3 : 0,
+      level, moodColor: mood?.color || '', moodSoft: mood?.soft || ''
+    }
+  })
+})
+
+function prevMonth() {
+  month.value--
+  if (month.value < 1) { month.value = 12; year.value-- }
+}
+function nextMonth() {
+  month.value++
+  if (month.value > 12) { month.value = 1; year.value++ }
+}
+function backToToday() {
+  const d = new Date()
+  year.value = d.getFullYear()
+  month.value = d.getMonth() + 1
+}
+function onDayTap(cell: DayCell) {
+  if (cell.future) return
+  detailDate.value = cell.date
+  showDetail.value = true
+}
+
+// 左右滑动切月
+let startX = 0, startY = 0
+function onTouchStart(e: TouchEvent) {
+  startX = e.touches[0].clientX
+  startY = e.touches[0].clientY
+}
+function onTouchEnd(e: TouchEvent) {
+  const dx = e.changedTouches[0].clientX - startX
+  const dy = e.changedTouches[0].clientY - startY
+  if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) {
+    dx < 0 ? nextMonth() : prevMonth()
+  }
+}
+</script>
+
+<template>
+  <div class="calendar-view" @touchstart.passive="onTouchStart" @touchend.passive="onTouchEnd">
+    <header class="header">
+      <div class="header-top">
+        <span class="header-title">{{ title }}</span>
+        <div class="nav-btns">
+          <button class="nav-btn" aria-label="上一月" @click="prevMonth">‹</button>
+          <button class="nav-btn" aria-label="下一月" @click="nextMonth">›</button>
+        </div>
+      </div>
+      <button v-if="!isTodayMonth" class="today-link" @click="backToToday">回到今天</button>
+    </header>
+
+    <main class="content">
+      <div class="card calendar-card">
+        <div class="weekdays"><span v-for="w in weekdays" :key="w" class="weekday">{{ w }}</span></div>
+        <div class="grid">
+          <div
+            v-for="cell in cells" :key="cell.date"
+            class="cell"
+            :class="{ other: !cell.current, future: cell.future, today: cell.isToday }"
+            :style="{ background: cell.current && cell.moodSoft ? cell.moodSoft : 'transparent' }"
+            @click="onDayTap(cell)"
+          >
+            <span class="day-num">{{ cell.day }}</span>
+            <div v-if="cell.count > 0 && !cell.future" class="dots">
+              <span v-for="d in cell.dots" :key="d" class="dot" :style="{ background: cell.moodColor || 'var(--primary)' }"></span>
+              <span v-if="cell.extra > 0" class="more">+{{ cell.extra }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="legend">
+        <div v-for="m in MOODS" :key="m.level" class="legend-item">
+          <span class="legend-dot" :style="{ background: m.soft, borderColor: m.color }"></span>
+          <span class="legend-text">{{ m.name }}</span>
+        </div>
+        <div class="legend-item">
+          <span class="legend-dot check-dot"></span>
+          <span class="legend-text">圆点 = 完成的习惯</span>
+        </div>
+      </div>
+
+      <div class="tip">点击日期查看明细，可补卡与修改心情；左右滑动日历切换月份。</div>
+    </main>
+
+    <DayDetailSheet :show="showDetail" :date="detailDate" @close="showDetail = false" />
+  </div>
+</template>
+
+<style scoped>
+.calendar-view { min-height: 100vh; background: var(--bg); padding-bottom: 70px; }
+.header { padding: 16px 20px 12px; background: var(--bg); }
+.header-top { display: flex; align-items: center; justify-content: space-between; }
+.header-title { font-size: 20px; font-weight: 800; color: var(--text-1); }
+.nav-btns { display: flex; gap: 6px; }
+.nav-btn { width: 34px; height: 34px; border-radius: 10px; background: var(--card); box-shadow: 0 2px 6px rgba(0,0,0,0.04); border: none; font-size: 24px; color: var(--text-2); line-height: 1; }
+.today-link { display: block; margin-top: 8px; font-size: 12px; color: var(--primary); background: transparent; border: none; padding: 0; }
+.content { padding: 4px 16px 20px; }
+.calendar-card { padding: 12px 8px 10px; }
+.weekdays { display: flex; padding: 0 4px 8px; }
+.weekday { flex: 1; text-align: center; font-size: 12px; color: var(--text-3); }
+.grid { display: flex; flex-wrap: wrap; }
+.cell { width: calc(100% / 7); height: 54px; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 8px; position: relative; cursor: pointer; }
+.cell.other .day-num { color: #D0D0D0; }
+.cell.future .day-num { color: #C8CCCE; }
+.cell.future { cursor: default; }
+.cell.today { border: 2px solid var(--primary); }
+.day-num { font-size: 14px; color: var(--text-1); }
+.dots { display: flex; align-items: center; gap: 2px; margin-top: 3px; height: 8px; }
+.dot { width: 5px; height: 5px; border-radius: 50%; }
+.more { font-size: 9px; color: var(--text-2); }
+.legend { display: flex; flex-wrap: wrap; gap: 7px 10px; padding: 12px 4px 6px; }
+.legend-item { display: flex; align-items: center; gap: 3px; }
+.legend-dot { width: 10px; height: 10px; border-radius: 50%; border: 1px solid; }
+.legend-dot.check-dot { background: var(--primary); border-color: var(--primary); }
+.legend-text { font-size: 11px; color: var(--text-3); }
+.tip { font-size: 11px; color: var(--text-3); line-height: 1.6; padding: 8px 4px; }
+</style>

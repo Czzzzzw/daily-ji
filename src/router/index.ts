@@ -1,1 +1,21 @@
-aW1wb3J0IHsgY3JlYXRlUm91dGVyLCBjcmVhdGVXZWJIYXNoSGlzdG9yeSB9IGZyb20gJ3Z1ZS1yb3V0ZXInCgovLyBoYXNoIOaooeW8j++8mkdpdEh1YiBQYWdlcyDpobnnm67pobXml6DpnIDmnI3liqHnq68gcmV3cml0ZQpjb25zdCByb3V0ZXIgPSBjcmVhdGVSb3V0ZXIoewogIGhpc3Rvcnk6IGNyZWF0ZVdlYkhhc2hIaXN0b3J5KCksCiAgcm91dGVzOiBbCiAgICB7IHBhdGg6ICcvJywgcmVkaXJlY3Q6ICcvdG9kYXknIH0sCiAgICB7IHBhdGg6ICcvdG9kYXknLCBuYW1lOiAndG9kYXknLCBjb21wb25lbnQ6ICgpID0+IGltcG9ydCgnQC92aWV3cy9Ub2RheVZpZXcudnVlJyksIG1ldGE6IHsgdGFiOiAndG9kYXknIH0gfSwKICAgIHsgcGF0aDogJy9jYWxlbmRhcicsIG5hbWU6ICdjYWxlbmRhcicsIGNvbXBvbmVudDogKCkgPT4gaW1wb3J0KCdAL3ZpZXdzL0NhbGVuZGFyVmlldy52dWUnKSwgbWV0YTogeyB0YWI6ICdjYWxlbmRhcicgfSB9LAogICAgeyBwYXRoOiAnL3N0YXRzJywgbmFtZTogJ3N0YXRzJywgY29tcG9uZW50OiAoKSA9PiBpbXBvcnQoJ0Avdmlld3MvU3RhdHNWaWV3LnZ1ZScpLCBtZXRhOiB7IHRhYjogJ3N0YXRzJyB9IH0sCiAgICB7IHBhdGg6ICcvbWluZScsIG5hbWU6ICdtaW5lJywgY29tcG9uZW50OiAoKSA9PiBpbXBvcnQoJ0Avdmlld3MvTWluZVZpZXcudnVlJyksIG1ldGE6IHsgdGFiOiAnbWluZScgfSB9LAogICAgeyBwYXRoOiAnL2hhYml0LW1hbmFnZScsIG5hbWU6ICdoYWJpdC1tYW5hZ2UnLCBjb21wb25lbnQ6ICgpID0+IGltcG9ydCgnQC92aWV3cy9IYWJpdE1hbmFnZVZpZXcudnVlJykgfSwKICAgIHsgcGF0aDogJy9sb2dpbicsIG5hbWU6ICdsb2dpbicsIGNvbXBvbmVudDogKCkgPT4gaW1wb3J0KCdAL3ZpZXdzL0xvZ2luVmlldy52dWUnKSB9LAogICAgeyBwYXRoOiAnL2Fib3V0JywgbmFtZTogJ2Fib3V0JywgY29tcG9uZW50OiAoKSA9PiBpbXBvcnQoJ0Avdmlld3MvQWJvdXRWaWV3LnZ1ZScpIH0KICBdLAogIHNjcm9sbEJlaGF2aW9yKCkgewogICAgcmV0dXJuIHsgdG9wOiAwIH0KICB9Cn0pCgpleHBvcnQgZGVmYXVsdCByb3V0ZXIK
+import { createRouter, createWebHashHistory } from 'vue-router'
+
+// hash 模式：GitHub Pages 项目页无需服务端 rewrite
+const router = createRouter({
+  history: createWebHashHistory(),
+  routes: [
+    { path: '/', redirect: '/today' },
+    { path: '/today', name: 'today', component: () => import('@/views/TodayView.vue'), meta: { tab: 'today' } },
+    { path: '/calendar', name: 'calendar', component: () => import('@/views/CalendarView.vue'), meta: { tab: 'calendar' } },
+    { path: '/stats', name: 'stats', component: () => import('@/views/StatsView.vue'), meta: { tab: 'stats' } },
+    { path: '/mine', name: 'mine', component: () => import('@/views/MineView.vue'), meta: { tab: 'mine' } },
+    { path: '/habit-manage', name: 'habit-manage', component: () => import('@/views/HabitManageView.vue') },
+    { path: '/login', name: 'login', component: () => import('@/views/LoginView.vue') },
+    { path: '/about', name: 'about', component: () => import('@/views/AboutView.vue') }
+  ],
+  scrollBehavior() {
+    return { top: 0 }
+  }
+})
+
+export default router

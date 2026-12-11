@@ -1,1 +1,96 @@
-PHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCB7IHJlZiwgd2F0Y2ggfSBmcm9tICd2dWUnCmltcG9ydCB0eXBlIHsgSGFiaXQgfSBmcm9tICdAL3R5cGVzJwppbXBvcnQgeyBJQ09OX09QVElPTlMsIENPTE9SX09QVElPTlMgfSBmcm9tICdAL3V0aWxzL3N0b3JhZ2UnCgpjb25zdCBwcm9wcyA9IGRlZmluZVByb3BzPHsgc2hvdzogYm9vbGVhbjsgaGFiaXQ6IEhhYml0IHwgbnVsbCB9PigpCmNvbnN0IGVtaXQgPSBkZWZpbmVFbWl0czx7CiAgY2xvc2U6IFtdCiAgc3VibWl0OiBbcGF5bG9hZDogeyBpZDogc3RyaW5nOyBuYW1lOiBzdHJpbmc7IGljb246IHN0cmluZzsgY29sb3I6IHN0cmluZyB9XQp9PigpCgpjb25zdCBuYW1lID0gcmVmKCcnKQpjb25zdCBpY29uID0gcmVmKCfwn5OWJykKY29uc3QgY29sb3IgPSByZWYoJyM0Q0FGOTMnKQpjb25zdCBpc0VkaXQgPSByZWYoZmFsc2UpCgp3YXRjaCgoKSA9PiBbcHJvcHMuc2hvdywgcHJvcHMuaGFiaXRdLCAoKSA9PiB7CiAgaWYgKHByb3BzLnNob3cpIHsKICAgIGlzRWRpdC52YWx1ZSA9ICEhcHJvcHMuaGFiaXQ/LmlkCiAgICBuYW1lLnZhbHVlID0gcHJvcHMuaGFiaXQ/Lm5hbWUgfHwgJycKICAgIGljb24udmFsdWUgPSBwcm9wcy5oYWJpdD8uaWNvbiB8fCAn8J+TlicKICAgIGNvbG9yLnZhbHVlID0gcHJvcHMuaGFiaXQ/LmNvbG9yIHx8ICcjNENBRjkzJwogIH0KfSwgeyBpbW1lZGlhdGU6IHRydWUgfSkKCmZ1bmN0aW9uIHN1Ym1pdCgpIHsKICBjb25zdCB0cmltbWVkID0gbmFtZS52YWx1ZS50cmltKCkKICBpZiAoIXRyaW1tZWQpIHsKICAgIGFsZXJ0KCfor7fovpPlhaXkuaDmg6/lkI3np7AnKQogICAgcmV0dXJuCiAgfQogIGVtaXQoJ3N1Ym1pdCcsIHsgaWQ6IHByb3BzLmhhYml0Py5pZCB8fCAnJywgbmFtZTogdHJpbW1lZCwgaWNvbjogaWNvbi52YWx1ZSwgY29sb3I6IGNvbG9yLnZhbHVlIH0pCn0KPC9zY3JpcHQ+Cgo8dGVtcGxhdGU+CiAgPGRpdiB2LWlmPSJzaG93IiBjbGFzcz0ibWFzayIgQGNsaWNrLnNlbGY9ImVtaXQoJ2Nsb3NlJykiPgogICAgPGRpdiBjbGFzcz0iYm90dG9tLXNoZWV0Ij4KICAgICAgPGRpdiBjbGFzcz0ic2hlZXQtaGFuZGxlIj48L2Rpdj4KICAgICAgPGRpdiBjbGFzcz0ic2hlZXQtaGVhZGVyIj4KICAgICAgICA8c3BhbiBjbGFzcz0ic2hlZXQtdGl0bGUiPnt7IGlzRWRpdCA/ICfnvJbovpHkuaDmg68nIDogJ+aWsOWinuS5oOaDrycgfX08L3NwYW4+CiAgICAgICAgPGJ1dHRvbiBjbGFzcz0iY2xvc2UtYnRuIiBAY2xpY2s9ImVtaXQoJ2Nsb3NlJykiPsOXPC9idXR0b24+CiAgICAgIDwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJzaGVldC1ib2R5Ij4KICAgICAgICA8ZGl2IGNsYXNzPSJmaWVsZCI+CiAgICAgICAgICA8ZGl2IGNsYXNzPSJmaWVsZC1sYWJlbCI+5Lmg5oOv5ZCN56ewPC9kaXY+CiAgICAgICAgICA8aW5wdXQgdi1tb2RlbD0ibmFtZSIgY2xhc3M9Im5hbWUtaW5wdXQiIG1heGxlbmd0aD0iMjAiIHBsYWNlaG9sZGVyPSLkvovlpoLvvJrmmajpl7TpmIXor7sgMjAg5YiG6ZKfIiAvPgogICAgICAgIDwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImZpZWxkIj4KICAgICAgICAgIDxkaXYgY2xhc3M9ImZpZWxkLWxhYmVsIj7lm77moIc8L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3M9Imljb24tZ3JpZCI+CiAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICB2LWZvcj0iaWMgaW4gSUNPTl9PUFRJT05TIiA6a2V5PSJpYyIKICAgICAgICAgICAgICBjbGFzcz0iaWNvbi1jZWxsIiA6Y2xhc3M9InsgYWN0aXZlOiBpY29uID09PSBpYyB9IgogICAgICAgICAgICAgIEBjbGljaz0iaWNvbiA9IGljIgogICAgICAgICAgICA+e3sgaWMgfX08L2J1dHRvbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImZpZWxkIj4KICAgICAgICAgIDxkaXYgY2xhc3M9ImZpZWxkLWxhYmVsIj7popzoibLmoIfnrb48L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3M9ImNvbG9yLXJvdyI+CiAgICAgICAgICAgIDxidXR0b24KICAgICAgICAgICAgICB2LWZvcj0iYyBpbiBDT0xPUl9PUFRJT05TIiA6a2V5PSJjIgogICAgICAgICAgICAgIGNsYXNzPSJjb2xvci1jZWxsIiA6Y2xhc3M9InsgYWN0aXZlOiBjb2xvciA9PT0gYyB9IgogICAgICAgICAgICAgIDpzdHlsZT0ieyBiYWNrZ3JvdW5kOiBjIH0iCiAgICAgICAgICAgICAgQGNsaWNrPSJjb2xvciA9IGMiCiAgICAgICAgICAgID48c3BhbiB2LWlmPSJjb2xvciA9PT0gYyI+4pyTPC9zcGFuPjwvYnV0dG9uPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJzaGVldC1hY3Rpb25zIj4KICAgICAgICA8YnV0dG9uIGNsYXNzPSJidG4gYnRuLWdob3N0IiBAY2xpY2s9ImVtaXQoJ2Nsb3NlJykiPuWPlua2iDwvYnV0dG9uPgogICAgICAgIDxidXR0b24gY2xhc3M9ImJ0biBidG4tcHJpbWFyeSIgQGNsaWNrPSJzdWJtaXQiPnt7IGlzRWRpdCA/ICfkv53lrZjkv67mlLknIDogJ+a3u+WKoOS5oOaDrycgfX08L2J1dHRvbj4KICAgICAgPC9kaXY+CiAgICA8L2Rpdj4KICA8L2Rpdj4KPC90ZW1wbGF0ZT4KCjxzdHlsZSBzY29wZWQ+Ci5zaGVldC1oZWFkZXIgeyBkaXNwbGF5OiBmbGV4OyBhbGlnbi1pdGVtczogY2VudGVyOyBqdXN0aWZ5LWNvbnRlbnQ6IHNwYWNlLWJldHdlZW47IHBhZGRpbmc6IDEycHggMjBweCAxMHB4OyBib3JkZXItYm90dG9tOiAxcHggc29saWQgdmFyKC0tYm9yZGVyKTsgfQouc2hlZXQtdGl0bGUgeyBmb250LXNpemU6IDE3cHg7IGZvbnQtd2VpZ2h0OiA3MDA7IGNvbG9yOiB2YXIoLS10ZXh0LTEpOyB9Ci5jbG9zZS1idG4geyB3aWR0aDogMzBweDsgaGVpZ2h0OiAzMHB4OyBib3JkZXItcmFkaXVzOiA1MCU7IGJvcmRlcjogbm9uZTsgYmFja2dyb3VuZDogdmFyKC0tYm9yZGVyKTsgY29sb3I6IHZhcigtLXRleHQtMyk7IGZvbnQtc2l6ZTogMjBweDsgfQouc2hlZXQtYm9keSB7IHBhZGRpbmc6IDE0cHggMjBweDsgb3ZlcmZsb3cteTogYXV0bzsgbWF4LWhlaWdodDogNTh2aDsgfQouZmllbGQgeyBtYXJnaW4tYm90dG9tOiAyMHB4OyB9Ci5maWVsZC1sYWJlbCB7IGZvbnQtc2l6ZTogMTNweDsgY29sb3I6IHZhcigtLXRleHQtMik7IG1hcmdpbi1ib3R0b206IDhweDsgfQoubmFtZS1pbnB1dCB7IHdpZHRoOiAxMDAlOyBoZWlnaHQ6IDQ0cHg7IGJhY2tncm91bmQ6IHZhcigtLWJvcmRlcik7IGJvcmRlci1yYWRpdXM6IDEwcHg7IHBhZGRpbmc6IDAgMTRweDsgZm9udC1zaXplOiAxNHB4OyBjb2xvcjogdmFyKC0tdGV4dC0xKTsgYm9yZGVyOiBub25lOyBvdXRsaW5lOiBub25lOyB9Ci5uYW1lLWlucHV0OjpwbGFjZWhvbGRlciB7IGNvbG9yOiB2YXIoLS10ZXh0LTMpOyB9Ci5pY29uLWdyaWQgeyBkaXNwbGF5OiBncmlkOyBncmlkLXRlbXBsYXRlLWNvbHVtbnM6IHJlcGVhdCg1LCAxZnIpOyBnYXA6IDhweDsgfQouaWNvbi1jZWxsIHsgaGVpZ2h0OiA0NnB4OyBib3JkZXItcmFkaXVzOiAxMHB4OyBib3JkZXI6IDJweCBzb2xpZCB2YXIoLS1ib3JkZXIpOyBiYWNrZ3JvdW5kOiB0cmFuc3BhcmVudDsgZm9udC1zaXplOiAyMnB4OyB9Ci5pY29uLWNlbGwuYWN0aXZlIHsgYm9yZGVyLWNvbG9yOiB2YXIoLS1wcmltYXJ5KTsgYmFja2dyb3VuZDogdmFyKC0tcHJpbWFyeS1zb2Z0KTsgfQouY29sb3Itcm93IHsgZGlzcGxheTogZmxleDsgZ2FwOiAxMHB4OyBmbGV4LXdyYXA6IHdyYXA7IH0KLmNvbG9yLWNlbGwgeyB3aWR0aDogMzRweDsgaGVpZ2h0OiAzNHB4OyBib3JkZXItcmFkaXVzOiA1MCU7IGJvcmRlcjogbm9uZTsgY29sb3I6ICNmZmY7IGZvbnQtc2l6ZTogMTZweDsgfQouY29sb3ItY2VsbC5hY3RpdmUgeyBib3gtc2hhZG93OiAwIDAgMCAzcHggdmFyKC0tY2FyZCksIDAgMCAwIDVweCBjdXJyZW50Q29sb3I7IH0KLnNoZWV0LWFjdGlvbnMgeyBkaXNwbGF5OiBmbGV4OyBnYXA6IDEwcHg7IHBhZGRpbmc6IDEycHggMjBweDsgYm9yZGVyLXRvcDogMXB4IHNvbGlkIHZhcigtLWJvcmRlcik7IH0KLnNoZWV0LWFjdGlvbnMgLmJ0biB7IGZsZXg6IDE7IG1hcmdpbjogMDsgfQo8L3N0eWxlPgo=
+<script setup lang="ts">
+import { ref, watch } from 'vue'
+import type { Habit } from '@/types'
+import { ICON_OPTIONS, COLOR_OPTIONS } from '@/utils/storage'
+
+const props = defineProps<{ show: boolean; habit: Habit | null }>()
+const emit = defineEmits<{
+  close: []
+  submit: [payload: { id: string; name: string; icon: string; color: string }]
+}>()
+
+const name = ref('')
+const icon = ref('📖')
+const color = ref('#4CAF93')
+const isEdit = ref(false)
+
+watch(() => [props.show, props.habit], () => {
+  if (props.show) {
+    isEdit.value = !!props.habit?.id
+    name.value = props.habit?.name || ''
+    icon.value = props.habit?.icon || '📖'
+    color.value = props.habit?.color || '#4CAF93'
+  }
+}, { immediate: true })
+
+function submit() {
+  const trimmed = name.value.trim()
+  if (!trimmed) {
+    alert('请输入习惯名称')
+    return
+  }
+  emit('submit', { id: props.habit?.id || '', name: trimmed, icon: icon.value, color: color.value })
+}
+</script>
+
+<template>
+  <div v-if="show" class="mask" @click.self="emit('close')">
+    <div class="bottom-sheet">
+      <div class="sheet-handle"></div>
+      <div class="sheet-header">
+        <span class="sheet-title">{{ isEdit ? '编辑习惯' : '新增习惯' }}</span>
+        <button class="close-btn" @click="emit('close')">×</button>
+      </div>
+      <div class="sheet-body">
+        <div class="field">
+          <div class="field-label">习惯名称</div>
+          <input v-model="name" class="name-input" maxlength="20" placeholder="例如：晨间阅读 20 分钟" />
+        </div>
+        <div class="field">
+          <div class="field-label">图标</div>
+          <div class="icon-grid">
+            <button
+              v-for="ic in ICON_OPTIONS" :key="ic"
+              class="icon-cell" :class="{ active: icon === ic }"
+              @click="icon = ic"
+            >{{ ic }}</button>
+          </div>
+        </div>
+        <div class="field">
+          <div class="field-label">颜色标签</div>
+          <div class="color-row">
+            <button
+              v-for="c in COLOR_OPTIONS" :key="c"
+              class="color-cell" :class="{ active: color === c }"
+              :style="{ background: c }"
+              @click="color = c"
+            ><span v-if="color === c">✓</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="sheet-actions">
+        <button class="btn btn-ghost" @click="emit('close')">取消</button>
+        <button class="btn btn-primary" @click="submit">{{ isEdit ? '保存修改' : '添加习惯' }}</button>
+      </div>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+.sheet-header { display: flex; align-items: center; justify-content: space-between; padding: 12px 20px 10px; border-bottom: 1px solid var(--border); }
+.sheet-title { font-size: 17px; font-weight: 700; color: var(--text-1); }
+.close-btn { width: 30px; height: 30px; border-radius: 50%; border: none; background: var(--border); color: var(--text-3); font-size: 20px; }
+.sheet-body { padding: 14px 20px; overflow-y: auto; max-height: 58vh; }
+.field { margin-bottom: 20px; }
+.field-label { font-size: 13px; color: var(--text-2); margin-bottom: 8px; }
+.name-input { width: 100%; height: 44px; background: var(--border); border-radius: 10px; padding: 0 14px; font-size: 14px; color: var(--text-1); border: none; outline: none; }
+.name-input::placeholder { color: var(--text-3); }
+.icon-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; }
+.icon-cell { height: 46px; border-radius: 10px; border: 2px solid var(--border); background: transparent; font-size: 22px; }
+.icon-cell.active { border-color: var(--primary); background: var(--primary-soft); }
+.color-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.color-cell { width: 34px; height: 34px; border-radius: 50%; border: none; color: #fff; font-size: 16px; }
+.color-cell.active { box-shadow: 0 0 0 3px var(--card), 0 0 0 5px currentColor; }
+.sheet-actions { display: flex; gap: 10px; padding: 12px 20px; border-top: 1px solid var(--border); }
+.sheet-actions .btn { flex: 1; margin: 0; }
+</style>

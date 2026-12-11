@@ -1,1 +1,46 @@
-IyDml6XluLjnuqogwrcgSDUKCuS5oOaDr+aJk+WNoSArIOaDhee7quiusOW9leW3peWFt++8jOS+neaNruOAiuS6p+WTgeiuvuiuoeaWh+ahoyBWMi4w44CL5LiO6aOe5Lmm5Y6f5Z6L5a6e546w44CCVnVlIDMgKyBWaXRlICsgVHlwZVNjcmlwdCArIFBpbmlh77yM5pWw5o2u5a2Y5LqO5rWP6KeI5ZmoIGxvY2FsU3RvcmFnZeOAggoKIyMg5pys5Zyw5byA5Y+RCgpgYGBiYXNoCm5wbSBpbnN0YWxsCm5wbSBydW4gZGV2CmBgYAoK5rWP6KeI5Zmo5omT5byA57uI56uv6L6T5Ye655qE5Zyw5Z2A77yI6buY6K6kIGh0dHA6Ly9sb2NhbGhvc3Q6NTE3M++8ieOAggoKIyMg5p6E5bu6CgpgYGBiYXNoCm5wbSBydW4gYnVpbGQKYGBgCgrkuqfnianlnKggYGRpc3QvYO+8jOWPr+ebtOaOpemDqOe9suWIsOS7u+aEj+mdmeaAgeaJmOeuoe+8iEdpdEh1YiBQYWdlc+OAgVZlcmNlbOOAgU5ldGxpZnkg562J77yJ44CCCgojIyDpg6jnvbLliLAgR2l0SHViIFBhZ2VzCgrmnKzpobnnm67lt7LphY3nva4gR2l0SHViIEFjdGlvbnPvvIhgLmdpdGh1Yi93b3JrZmxvd3MvZGVwbG95LnltbGDvvInvvIzmjqjpgIHljbPoh6rliqjmnoTlu7rpg6jnvbLvvJoKCjEuIOWcqCBHaXRIdWIg5paw5bu65LuT5bqT77yI5L6L5aaCIGBkYWlseS1yZWNvcmQtaDVg77yJ44CCCjIuIOWwhuacrOebruW9leWGheWuueaOqOmAgeWIsOS7k+W6k+eahCBgbWFpbmAg5oiWIGBtYXN0ZXJgIOWIhuaUr++8mgogICBgYGBiYXNoCiAgIGNkIGg1CiAgIGdpdCBpbml0CiAgIGdpdCBhZGQgLgogICBnaXQgY29tbWl0IC1tICJpbml0aWFsIGNvbW1pdCIKICAgZ2l0IHJlbW90ZSBhZGQgb3JpZ2luIGh0dHBzOi8vZ2l0aHViLmNvbS885L2g55qE55So5oi35ZCNPi9kYWlseS1yZWNvcmQtaDUuZ2l0CiAgIGdpdCBwdXNoIC11IG9yaWdpbiBtYWluCiAgIGBgYAozLiDov5vlhaXku5PlupMgKipTZXR0aW5ncyDihpIgUGFnZXMqKu+8jEJ1aWxkIGFuZCBkZXBsb3ltZW50IOKGkiBTb3VyY2Ug6YCJ5oupICoqR2l0SHViIEFjdGlvbnMqKuOAggo0LiDnrYnlvoUgQWN0aW9ucyDov5DooYzlrozmiJDvvIzorr/pl64gYGh0dHBzOi8vPOS9oOeahOeUqOaIt+WQjT4uZ2l0aHViLmlvL2RhaWx5LXJlY29yZC1oNS9g44CCCgo+IOi3r+eUseS9v+eUqCBoYXNoIOaooeW8j++8iGAvdG9kYXlgIOKGkiBgIy90b2RheWDvvInvvIzml6DpnIDmnI3liqHnq68gcmV3cml0Ze+8jOWIt+aWsOmhtemdouS4jeS8miA0MDTjgIIKCiMjIOaVsOaNruS4juWKn+iDveivtOaYjgoKLSDpppbmrKHmiZPlvIDoh6rliqjpooTnva7kuI7ljp/lnovkuIDoh7TnmoTmvJTnpLrmlbDmja7vvIg1IOS4quS5oOaDr+OAgTQ2IOWkqeaJk+WNoeOAgTM3IOWkqeW/g+aDheiusOW9le+8ieOAggotIOWcqOOAjOaIkeeahCDihpIg5pWw5o2u5aSH5Lu9IOKGkiDmuIXnqbrmiYDmnInmlbDmja7jgI3lj6/ku47pm7blvIDlp4vvvJvmuIXnqbrlkI7lj6/ku47mtY/op4jlmajmjqfliLblj7DmiafooYwgYGxvY2FsU3RvcmFnZS5yZW1vdmVJdGVtKCdzdHJvbmdfbW9vZF9kYXRhX3YxJylgIOW5tuWIt+aWsOaBouWkjea8lOekuuaVsOaNruOAggotIOeZu+W9leS4juS6keerr+WQjOatpeS4uuWJjeerr+aooeaLn++8jOS4jei/nuaOpeecn+WunuWQjuerr++8m+aJgOacieaVsOaNruS7heWtmOacrOacuua1j+iniOWZqOOAggotIOa3seiJsuaooeW8j+WcqOOAjOaIkeeahCDihpIg6YCa55So6K6+572u44CN5YiH5o2i44CCCg==
+# 日常纪 · H5
+
+习惯打卡 + 情绪记录工具，依据《产品设计文档 V2.0》与飞书原型实现。Vue 3 + Vite + TypeScript + Pinia，数据存于浏览器 localStorage。
+
+## 本地开发
+
+```bash
+npm install
+npm run dev
+```
+
+浏览器打开终端输出的地址（默认 http://localhost:5173）。
+
+## 构建
+
+```bash
+npm run build
+```
+
+产物在 `dist/`，可直接部署到任意静态托管（GitHub Pages、Vercel、Netlify 等）。
+
+## 部署到 GitHub Pages
+
+本项目已配置 GitHub Actions（`.github/workflows/deploy.yml`），推送即自动构建部署：
+
+1. 在 GitHub 新建仓库（例如 `daily-record-h5`）。
+2. 将本目录内容推送到仓库的 `main` 或 `master` 分支：
+   ```bash
+   cd h5
+   git init
+   git add .
+   git commit -m "initial commit"
+   git remote add origin https://github.com/<你的用户名>/daily-record-h5.git
+   git push -u origin main
+   ```
+3. 进入仓库 **Settings → Pages**，Build and deployment → Source 选择 **GitHub Actions**。
+4. 等待 Actions 运行完成，访问 `https://<你的用户名>.github.io/daily-record-h5/`。
+
+> 路由使用 hash 模式（`/today` → `#/today`），无需服务端 rewrite，刷新页面不会 404。
+
+## 数据与功能说明
+
+- 首次打开自动预置与原型一致的演示数据（5 个习惯、46 天打卡、37 天心情记录）。
+- 在「我的 → 数据备份 → 清空所有数据」可从零开始；清空后可从浏览器控制台执行 `localStorage.removeItem('strong_mood_data_v1')` 并刷新恢复演示数据。
+- 登录与云端同步为前端模拟，不连接真实后端；所有数据仅存本机浏览器。
+- 深色模式在「我的 → 通用设置」切换。

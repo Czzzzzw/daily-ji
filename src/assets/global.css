@@ -1,1 +1,107 @@
-Lyog5YWo5bGA5Li76aKY5Y+Y6YeP77ya5rWF6ImyIC8g5rex6ImyICovCjpyb290IHsKICAtLXByaW1hcnk6ICM0Q0FGOTM7CiAgLS1wcmltYXJ5LXNvZnQ6ICNFOEY1RjA7CiAgLS1iZzogI0Y3RjhGQTsKICAtLWNhcmQ6ICNGRkZGRkY7CiAgLS10ZXh0LTE6ICMzMzMzMzM7CiAgLS10ZXh0LTI6ICM2NjY2NjY7CiAgLS10ZXh0LTM6ICM5OTk5OTk7CiAgLS1ib3JkZXI6ICNFRUYwRjI7CiAgLS1zaGFkb3c6IDAgNHB4IDIwcHggcmdiYSgwLCAwLCAwLCAwLjAzKTsKICAtLXNhZmUtYm90dG9tOiBlbnYoc2FmZS1hcmVhLWluc2V0LWJvdHRvbSwgMHB4KTsKfQoKOnJvb3QuZGFyayB7CiAgLS1wcmltYXJ5OiAjNENBRjkzOwogIC0tcHJpbWFyeS1zb2Z0OiAjMjQzRDM2OwogIC0tYmc6ICMxQTFBMUE7CiAgLS1jYXJkOiAjMkEyQTJBOwogIC0tdGV4dC0xOiAjRjJGMkYyOwogIC0tdGV4dC0yOiAjQzRDNEM0OwogIC0tdGV4dC0zOiAjOEE4QThBOwogIC0tYm9yZGVyOiAjM0EzQTNBOwogIC0tc2hhZG93OiAwIDRweCAyMHB4IHJnYmEoMCwgMCwgMCwgMC4yKTsKfQoKKiB7IGJveC1zaXppbmc6IGJvcmRlci1ib3g7IH0KCmh0bWwsIGJvZHkgewogIG1hcmdpbjogMDsKICBwYWRkaW5nOiAwOwogIG1pbi1oZWlnaHQ6IDEwMCU7CiAgYmFja2dyb3VuZDogI0U4RUJFRTsKICBjb2xvcjogdmFyKC0tdGV4dC0xKTsKICBmb250LWZhbWlseTogLWFwcGxlLXN5c3RlbSwgQmxpbmtNYWNTeXN0ZW1Gb250LCAiSGVsdmV0aWNhIE5ldWUiLCAiUGluZ0ZhbmcgU0MiLCAiTWljcm9zb2Z0IFlhSGVpIiwgc2Fucy1zZXJpZjsKICBmb250LXNpemU6IDE0cHg7CiAgbGluZS1oZWlnaHQ6IDEuNTsKICAtd2Via2l0LWZvbnQtc21vb3RoaW5nOiBhbnRpYWxpYXNlZDsKfQoKOnJvb3QuZGFyayBodG1sLCA6cm9vdC5kYXJrIGJvZHkgeyBiYWNrZ3JvdW5kOiAjMTExOyB9CgojYXBwIHsgbWluLWhlaWdodDogMTAwdmg7IH0KCmJ1dHRvbiwgaW5wdXQsIHRleHRhcmVhIHsgZm9udC1mYW1pbHk6IGluaGVyaXQ7IH0KYnV0dG9uIHsgY3Vyc29yOiBwb2ludGVyOyB9CgovKiDpmpDol4/mu5rliqjmnaHkvYbkv53nlZnmu5rliqggKi8KOjotd2Via2l0LXNjcm9sbGJhciB7IHdpZHRoOiAwOyBoZWlnaHQ6IDA7IH0KCi8qIOWNoeeJh+mAmueUqCAqLwouY2FyZCB7CiAgYmFja2dyb3VuZDogdmFyKC0tY2FyZCk7CiAgYm9yZGVyLXJhZGl1czogMTZweDsKICBib3gtc2hhZG93OiB2YXIoLS1zaGFkb3cpOwp9CgovKiDpga7nvakgKi8KLm1hc2sgewogIHBvc2l0aW9uOiBmaXhlZDsKICBpbnNldDogMDsKICBiYWNrZ3JvdW5kOiByZ2JhKDAsIDAsIDAsIDAuNCk7CiAgei1pbmRleDogMTAwOwp9CgovKiDlupXpg6jlvLnlsYIgKi8KLmJvdHRvbS1zaGVldCB7CiAgcG9zaXRpb246IGZpeGVkOwogIGxlZnQ6IDUwJTsKICBib3R0b206IDA7CiAgdHJhbnNmb3JtOiB0cmFuc2xhdGVYKC01MCUpOwogIHdpZHRoOiAxMDAlOwogIG1heC13aWR0aDogNDgwcHg7CiAgei1pbmRleDogMTAxOwogIGJhY2tncm91bmQ6IHZhcigtLWNhcmQpOwogIGJvcmRlci1yYWRpdXM6IDIwcHggMjBweCAwIDA7CiAgbWF4LWhlaWdodDogODJ2aDsKICBkaXNwbGF5OiBmbGV4OwogIGZsZXgtZGlyZWN0aW9uOiBjb2x1bW47CiAgcGFkZGluZy1ib3R0b206IHZhcigtLXNhZmUtYm90dG9tKTsKICBhbmltYXRpb246IHNoZWV0VXAgMC4yNXMgZWFzZS1vdXQ7Cn0KCkBrZXlmcmFtZXMgc2hlZXRVcCB7CiAgZnJvbSB7IHRyYW5zZm9ybTogdHJhbnNsYXRlKC01MCUsIDEwMCUpOyB9CiAgdG8geyB0cmFuc2Zvcm06IHRyYW5zbGF0ZSgtNTAlLCAwKTsgfQp9Cgouc2hlZXQtaGFuZGxlIHsKICB3aWR0aDogMzZweDsKICBoZWlnaHQ6IDRweDsKICBib3JkZXItcmFkaXVzOiA0cHg7CiAgYmFja2dyb3VuZDogI0UwRTBFMDsKICBtYXJnaW46IDhweCBhdXRvIDJweDsKICBmbGV4LXNocmluazogMDsKfQoKLyog6YCa55So5oyJ6ZKuICovCi5idG4gewogIGhlaWdodDogNDJweDsKICBib3JkZXI6IG5vbmU7CiAgYm9yZGVyLXJhZGl1czogMTBweDsKICBmb250LXNpemU6IDE0cHg7CiAgcGFkZGluZzogMCAyMHB4Owp9Ci5idG4tcHJpbWFyeSB7IGJhY2tncm91bmQ6IHZhcigtLXByaW1hcnkpOyBjb2xvcjogI2ZmZjsgfQouYnRuLWdob3N0IHsgYmFja2dyb3VuZDogdmFyKC0tYm9yZGVyKTsgY29sb3I6IHZhcigtLXRleHQtMik7IH0K
+/* 全局主题变量：浅色 / 深色 */
+:root {
+  --primary: #4CAF93;
+  --primary-soft: #E8F5F0;
+  --bg: #F7F8FA;
+  --card: #FFFFFF;
+  --text-1: #333333;
+  --text-2: #666666;
+  --text-3: #999999;
+  --border: #EEF0F2;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+:root.dark {
+  --primary: #4CAF93;
+  --primary-soft: #243D36;
+  --bg: #1A1A1A;
+  --card: #2A2A2A;
+  --text-1: #F2F2F2;
+  --text-2: #C4C4C4;
+  --text-3: #8A8A8A;
+  --border: #3A3A3A;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #E8EBEE;
+  color: var(--text-1);
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+:root.dark html, :root.dark body { background: #111; }
+
+#app { min-height: 100vh; }
+
+button, input, textarea { font-family: inherit; }
+button { cursor: pointer; }
+
+/* 隐藏滚动条但保留滚动 */
+::-webkit-scrollbar { width: 0; height: 0; }
+
+/* 卡片通用 */
+.card {
+  background: var(--card);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+/* 遮罩 */
+.mask {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 100;
+}
+
+/* 底部弹层 */
+.bottom-sheet {
+  position: fixed;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 100%;
+  max-width: 480px;
+  z-index: 101;
+  background: var(--card);
+  border-radius: 20px 20px 0 0;
+  max-height: 82vh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: var(--safe-bottom);
+  animation: sheetUp 0.25s ease-out;
+}
+
+@keyframes sheetUp {
+  from { transform: translate(-50%, 100%); }
+  to { transform: translate(-50%, 0); }
+}
+
+.sheet-handle {
+  width: 36px;
+  height: 4px;
+  border-radius: 4px;
+  background: #E0E0E0;
+  margin: 8px auto 2px;
+  flex-shrink: 0;
+}
+
+/* 通用按钮 */
+.btn {
+  height: 42px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  padding: 0 20px;
+}
+.btn-primary { background: var(--primary); color: #fff; }
+.btn-ghost { background: var(--border); color: var(--text-2); }

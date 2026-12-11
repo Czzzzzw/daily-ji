@@ -1,1 +1,7 @@
-Ly8vIDxyZWZlcmVuY2UgdHlwZXM9InZpdGUvY2xpZW50IiAvPgoKZGVjbGFyZSBtb2R1bGUgJyoudnVlJyB7CiAgaW1wb3J0IHR5cGUgeyBEZWZpbmVDb21wb25lbnQgfSBmcm9tICd2dWUnCiAgY29uc3QgY29tcG9uZW50OiBEZWZpbmVDb21wb25lbnQ8UmVjb3JkPHN0cmluZywgdW5rbm93bj4sIFJlY29yZDxzdHJpbmcsIHVua25vd24+LCB1bmtub3duPgogIGV4cG9ydCBkZWZhdWx0IGNvbXBvbmVudAp9Cg==
+/// <reference types="vite/client" />
+
+declare module '*.vue' {
+  import type { DefineComponent } from 'vue'
+  const component: DefineComponent<Record<string, unknown>, Record<string, unknown>, unknown>
+  export default component
+}

@@ -1,1 +1,15 @@
-aW1wb3J0IHsgY3JlYXRlQXBwIH0gZnJvbSAndnVlJwppbXBvcnQgeyBjcmVhdGVQaW5pYSB9IGZyb20gJ3BpbmlhJwppbXBvcnQgQXBwIGZyb20gJy4vQXBwLnZ1ZScKaW1wb3J0IHJvdXRlciBmcm9tICcuL3JvdXRlcicKaW1wb3J0IHsgdXNlRGF0YVN0b3JlIH0gZnJvbSAnLi9zdG9yZXMvZGF0YScKaW1wb3J0ICcuL2Fzc2V0cy9nbG9iYWwuY3NzJwoKY29uc3QgYXBwID0gY3JlYXRlQXBwKEFwcCkKYXBwLnVzZShjcmVhdGVQaW5pYSgpKQphcHAudXNlKHJvdXRlcikKCi8vIOWIneWni+WMlua3seiJsuaooeW8jwp1c2VEYXRhU3RvcmUoKS5hcHBseURhcmtNb2RlKCkKCmFwcC5tb3VudCgnI2FwcCcpCg==
+import { createApp } from 'vue'
+import { createPinia } from 'pinia'
+import App from './App.vue'
+import router from './router'
+import { useDataStore } from './stores/data'
+import './assets/global.css'
+
+const app = createApp(App)
+app.use(createPinia())
+app.use(router)
+
+// 初始化深色模式
+useDataStore().applyDarkMode()
+
+app.mount('#app')

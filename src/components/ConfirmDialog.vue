@@ -1,1 +1,41 @@
-PHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CndpdGhEZWZhdWx0cyhkZWZpbmVQcm9wczx7CiAgc2hvdzogYm9vbGVhbgogIHRpdGxlPzogc3RyaW5nCiAgY29udGVudD86IHN0cmluZwogIGNvbmZpcm1UZXh0Pzogc3RyaW5nCiAgY2FuY2VsVGV4dD86IHN0cmluZwogIGRhbmdlcj86IGJvb2xlYW4KfT4oKSwgewogIHRpdGxlOiAn56Gu6K6k5pON5L2cJywKICBjb250ZW50OiAnJywKICBjb25maXJtVGV4dDogJ+ehruiupCcsCiAgY2FuY2VsVGV4dDogJ+WPlua2iCcsCiAgZGFuZ2VyOiBmYWxzZQp9KQoKY29uc3QgZW1pdCA9IGRlZmluZUVtaXRzPHsgY2FuY2VsOiBbXTsgY29uZmlybTogW10gfT4oKQo8L3NjcmlwdD4KCjx0ZW1wbGF0ZT4KICA8ZGl2IHYtaWY9InNob3ciIGNsYXNzPSJtYXNrIiBAY2xpY2suc2VsZj0iZW1pdCgnY2FuY2VsJykiPgogICAgPGRpdiBjbGFzcz0iZGlhbG9nIj4KICAgICAgPGRpdiBjbGFzcz0iZGlhbG9nLXRpdGxlIj57eyB0aXRsZSB9fTwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJkaWFsb2ctY29udGVudCI+e3sgY29udGVudCB9fTwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJkaWFsb2ctYWN0aW9ucyI+CiAgICAgICAgPGJ1dHRvbiBjbGFzcz0iYnRuIGJ0bi1naG9zdCIgQGNsaWNrPSJlbWl0KCdjYW5jZWwnKSI+e3sgY2FuY2VsVGV4dCB9fTwvYnV0dG9uPgogICAgICAgIDxidXR0b24gY2xhc3M9ImJ0biIgOmNsYXNzPSJkYW5nZXIgPyAnYnRuLWRhbmdlcicgOiAnYnRuLXByaW1hcnknIiBAY2xpY2s9ImVtaXQoJ2NvbmZpcm0nKSI+e3sgY29uZmlybVRleHQgfX08L2J1dHRvbj4KICAgICAgPC9kaXY+CiAgICA8L2Rpdj4KICA8L2Rpdj4KPC90ZW1wbGF0ZT4KCjxzdHlsZSBzY29wZWQ+Ci5tYXNrIHsgZGlzcGxheTogZmxleDsgYWxpZ24taXRlbXM6IGNlbnRlcjsganVzdGlmeS1jb250ZW50OiBjZW50ZXI7IHBhZGRpbmc6IDIwcHg7IH0KLmRpYWxvZyB7IHdpZHRoOiAxMDAlOyBtYXgtd2lkdGg6IDMyMHB4OyBiYWNrZ3JvdW5kOiB2YXIoLS1jYXJkKTsgYm9yZGVyLXJhZGl1czogMThweDsgcGFkZGluZzogMjZweCAyMnB4IDE4cHg7IGJveC1zaGFkb3c6IDAgMTJweCA0MHB4IHJnYmEoMCwwLDAsMC4xMik7IH0KLmRpYWxvZy10aXRsZSB7IGZvbnQtc2l6ZTogMTdweDsgZm9udC13ZWlnaHQ6IDcwMDsgY29sb3I6IHZhcigtLXRleHQtMSk7IHRleHQtYWxpZ246IGNlbnRlcjsgbWFyZ2luLWJvdHRvbTogMTBweDsgfQouZGlhbG9nLWNvbnRlbnQgeyBmb250LXNpemU6IDEzcHg7IGNvbG9yOiB2YXIoLS10ZXh0LTIpOyBsaW5lLWhlaWdodDogMS42OyB0ZXh0LWFsaWduOiBjZW50ZXI7IG1hcmdpbi1ib3R0b206IDIycHg7IH0KLmRpYWxvZy1hY3Rpb25zIHsgZGlzcGxheTogZmxleDsgZ2FwOiAxMHB4OyB9Ci5kaWFsb2ctYWN0aW9ucyAuYnRuIHsgZmxleDogMTsgbWFyZ2luOiAwOyB9Ci5idG4tZGFuZ2VyIHsgYmFja2dyb3VuZDogI0U1NzM3MzsgY29sb3I6ICNmZmY7IGJvcmRlcjogbm9uZTsgYm9yZGVyLXJhZGl1czogMTBweDsgfQo8L3N0eWxlPgo=
+<script setup lang="ts">
+withDefaults(defineProps<{
+  show: boolean
+  title?: string
+  content?: string
+  confirmText?: string
+  cancelText?: string
+  danger?: boolean
+}>(), {
+  title: '确认操作',
+  content: '',
+  confirmText: '确认',
+  cancelText: '取消',
+  danger: false
+})
+
+const emit = defineEmits<{ cancel: []; confirm: [] }>()
+</script>
+
+<template>
+  <div v-if="show" class="mask" @click.self="emit('cancel')">
+    <div class="dialog">
+      <div class="dialog-title">{{ title }}</div>
+      <div class="dialog-content">{{ content }}</div>
+      <div class="dialog-actions">
+        <button class="btn btn-ghost" @click="emit('cancel')">{{ cancelText }}</button>
+        <button class="btn" :class="danger ? 'btn-danger' : 'btn-primary'" @click="emit('confirm')">{{ confirmText }}</button>
+      </div>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+.mask { display: flex; align-items: center; justify-content: center; padding: 20px; }
+.dialog { width: 100%; max-width: 320px; background: var(--card); border-radius: 18px; padding: 26px 22px 18px; box-shadow: 0 12px 40px rgba(0,0,0,0.12); }
+.dialog-title { font-size: 17px; font-weight: 700; color: var(--text-1); text-align: center; margin-bottom: 10px; }
+.dialog-content { font-size: 13px; color: var(--text-2); line-height: 1.6; text-align: center; margin-bottom: 22px; }
+.dialog-actions { display: flex; gap: 10px; }
+.dialog-actions .btn { flex: 1; margin: 0; }
+.btn-danger { background: #E57373; color: #fff; border: none; border-radius: 10px; }
+</style>

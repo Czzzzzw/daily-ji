@@ -1,1 +1,91 @@
-PHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCB7IE1PT0RTIH0gZnJvbSAnQC91dGlscy9zdG9yYWdlJwoKY29uc3QgcHJvcHMgPSB3aXRoRGVmYXVsdHMoZGVmaW5lUHJvcHM8ewogIG1vZGVsVmFsdWU6IG51bWJlcgogIHJlbWFyazogc3RyaW5nCiAgcGxhY2Vob2xkZXI/OiBzdHJpbmcKICBlZGl0YWJsZT86IGJvb2xlYW4KfT4oKSwgewogIHBsYWNlaG9sZGVyOiAn5YWI6YCJ5LiA5Liq5b+D5oOF77yM5YaN5YaZ54K55LuA5LmI77yI6YCJ5aGr77yJJywKICBlZGl0YWJsZTogdHJ1ZQp9KQoKY29uc3QgZW1pdCA9IGRlZmluZUVtaXRzPHsKICAndXBkYXRlOm1vZGVsVmFsdWUnOiBbdmFsdWU6IG51bWJlcl0KICAndXBkYXRlOnJlbWFyayc6IFt2YWx1ZTogc3RyaW5nXQp9PigpCgpmdW5jdGlvbiBzZWxlY3QobGV2ZWw6IG51bWJlcikgewogIGVtaXQoJ3VwZGF0ZTptb2RlbFZhbHVlJywgcHJvcHMubW9kZWxWYWx1ZSA9PT0gbGV2ZWwgPyAwIDogbGV2ZWwpCn0KCmZ1bmN0aW9uIG9uSW5wdXQoZTogRXZlbnQpIHsKICBlbWl0KCd1cGRhdGU6cmVtYXJrJywgKGUudGFyZ2V0IGFzIEhUTUxUZXh0QXJlYUVsZW1lbnQpLnZhbHVlKQp9Cjwvc2NyaXB0PgoKPHRlbXBsYXRlPgogIDxkaXYgY2xhc3M9Im1vb2QtcGlja2VyIj4KICAgIDxkaXYgY2xhc3M9Im1vb2Qtcm93Ij4KICAgICAgPGJ1dHRvbgogICAgICAgIHYtZm9yPSJtIGluIE1PT0RTIgogICAgICAgIDprZXk9Im0ubGV2ZWwiCiAgICAgICAgY2xhc3M9Im1vb2QtaXRlbSIKICAgICAgICA6Y2xhc3M9Insgc2VsZWN0ZWQ6IG1vZGVsVmFsdWUgPT09IG0ubGV2ZWwgfSIKICAgICAgICA6c3R5bGU9InsKICAgICAgICAgIGJhY2tncm91bmQ6IG1vZGVsVmFsdWUgPT09IG0ubGV2ZWwgPyBtLnNvZnQgOiAndmFyKC0tYm9yZGVyKScsCiAgICAgICAgICBib3JkZXJDb2xvcjogbW9kZWxWYWx1ZSA9PT0gbS5sZXZlbCA/IG0uY29sb3IgOiAndHJhbnNwYXJlbnQnCiAgICAgICAgfSIKICAgICAgICBAY2xpY2s9InNlbGVjdChtLmxldmVsKSIKICAgICAgPgogICAgICAgIDxzcGFuIGNsYXNzPSJlbW9qaSIgOnN0eWxlPSJ7IGJhY2tncm91bmQ6IG0uY29sb3IgfSI+e3sgbS5lbW9qaSB9fTwvc3Bhbj4KICAgICAgICA8c3BhbiBjbGFzcz0ibW9vZC1uYW1lIiA6c3R5bGU9InsgY29sb3I6IG1vZGVsVmFsdWUgPT09IG0ubGV2ZWwgPyBtLmNvbG9yIDogJ3ZhcigtLXRleHQtMiknIH0iPnt7IG0ubmFtZSB9fTwvc3Bhbj4KICAgICAgPC9idXR0b24+CiAgICA8L2Rpdj4KICAgIDxkaXYgY2xhc3M9InJlbWFyay1ib3giPgogICAgICA8dGV4dGFyZWEKICAgICAgICB2LWlmPSJlZGl0YWJsZSIKICAgICAgICBjbGFzcz0icmVtYXJrLWlucHV0IgogICAgICAgIDp2YWx1ZT0icmVtYXJrIgogICAgICAgIG1heGxlbmd0aD0iMjAwIgogICAgICAgIDpwbGFjZWhvbGRlcj0icGxhY2Vob2xkZXIiCiAgICAgICAgQGlucHV0PSJvbklucHV0IgogICAgICAvPgogICAgICA8c3BhbiB2LWVsc2UgY2xhc3M9InJlbWFyay1yZWFkb25seSI+e3sgcmVtYXJrIHx8ICfmmoLml6DlpIfms6gnIH19PC9zcGFuPgogICAgICA8c3BhbiBjbGFzcz0iY291bnRlciI+e3sgcmVtYXJrLmxlbmd0aCB9fS8yMDA8L3NwYW4+CiAgICA8L2Rpdj4KICA8L2Rpdj4KPC90ZW1wbGF0ZT4KCjxzdHlsZSBzY29wZWQ+Ci5tb29kLXJvdyB7IGRpc3BsYXk6IGZsZXg7IGp1c3RpZnktY29udGVudDogc3BhY2UtYmV0d2VlbjsgbWFyZ2luLWJvdHRvbTogMTJweDsgfQoubW9vZC1pdGVtIHsKICBmbGV4OiAxOwogIGRpc3BsYXk6IGZsZXg7CiAgZmxleC1kaXJlY3Rpb246IGNvbHVtbjsKICBhbGlnbi1pdGVtczogY2VudGVyOwogIHBhZGRpbmc6IDEwcHggMnB4IDhweDsKICBib3JkZXItcmFkaXVzOiAxMnB4OwogIGJvcmRlcjogMnB4IHNvbGlkIHRyYW5zcGFyZW50OwogIG1hcmdpbjogMCAycHg7CiAgYmFja2dyb3VuZDogdHJhbnNwYXJlbnQ7CiAgdHJhbnNpdGlvbjogdHJhbnNmb3JtIDAuMTVzOwp9Ci5tb29kLWl0ZW06YWN0aXZlIHsgdHJhbnNmb3JtOiBzY2FsZSgwLjk0KTsgfQouZW1vamkgewogIHdpZHRoOiAzOHB4OyBoZWlnaHQ6IDM4cHg7IGJvcmRlci1yYWRpdXM6IDUwJTsKICBjb2xvcjogI2ZmZjsgZm9udC1zaXplOiAyMnB4OwogIGRpc3BsYXk6IGZsZXg7IGFsaWduLWl0ZW1zOiBjZW50ZXI7IGp1c3RpZnktY29udGVudDogY2VudGVyOwogIG1hcmdpbi1ib3R0b206IDZweDsgYm94LXNoYWRvdzogMCAzcHggOHB4IHJnYmEoMCwwLDAsMC4wOCk7Cn0KLm1vb2QtbmFtZSB7IGZvbnQtc2l6ZTogMTJweDsgbGluZS1oZWlnaHQ6IDEuMjsgfQoucmVtYXJrLWJveCB7IHBvc2l0aW9uOiByZWxhdGl2ZTsgYmFja2dyb3VuZDogdmFyKC0tYm9yZGVyKTsgYm9yZGVyLXJhZGl1czogMTJweDsgcGFkZGluZzogMTJweCAxMnB4IDIwcHg7IG1pbi1oZWlnaHQ6IDY0cHg7IH0KLnJlbWFyay1pbnB1dCwgLnJlbWFyay1yZWFkb25seSB7CiAgd2lkdGg6IDEwMCU7IGZvbnQtc2l6ZTogMTRweDsgY29sb3I6IHZhcigtLXRleHQtMSk7CiAgbGluZS1oZWlnaHQ6IDEuNTsgbWluLWhlaWdodDogNDJweDsgYm9yZGVyOiBub25lOyBiYWNrZ3JvdW5kOiB0cmFuc3BhcmVudDsgcmVzaXplOiBub25lOyBvdXRsaW5lOiBub25lOwp9Ci5yZW1hcmstaW5wdXQ6OnBsYWNlaG9sZGVyIHsgY29sb3I6IHZhcigtLXRleHQtMyk7IH0KLnJlbWFyay1yZWFkb25seSB7IGNvbG9yOiB2YXIoLS10ZXh0LTIpOyB9Ci5jb3VudGVyIHsgcG9zaXRpb246IGFic29sdXRlOyByaWdodDogMTBweDsgYm90dG9tOiA2cHg7IGZvbnQtc2l6ZTogMTFweDsgY29sb3I6IHZhcigtLXRleHQtMyk7IH0KPC9zdHlsZT4K
+<script setup lang="ts">
+import { MOODS } from '@/utils/storage'
+
+const props = withDefaults(defineProps<{
+  modelValue: number
+  remark: string
+  placeholder?: string
+  editable?: boolean
+}>(), {
+  placeholder: '先选一个心情，再写点什么（选填）',
+  editable: true
+})
+
+const emit = defineEmits<{
+  'update:modelValue': [value: number]
+  'update:remark': [value: string]
+}>()
+
+function select(level: number) {
+  emit('update:modelValue', props.modelValue === level ? 0 : level)
+}
+
+function onInput(e: Event) {
+  emit('update:remark', (e.target as HTMLTextAreaElement).value)
+}
+</script>
+
+<template>
+  <div class="mood-picker">
+    <div class="mood-row">
+      <button
+        v-for="m in MOODS"
+        :key="m.level"
+        class="mood-item"
+        :class="{ selected: modelValue === m.level }"
+        :style="{
+          background: modelValue === m.level ? m.soft : 'var(--border)',
+          borderColor: modelValue === m.level ? m.color : 'transparent'
+        }"
+        @click="select(m.level)"
+      >
+        <span class="emoji" :style="{ background: m.color }">{{ m.emoji }}</span>
+        <span class="mood-name" :style="{ color: modelValue === m.level ? m.color : 'var(--text-2)' }">{{ m.name }}</span>
+      </button>
+    </div>
+    <div class="remark-box">
+      <textarea
+        v-if="editable"
+        class="remark-input"
+        :value="remark"
+        maxlength="200"
+        :placeholder="placeholder"
+        @input="onInput"
+      />
+      <span v-else class="remark-readonly">{{ remark || '暂无备注' }}</span>
+      <span class="counter">{{ remark.length }}/200</span>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+.mood-row { display: flex; justify-content: space-between; margin-bottom: 12px; }
+.mood-item {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 2px 8px;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  margin: 0 2px;
+  background: transparent;
+  transition: transform 0.15s;
+}
+.mood-item:active { transform: scale(0.94); }
+.emoji {
+  width: 38px; height: 38px; border-radius: 50%;
+  color: #fff; font-size: 22px;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 6px; box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+.mood-name { font-size: 12px; line-height: 1.2; }
+.remark-box { position: relative; background: var(--border); border-radius: 12px; padding: 12px 12px 20px; min-height: 64px; }
+.remark-input, .remark-readonly {
+  width: 100%; font-size: 14px; color: var(--text-1);
+  line-height: 1.5; min-height: 42px; border: none; background: transparent; resize: none; outline: none;
+}
+.remark-input::placeholder { color: var(--text-3); }
+.remark-readonly { color: var(--text-2); }
+.counter { position: absolute; right: 10px; bottom: 6px; font-size: 11px; color: var(--text-3); }
+</style>

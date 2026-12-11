@@ -1,1 +1,74 @@
-PHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCB7IHJlZiwgb25Vbm1vdW50ZWQgfSBmcm9tICd2dWUnCmltcG9ydCB7IHVzZVJvdXRlciB9IGZyb20gJ3Z1ZS1yb3V0ZXInCmltcG9ydCB7IHVzZURhdGFTdG9yZSB9IGZyb20gJ0Avc3RvcmVzL2RhdGEnCgpjb25zdCBzdG9yZSA9IHVzZURhdGFTdG9yZSgpCmNvbnN0IHJvdXRlciA9IHVzZVJvdXRlcigpCgpjb25zdCBlbWFpbCA9IHJlZignJykKY29uc3QgY29kZSA9IHJlZignJykKY29uc3QgY291bnRkb3duID0gcmVmKDApCmxldCB0aW1lcjogbnVtYmVyIHwgbnVsbCA9IG51bGwKCm9uVW5tb3VudGVkKCgpID0+IHsgaWYgKHRpbWVyKSBjbGVhckludGVydmFsKHRpbWVyKSB9KQoKZnVuY3Rpb24gc2VuZENvZGUoKSB7CiAgaWYgKCFlbWFpbC52YWx1ZS5pbmNsdWRlcygnQCcpKSB7IGFsZXJ0KCfor7fovpPlhaXmnInmlYjpgq7nrrEnKTsgcmV0dXJuIH0KICBjb3VudGRvd24udmFsdWUgPSA2MAogIGFsZXJ0KCfpqozor4HnoIHlt7Llj5HpgIHvvIjmqKHmi5/vvInvvJoxMjM0NTYnKQogIHRpbWVyID0gd2luZG93LnNldEludGVydmFsKCgpID0+IHsKICAgIGNvdW50ZG93bi52YWx1ZS0tCiAgICBpZiAoY291bnRkb3duLnZhbHVlIDw9IDAgJiYgdGltZXIpIHsgY2xlYXJJbnRlcnZhbCh0aW1lcik7IHRpbWVyID0gbnVsbCB9CiAgfSwgMTAwMCkKfQoKZnVuY3Rpb24gZG9Mb2dpbigpIHsKICBpZiAoIWVtYWlsLnZhbHVlLmluY2x1ZGVzKCdAJykpIHsgYWxlcnQoJ+ivt+i+k+WFpeacieaViOmCrueusScpOyByZXR1cm4gfQogIGlmICghY29kZS52YWx1ZSkgeyBhbGVydCgn6K+36L6T5YWl6aqM6K+B56CBJyk7IHJldHVybiB9CiAgc3RvcmUubG9naW4oZW1haWwudmFsdWUpCiAgYWxlcnQoJ+eZu+W9leaIkOWKn++8iOaooeaLn++8iScpCiAgcm91dGVyLmJhY2soKQp9Cjwvc2NyaXB0PgoKPHRlbXBsYXRlPgogIDxkaXYgY2xhc3M9ImxvZ2luLXZpZXciPgogICAgPGRpdiBjbGFzcz0ibG9naW4tYm94Ij4KICAgICAgPGRpdiBjbGFzcz0ibG9naW4tbG9nbyI+8J+MvzwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJsb2dpbi10aXRsZSI+55m75b2V5ZCM5q2l5pWw5o2uPC9kaXY+CiAgICAgIDxkaXYgY2xhc3M9ImxvZ2luLXN1YiI+6YKu566x6aqM6K+B56CB55m75b2V77yM5peg6ZyA5a+G56CB77yI5qih5ouf77yJPC9kaXY+CgogICAgICA8ZGl2IGNsYXNzPSJmaWVsZCI+CiAgICAgICAgPGRpdiBjbGFzcz0iZmllbGQtbGFiZWwiPumCrueuseWcsOWdgDwvZGl2PgogICAgICAgIDxpbnB1dCB2LW1vZGVsPSJlbWFpbCIgY2xhc3M9ImlucHV0IiB0eXBlPSJ0ZXh0IiBwbGFjZWhvbGRlcj0ieW91ckBlbWFpbC5jb20iIC8+CiAgICAgIDwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJmaWVsZCI+CiAgICAgICAgPGRpdiBjbGFzcz0iZmllbGQtbGFiZWwiPumqjOivgeeggTwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9ImNvZGUtcm93Ij4KICAgICAgICAgIDxpbnB1dCB2LW1vZGVsPSJjb2RlIiBjbGFzcz0iaW5wdXQgY29kZS1pbnB1dCIgdHlwZT0ibnVtYmVyIiBwbGFjZWhvbGRlcj0i6K+36L6T5YWlIDYg5L2N6aqM6K+B56CBIiAvPgogICAgICAgICAgPGJ1dHRvbiBjbGFzcz0iY29kZS1idG4iIEBjbGljaz0ic2VuZENvZGUiPnt7IGNvdW50ZG93biA+IDAgPyBjb3VudGRvd24gKyAncycgOiAn6I635Y+W6aqM6K+B56CBJyB9fTwvYnV0dG9uPgogICAgICAgIDwvZGl2PgogICAgICA8L2Rpdj4KCiAgICAgIDxidXR0b24gY2xhc3M9ImxvZ2luLWJ0biIgQGNsaWNrPSJkb0xvZ2luIj7nmbvlvZU8L2J1dHRvbj4KICAgICAgPGRpdiBjbGFzcz0idGlwIj7mvJTnpLrniYjvvJrngrnlh7vojrflj5bpqozor4HnoIHkvJrmj5DnpLrmqKHmi5/pqozor4HnoIHvvIzovpPlhaXku7vmhI8gNiDkvY3mlbDlrZfljbPlj6/nmbvlvZXjgILmnKzpobXpnaLkuI3ov57mjqXnnJ/lrp7lkI7nq6/vvIzmlbDmja7ku4XlrZjmnKzlnLDjgII8L2Rpdj4KICAgIDwvZGl2PgogIDwvZGl2Pgo8L3RlbXBsYXRlPgoKPHN0eWxlIHNjb3BlZD4KLmxvZ2luLXZpZXcgeyBtaW4taGVpZ2h0OiAxMDB2aDsgYmFja2dyb3VuZDogdmFyKC0tYmcpOyB9Ci5sb2dpbi1ib3ggeyBwYWRkaW5nOiA2MHB4IDI4cHg7IH0KLmxvZ2luLWxvZ28geyBmb250LXNpemU6IDUycHg7IHRleHQtYWxpZ246IGNlbnRlcjsgfQoubG9naW4tdGl0bGUgeyBmb250LXNpemU6IDIycHg7IGZvbnQtd2VpZ2h0OiA4MDA7IGNvbG9yOiB2YXIoLS10ZXh0LTEpOyB0ZXh0LWFsaWduOiBjZW50ZXI7IG1hcmdpbi10b3A6IDEycHg7IH0KLmxvZ2luLXN1YiB7IGZvbnQtc2l6ZTogMTJweDsgY29sb3I6IHZhcigtLXRleHQtMyk7IHRleHQtYWxpZ246IGNlbnRlcjsgbWFyZ2luLXRvcDogNnB4OyBtYXJnaW4tYm90dG9tOiA0MHB4OyB9Ci5maWVsZCB7IG1hcmdpbi1ib3R0b206IDE4cHg7IH0KLmZpZWxkLWxhYmVsIHsgZm9udC1zaXplOiAxM3B4OyBjb2xvcjogdmFyKC0tdGV4dC0yKTsgbWFyZ2luLWJvdHRvbTogN3B4OyB9Ci5pbnB1dCB7IHdpZHRoOiAxMDAlOyBoZWlnaHQ6IDQ2cHg7IGJhY2tncm91bmQ6IHZhcigtLWNhcmQpOyBib3JkZXI6IDFweCBzb2xpZCB2YXIoLS1ib3JkZXIpOyBib3JkZXItcmFkaXVzOiAxMHB4OyBwYWRkaW5nOiAwIDE0cHg7IGZvbnQtc2l6ZTogMTRweDsgY29sb3I6IHZhcigtLXRleHQtMSk7IG91dGxpbmU6IG5vbmU7IH0KLmNvZGUtcm93IHsgZGlzcGxheTogZmxleDsgZ2FwOiA4cHg7IH0KLmNvZGUtaW5wdXQgeyBmbGV4OiAxOyB9Ci5jb2RlLWJ0biB7IHdpZHRoOiAxMTBweDsgaGVpZ2h0OiA0NnB4OyBib3JkZXItcmFkaXVzOiAxMHB4OyBiYWNrZ3JvdW5kOiB2YXIoLS1wcmltYXJ5LXNvZnQpOyBjb2xvcjogdmFyKC0tcHJpbWFyeSk7IGJvcmRlcjogbm9uZTsgZm9udC1zaXplOiAxM3B4OyBmbGV4LXNocmluazogMDsgfQoubG9naW4tYnRuIHsgd2lkdGg6IDEwMCU7IGhlaWdodDogNDhweDsgYmFja2dyb3VuZDogdmFyKC0tcHJpbWFyeSk7IGNvbG9yOiAjZmZmOyBmb250LXNpemU6IDE1cHg7IGZvbnQtd2VpZ2h0OiA2MDA7IGJvcmRlcjogbm9uZTsgYm9yZGVyLXJhZGl1czogMTJweDsgbWFyZ2luLXRvcDogMTBweDsgfQoudGlwIHsgZm9udC1zaXplOiAxMXB4OyBjb2xvcjogdmFyKC0tdGV4dC0zKTsgbGluZS1oZWlnaHQ6IDEuNjsgbWFyZ2luLXRvcDogMjBweDsgdGV4dC1hbGlnbjogY2VudGVyOyB9Cjwvc3R5bGU+Cg==
+<script setup lang="ts">
+import { ref, onUnmounted } from 'vue'
+import { useRouter } from 'vue-router'
+import { useDataStore } from '@/stores/data'
+
+const store = useDataStore()
+const router = useRouter()
+
+const email = ref('')
+const code = ref('')
+const countdown = ref(0)
+let timer: number | null = null
+
+onUnmounted(() => { if (timer) clearInterval(timer) })
+
+function sendCode() {
+  if (!email.value.includes('@')) { alert('请输入有效邮箱'); return }
+  countdown.value = 60
+  alert('验证码已发送（模拟）：123456')
+  timer = window.setInterval(() => {
+    countdown.value--
+    if (countdown.value <= 0 && timer) { clearInterval(timer); timer = null }
+  }, 1000)
+}
+
+function doLogin() {
+  if (!email.value.includes('@')) { alert('请输入有效邮箱'); return }
+  if (!code.value) { alert('请输入验证码'); return }
+  store.login(email.value)
+  alert('登录成功（模拟）')
+  router.back()
+}
+</script>
+
+<template>
+  <div class="login-view">
+    <div class="login-box">
+      <div class="login-logo">🌿</div>
+      <div class="login-title">登录同步数据</div>
+      <div class="login-sub">邮箱验证码登录，无需密码（模拟）</div>
+
+      <div class="field">
+        <div class="field-label">邮箱地址</div>
+        <input v-model="email" class="input" type="text" placeholder="your@email.com" />
+      </div>
+      <div class="field">
+        <div class="field-label">验证码</div>
+        <div class="code-row">
+          <input v-model="code" class="input code-input" type="number" placeholder="请输入 6 位验证码" />
+          <button class="code-btn" @click="sendCode">{{ countdown > 0 ? countdown + 's' : '获取验证码' }}</button>
+        </div>
+      </div>
+
+      <button class="login-btn" @click="doLogin">登录</button>
+      <div class="tip">演示版：点击获取验证码会提示模拟验证码，输入任意 6 位数字即可登录。本页面不连接真实后端，数据仅存本地。</div>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+.login-view { min-height: 100vh; background: var(--bg); }
+.login-box { padding: 60px 28px; }
+.login-logo { font-size: 52px; text-align: center; }
+.login-title { font-size: 22px; font-weight: 800; color: var(--text-1); text-align: center; margin-top: 12px; }
+.login-sub { font-size: 12px; color: var(--text-3); text-align: center; margin-top: 6px; margin-bottom: 40px; }
+.field { margin-bottom: 18px; }
+.field-label { font-size: 13px; color: var(--text-2); margin-bottom: 7px; }
+.input { width: 100%; height: 46px; background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 0 14px; font-size: 14px; color: var(--text-1); outline: none; }
+.code-row { display: flex; gap: 8px; }
+.code-input { flex: 1; }
+.code-btn { width: 110px; height: 46px; border-radius: 10px; background: var(--primary-soft); color: var(--primary); border: none; font-size: 13px; flex-shrink: 0; }
+.login-btn { width: 100%; height: 48px; background: var(--primary); color: #fff; font-size: 15px; font-weight: 600; border: none; border-radius: 12px; margin-top: 10px; }
+.tip { font-size: 11px; color: var(--text-3); line-height: 1.6; margin-top: 20px; text-align: center; }
+</style>

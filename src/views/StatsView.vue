@@ -1,1 +1,231 @@
-PHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCB7IGNvbXB1dGVkLCByZWYgfSBmcm9tICd2dWUnCmltcG9ydCB7IHVzZURhdGFTdG9yZSB9IGZyb20gJ0Avc3RvcmVzL2RhdGEnCmltcG9ydCB7IE1PT0RTIH0gZnJvbSAnQC91dGlscy9zdG9yYWdlJwppbXBvcnQgeyBwYWQgfSBmcm9tICdAL3V0aWxzL2RhdGUnCgpjb25zdCBzdG9yZSA9IHVzZURhdGFTdG9yZSgpCmNvbnN0IG5vdyA9IG5ldyBEYXRlKCkKY29uc3QgeWVhciA9IHJlZihub3cuZ2V0RnVsbFllYXIoKSkKY29uc3QgbW9udGggPSByZWYobm93LmdldE1vbnRoKCkgKyAxKQoKY29uc3QgaGFiaXRDYXJkcyA9IGNvbXB1dGVkKCgpID0+IHN0b3JlLmhhYml0cy5tYXAoKGgpID0+IHsKICBjb25zdCByID0gc3RvcmUucmF0ZShoLmlkKQogIHJldHVybiB7CiAgICBoYWJpdDogaCwKICAgIHN0cmVhazogc3RvcmUuc3RyZWFrKGguaWQpLAogICAgdG90YWw6IHN0b3JlLnRvdGFsKGguaWQpLAogICAgcmF0ZURvbmU6IHIuZG9uZSwKICAgIHJhdGVUb3RhbDogci50b3RhbCwKICAgIHJhdGVQZXJjZW50OiByLnRvdGFsID8gTWF0aC5yb3VuZChyLmRvbmUgLyByLnRvdGFsICogMTAwKSA6IDAKICB9Cn0pLnNvcnQoKGEsIGIpID0+IGIuc3RyZWFrIC0gYS5zdHJlYWspKQoKY29uc3QgbW9udGhUaXRsZSA9IGNvbXB1dGVkKCgpID0+IGAke3llYXIudmFsdWV95bm0JHttb250aC52YWx1ZX3mnIhgKQpjb25zdCBwcmVmaXggPSBjb21wdXRlZCgoKSA9PiBgJHt5ZWFyLnZhbHVlfS0ke3BhZChtb250aC52YWx1ZSl9LWApCgpjb25zdCBtb250aE1vb2RzID0gY29tcHV0ZWQoKCkgPT4gc3RvcmUuZGF0YS5tb29kcy5maWx0ZXIoKG0pID0+IG0uZGF0ZS5zdGFydHNXaXRoKHByZWZpeC52YWx1ZSkpKQoKY29uc3QgbW9vZENvdW50cyA9IGNvbXB1dGVkKCgpID0+IE1PT0RTLm1hcCgobSkgPT4gKHsKICAuLi5tLAogIGNvdW50OiBtb250aE1vb2RzLnZhbHVlLmZpbHRlcigoeCkgPT4geC5sZXZlbCA9PT0gbS5sZXZlbCkubGVuZ3RoCn0pKSkKCmNvbnN0IHN1bW1hcnlUZXh0ID0gY29tcHV0ZWQoKCkgPT4gewogIGlmICghbW9udGhNb29kcy52YWx1ZS5sZW5ndGgpIHJldHVybiAn5pys5pyI5pqC5peg5b+D5oOF6K6w5b2V44CCJwogIGNvbnN0IG1heCA9IG1vb2RDb3VudHMudmFsdWUucmVkdWNlKChhLCBiKSA9PiBiLmNvdW50ID4gYS5jb3VudCA/IGIgOiBhKQogIHJldHVybiBg5pys5pyI5pyJICR7bWF4LmNvdW50fSDlpKnlv4Pmg4Uke21heC5uYW1lfe+8jCR7bWF4Lm5hbWV95Ye6546w5pyA5aSa77yIJHttYXguY291bnR9IOWkqe+8ie+8jOaVtOS9k+eKtuaAgeW5s+eos+OAgmAKfSkKCi8vIOaKmOe6v+WbvuaVsOaNrueCuQpjb25zdCBjaGFydFBvaW50cyA9IGNvbXB1dGVkKCgpID0+IHsKICBjb25zdCBtYXA6IFJlY29yZDxzdHJpbmcsIG51bWJlcj4gPSB7fQogIG1vbnRoTW9vZHMudmFsdWUuZm9yRWFjaCgobSkgPT4geyBtYXBbbS5kYXRlXSA9IG0ubGV2ZWwgfSkKICBjb25zdCBkYXlzSW5Nb250aCA9IG5ldyBEYXRlKHllYXIudmFsdWUsIG1vbnRoLnZhbHVlLCAwKS5nZXREYXRlKCkKICBjb25zdCBwb2ludHM6IHsgZGF5OiBudW1iZXI7IGxldmVsOiBudW1iZXIgfVtdID0gW10KICBmb3IgKGxldCBkID0gMTsgZCA8PSBkYXlzSW5Nb250aDsgZCsrKSB7CiAgICBjb25zdCBrZXkgPSBwcmVmaXgudmFsdWUgKyBwYWQoZCkKICAgIGlmIChtYXBba2V5XSkgcG9pbnRzLnB1c2goeyBkYXk6IGQsIGxldmVsOiBtYXBba2V5XSB9KQogIH0KICByZXR1cm4gcG9pbnRzCn0pCgovLyBTVkcg5oqY57q/6Lev5b6ECmNvbnN0IENIQVJUX1cgPSAzMDAsIENIQVJUX0ggPSAxNDAsIFBBRF9MID0gMzQsIFBBRF9SID0gOCwgUEFEX1QgPSAxMiwgUEFEX0IgPSAyMApjb25zdCBsaW5lUGF0aCA9IGNvbXB1dGVkKCgpID0+IHsKICBjb25zdCBwdHMgPSBjaGFydFBvaW50cy52YWx1ZQogIGlmICghcHRzLmxlbmd0aCkgcmV0dXJuICcnCiAgY29uc3QgZGF5cyA9IG5ldyBEYXRlKHllYXIudmFsdWUsIG1vbnRoLnZhbHVlLCAwKS5nZXREYXRlKCkKICBjb25zdCB4ID0gKGQ6IG51bWJlcikgPT4gUEFEX0wgKyAoKGQgLSAxKSAvIE1hdGgubWF4KDEsIGRheXMgLSAxKSkgKiAoQ0hBUlRfVyAtIFBBRF9MIC0gUEFEX1IpCiAgY29uc3QgeSA9IChsdjogbnVtYmVyKSA9PiBQQURfVCArIChDSEFSVF9IIC0gUEFEX1QgLSBQQURfQikgLSAoKGx2IC0gMSkgLyA0KSAqIChDSEFSVF9IIC0gUEFEX1QgLSBQQURfQikKICByZXR1cm4gcHRzLm1hcCgocCwgaSkgPT4gYCR7aSA9PT0gMCA/ICdNJyA6ICdMJ30gJHt4KHAuZGF5KS50b0ZpeGVkKDEpfSAke3kocC5sZXZlbCkudG9GaXhlZCgxKX1gKS5qb2luKCcgJykKfSkKY29uc3QgYXJlYVBhdGggPSBjb21wdXRlZCgoKSA9PiB7CiAgY29uc3QgcHRzID0gY2hhcnRQb2ludHMudmFsdWUKICBpZiAoIXB0cy5sZW5ndGgpIHJldHVybiAnJwogIGNvbnN0IGRheXMgPSBuZXcgRGF0ZSh5ZWFyLnZhbHVlLCBtb250aC52YWx1ZSwgMCkuZ2V0RGF0ZSgpCiAgY29uc3QgeCA9IChkOiBudW1iZXIpID0+IFBBRF9MICsgKChkIC0gMSkgLyBNYXRoLm1heCgxLCBkYXlzIC0gMSkpICogKENIQVJUX1cgLSBQQURfTCAtIFBBRF9SKQogIGNvbnN0IHkgPSAobHY6IG51bWJlcikgPT4gUEFEX1QgKyAoQ0hBUlRfSCAtIFBBRF9UIC0gUEFEX0IpIC0gKChsdiAtIDEpIC8gNCkgKiAoQ0hBUlRfSCAtIFBBRF9UIC0gUEFEX0IpCiAgY29uc3QgYm90dG9tID0gQ0hBUlRfSCAtIFBBRF9CCiAgY29uc3Qgc3RhcnQgPSB4KHB0c1swXS5kYXkpLCBlbmQgPSB4KHB0c1twdHMubGVuZ3RoIC0gMV0uZGF5KQogIHJldHVybiBgJHtsaW5lUGF0aC52YWx1ZX0gTCAke2VuZC50b0ZpeGVkKDEpfSAke2JvdHRvbX0gTCAke3N0YXJ0LnRvRml4ZWQoMSl9ICR7Ym90dG9tfSBaYAp9KQpmdW5jdGlvbiBwb2ludFgoZGF5OiBudW1iZXIpIHsKICBjb25zdCBkYXlzID0gbmV3IERhdGUoeWVhci52YWx1ZSwgbW9udGgudmFsdWUsIDApLmdldERhdGUoKQogIHJldHVybiBQQURfTCArICgoZGF5IC0gMSkgLyBNYXRoLm1heCgxLCBkYXlzIC0gMSkpICogKENIQVJUX1cgLSBQQURfTCAtIFBBRF9SKQp9CmZ1bmN0aW9uIHBvaW50WShsZXZlbDogbnVtYmVyKSB7CiAgcmV0dXJuIFBBRF9UICsgKENIQVJUX0ggLSBQQURfVCAtIFBBRF9CKSAtICgobGV2ZWwgLSAxKSAvIDQpICogKENIQVJUX0ggLSBQQURfVCAtIFBBRF9CKQp9CmNvbnN0IGdyaWRMaW5lcyA9IFs1LCA0LCAzLCAyLCAxXQoKLy8g546v5b2i5Zu+77ya55SoIHN0cm9rZS1kYXNoYXJyYXkg57uY5Yi2CmNvbnN0IFIgPSA1MiwgQyA9IDIgKiBNYXRoLlBJICogUgpjb25zdCBkb251dFNlZ21lbnRzID0gY29tcHV0ZWQoKCkgPT4gewogIGNvbnN0IHRvdGFsID0gbW9udGhNb29kcy52YWx1ZS5sZW5ndGgKICBpZiAoIXRvdGFsKSByZXR1cm4gW10KICBsZXQgb2Zmc2V0ID0gMAogIHJldHVybiBtb29kQ291bnRzLnZhbHVlLmZpbHRlcigobSkgPT4gbS5jb3VudCA+IDApLm1hcCgobSkgPT4gewogICAgY29uc3QgbGVuID0gKG0uY291bnQgLyB0b3RhbCkgKiBDCiAgICBjb25zdCBzZWcgPSB7IGNvbG9yOiBtLmNvbG9yLCBkYXNoOiBgJHtsZW59ICR7QyAtIGxlbn1gLCBvZmZzZXQ6IC1vZmZzZXQgfQogICAgb2Zmc2V0ICs9IGxlbgogICAgcmV0dXJuIHNlZwogIH0pCn0pCgpmdW5jdGlvbiBwcmV2TW9udGgoKSB7CiAgbW9udGgudmFsdWUtLQogIGlmIChtb250aC52YWx1ZSA8IDEpIHsgbW9udGgudmFsdWUgPSAxMjsgeWVhci52YWx1ZS0tIH0KfQpmdW5jdGlvbiBuZXh0TW9udGgoKSB7CiAgbW9udGgudmFsdWUrKwogIGlmIChtb250aC52YWx1ZSA+IDEyKSB7IG1vbnRoLnZhbHVlID0gMTsgeWVhci52YWx1ZSsrIH0KfQo8L3NjcmlwdD4KCjx0ZW1wbGF0ZT4KICA8ZGl2IGNsYXNzPSJzdGF0cy12aWV3Ij4KICAgIDxoZWFkZXIgY2xhc3M9ImhlYWRlciI+CiAgICAgIDxkaXYgY2xhc3M9ImhlYWRlci1zdWIiPuaVsOaNruWkjeebmDwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJoZWFkZXItdGl0bGUiPue7n+iuoTwvZGl2PgogICAgPC9oZWFkZXI+CgogICAgPG1haW4gY2xhc3M9ImNvbnRlbnQiPgogICAgICA8c2VjdGlvbiBjbGFzcz0iYmxvY2siPgogICAgICAgIDxkaXYgY2xhc3M9ImJsb2NrLWhlYWQiPgogICAgICAgICAgPHNwYW4gY2xhc3M9InNlY3Rpb24tdGl0bGUiPuS5oOaDr+WdmuaMgTwvc3Bhbj4KICAgICAgICAgIDxzcGFuIGNsYXNzPSJzdWJ0bGUiPuaMiei/nue7reWkqeaVsOaOkuW6jzwvc3Bhbj4KICAgICAgICA8L2Rpdj4KICAgICAgICA8ZGl2IGNsYXNzPSJoYWJpdC1zY3JvbGwiPgogICAgICAgICAgPGRpdiBjbGFzcz0iaGFiaXQtY2FyZHMiPgogICAgICAgICAgICA8ZGl2IHYtZm9yPSJpdGVtIGluIGhhYml0Q2FyZHMiIDprZXk9Iml0ZW0uaGFiaXQuaWQiIGNsYXNzPSJjYXJkIGhhYml0LXN0YXQtY2FyZCIgOnN0eWxlPSJ7IGJvcmRlclRvcENvbG9yOiBpdGVtLmhhYml0LmNvbG9yIH0iPgogICAgICAgICAgICAgIDxkaXYgY2xhc3M9InN0YXQtY2FyZC1oZWFkIj4KICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzPSJzdGF0LWljb24iIDpzdHlsZT0ieyBiYWNrZ3JvdW5kOiBpdGVtLmhhYml0LmNvbG9yICsgJzFBJyB9Ij57eyBpdGVtLmhhYml0Lmljb24gfX08L3NwYW4+CiAgICAgICAgICAgICAgICA8c3BhbiBjbGFzcz0ic3RhdC1uYW1lIj57eyBpdGVtLmhhYml0Lm5hbWUgfX08L3NwYW4+CiAgICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzcz0ic3RyZWFrLWxpbmUiPgogICAgICAgICAgICAgICAgPHNwYW4gY2xhc3M9InN0cmVhay1udW0iIDpzdHlsZT0ieyBjb2xvcjogaXRlbS5oYWJpdC5jb2xvciB9Ij57eyBpdGVtLnN0cmVhayB9fTwvc3Bhbj4KICAgICAgICAgICAgICAgIDxzcGFuIGNsYXNzPSJzdHJlYWstdW5pdCI+5aSp6L+e57utPC9zcGFuPgogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgIDxkaXYgY2xhc3M9InN0YXQtbWV0YSI+57Sv6K6hIHt7IGl0ZW0udG90YWwgfX0g5aSpIMK3IOacrOaciCB7eyBpdGVtLnJhdGVEb25lIH19L3t7IGl0ZW0ucmF0ZVRvdGFsIH19PC9kaXY+CiAgICAgICAgICAgICAgPGRpdiBjbGFzcz0icmF0ZS10cmFjayI+PGRpdiBjbGFzcz0icmF0ZS1maWxsIiA6c3R5bGU9Insgd2lkdGg6IGl0ZW0ucmF0ZVBlcmNlbnQgKyAnJScsIGJhY2tncm91bmQ6IGl0ZW0uaGFiaXQuY29sb3IgfSI+PC9kaXY+PC9kaXY+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8ZGl2IHYtaWY9IiFoYWJpdENhcmRzLmxlbmd0aCIgY2xhc3M9Im5vLWhhYml0Ij7mmoLml6DkuaDmg6/mlbDmja48L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvZGl2PgogICAgICA8L3NlY3Rpb24+CgogICAgICA8c2VjdGlvbiBjbGFzcz0iYmxvY2siPgogICAgICAgIDxkaXYgY2xhc3M9ImJsb2NrLWhlYWQiPgogICAgICAgICAgPHNwYW4gY2xhc3M9InNlY3Rpb24tdGl0bGUiPuaDhee7quWkjeebmDwvc3Bhbj4KICAgICAgICAgIDxkaXYgY2xhc3M9Im1vbnRoLXN3aXRjaCI+CiAgICAgICAgICAgIDxidXR0b24gY2xhc3M9Im1zLWJ0biIgQGNsaWNrPSJwcmV2TW9udGgiPuKAuTwvYnV0dG9uPgogICAgICAgICAgICA8c3BhbiBjbGFzcz0ibXMtdGl0bGUiPnt7IG1vbnRoVGl0bGUgfX08L3NwYW4+CiAgICAgICAgICAgIDxidXR0b24gY2xhc3M9Im1zLWJ0biIgQGNsaWNrPSJuZXh0TW9udGgiPuKAujwvYnV0dG9uPgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9kaXY+CgogICAgICAgIDxkaXYgY2xhc3M9ImNhcmQgY2hhcnQtY2FyZCI+CiAgICAgICAgICA8ZGl2IGNsYXNzPSJjaGFydC10aXRsZSI+5pyI5bqm5b+D5oOF5puy57q/PC9kaXY+CiAgICAgICAgICA8c3ZnIGNsYXNzPSJsaW5lLWNoYXJ0IiA6dmlld0JveD0iYDAgMCAke0NIQVJUX1d9ICR7Q0hBUlRfSH1gIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJub25lIj4KICAgICAgICAgICAgPGRlZnM+CiAgICAgICAgICAgICAgPGxpbmVhckdyYWRpZW50IGlkPSJsaW5lR3JhZCIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPgogICAgICAgICAgICAgICAgPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzRDQUY5MyIgc3RvcC1vcGFjaXR5PSIwLjI4IiAvPgogICAgICAgICAgICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjNENBRjkzIiBzdG9wLW9wYWNpdHk9IjAuMDEiIC8+CiAgICAgICAgICAgICAgPC9saW5lYXJHcmFkaWVudD4KICAgICAgICAgICAgPC9kZWZzPgogICAgICAgICAgICA8ZyB2LWZvcj0ibHYgaW4gZ3JpZExpbmVzIiA6a2V5PSJsdiI+CiAgICAgICAgICAgICAgPGxpbmUgOngxPSJQQURfTCIgOnkxPSJwb2ludFkobHYpIiA6eDI9IkNIQVJUX1cgLSBQQURfUiIgOnkyPSJwb2ludFkobHYpIiBzdHJva2U9InZhcigtLWJvcmRlcikiIHN0cm9rZS13aWR0aD0iMSIgLz4KICAgICAgICAgICAgICA8dGV4dCA6eD0iUEFEX0wgLSA1IiA6eT0icG9pbnRZKGx2KSArIDQiIHRleHQtYW5jaG9yPSJlbmQiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9InZhcigtLXRleHQtMykiPnt7IE1PT0RTLmZpbmQobSA9PiBtLmxldmVsID09PSBsdik/Lm5hbWUgfX08L3RleHQ+CiAgICAgICAgICAgIDwvZz4KICAgICAgICAgICAgPHBhdGggdi1pZj0iYXJlYVBhdGgiIDpkPSJhcmVhUGF0aCIgZmlsbD0idXJsKCNsaW5lR3JhZCkiIC8+CiAgICAgICAgICAgIDxwYXRoIHYtaWY9ImxpbmVQYXRoIiA6ZD0ibGluZVBhdGgiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzRDQUY5MyIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgLz4KICAgICAgICAgICAgPGNpcmNsZSB2LWZvcj0icCBpbiBjaGFydFBvaW50cyIgOmtleT0icC5kYXkiIDpjeD0icG9pbnRYKHAuZGF5KSIgOmN5PSJwb2ludFkocC5sZXZlbCkiIHI9IjMiIGZpbGw9IiM0Q0FGOTMiIC8+CiAgICAgICAgICAgIDx0ZXh0IHYtaWY9IiFjaGFydFBvaW50cy5sZW5ndGgiIDp4PSJDSEFSVF9XIC8gMiIgOnk9IkNIQVJUX0ggLyAyIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjExIiBmaWxsPSJ2YXIoLS10ZXh0LTMpIj7mmoLml6Dlv4Pmg4XmlbDmja48L3RleHQ+CiAgICAgICAgICA8L3N2Zz4KICAgICAgICA8L2Rpdj4KCiAgICAgICAgPGRpdiBjbGFzcz0iY2FyZCBjaGFydC1jYXJkIGRvbnV0LWNhcmQiPgogICAgICAgICAgPGRpdiBjbGFzcz0iY2hhcnQtdGl0bGUiPuW/g+aDheWNoOavlDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0iZG9udXQtd3JhcCI+CiAgICAgICAgICAgIDxzdmcgdmlld0JveD0iMCAwIDE0MCAxNDAiIGNsYXNzPSJkb251dCI+CiAgICAgICAgICAgICAgPGNpcmNsZSBjeD0iNzAiIGN5PSI3MCIgOnI9IlIiIGZpbGw9Im5vbmUiIHN0cm9rZT0idmFyKC0tYm9yZGVyKSIgOnN0cm9rZS13aWR0aD0iMTYiIC8+CiAgICAgICAgICAgICAgPGNpcmNsZQogICAgICAgICAgICAgICAgdi1mb3I9IihzZWcsIGkpIGluIGRvbnV0U2VnbWVudHMiIDprZXk9ImkiCiAgICAgICAgICAgICAgICBjeD0iNzAiIGN5PSI3MCIgOnI9IlIiIGZpbGw9Im5vbmUiCiAgICAgICAgICAgICAgICA6c3Ryb2tlPSJzZWcuY29sb3IiIHN0cm9rZS13aWR0aD0iMTYiCiAgICAgICAgICAgICAgICA6c3Ryb2tlLWRhc2hhcnJheT0ic2VnLmRhc2giIDpzdHJva2UtZGFzaG9mZnNldD0ic2VnLm9mZnNldCIKICAgICAgICAgICAgICAgIHRyYW5zZm9ybT0icm90YXRlKC05MCA3MCA3MCkiCiAgICAgICAgICAgICAgLz4KICAgICAgICAgICAgICA8dGV4dCB4PSI3MCIgeT0iNjYiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9InZhcigtLXRleHQtMSkiPnt7IG1vbnRoTW9vZHMubGVuZ3RoIH19PC90ZXh0PgogICAgICAgICAgICAgIDx0ZXh0IHg9IjcwIiB5PSI4NCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1zaXplPSIxMCIgZmlsbD0idmFyKC0tdGV4dC0zKSI+5aSp5pyJ6K6w5b2VPC90ZXh0PgogICAgICAgICAgICA8L3N2Zz4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0ibW9vZC1jb3VudHMiPgogICAgICAgICAgICA8c3BhbiB2LWZvcj0ibSBpbiBtb29kQ291bnRzIiA6a2V5PSJtLmxldmVsIiBjbGFzcz0iY291bnQtY2hpcCI+CiAgICAgICAgICAgICAgPHNwYW4gY2xhc3M9ImNoaXAtZG90IiA6c3R5bGU9InsgYmFja2dyb3VuZDogbS5jb2xvciB9Ij48L3NwYW4+e3sgbS5uYW1lIH19IHt7IG0uY291bnQgfX0g5aSpCiAgICAgICAgICAgIDwvc3Bhbj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPGRpdiBjbGFzcz0ic3VtbWFyeS1ib3giPnt7IHN1bW1hcnlUZXh0IH19PC9kaXY+CiAgICAgICAgPC9kaXY+CiAgICAgIDwvc2VjdGlvbj4KICAgIDwvbWFpbj4KICA8L2Rpdj4KPC90ZW1wbGF0ZT4KCjxzdHlsZSBzY29wZWQ+Ci5zdGF0cy12aWV3IHsgbWluLWhlaWdodDogMTAwdmg7IGJhY2tncm91bmQ6IHZhcigtLWJnKTsgcGFkZGluZy1ib3R0b206IDcwcHg7IH0KLmhlYWRlciB7IHBhZGRpbmc6IDE2cHggMjBweCAxMnB4OyB9Ci5oZWFkZXItc3ViIHsgZm9udC1zaXplOiAxMnB4OyBjb2xvcjogdmFyKC0tdGV4dC0zKTsgfQouaGVhZGVyLXRpdGxlIHsgZm9udC1zaXplOiAyNnB4OyBmb250LXdlaWdodDogODAwOyBjb2xvcjogdmFyKC0tdGV4dC0xKTsgbWFyZ2luLXRvcDogMnB4OyB9Ci5jb250ZW50IHsgcGFkZGluZzogNHB4IDE2cHggMjBweDsgfQouYmxvY2sgeyBtYXJnaW4tYm90dG9tOiAyMHB4OyB9Ci5ibG9jay1oZWFkIHsgZGlzcGxheTogZmxleDsgYWxpZ24taXRlbXM6IGNlbnRlcjsganVzdGlmeS1jb250ZW50OiBzcGFjZS1iZXR3ZWVuOyBtYXJnaW4tYm90dG9tOiA4cHg7IHBhZGRpbmc6IDAgNHB4OyB9Ci5zZWN0aW9uLXRpdGxlIHsgZm9udC1zaXplOiAxN3B4OyBmb250LXdlaWdodDogNzAwOyBjb2xvcjogdmFyKC0tdGV4dC0xKTsgfQouc3VidGxlIHsgZm9udC1zaXplOiAxMnB4OyBjb2xvcjogdmFyKC0tdGV4dC0zKTsgfQouaGFiaXQtc2Nyb2xsIHsgb3ZlcmZsb3cteDogYXV0bzsgfQouaGFiaXQtY2FyZHMgeyBkaXNwbGF5OiBmbGV4OyBnYXA6IDEwcHg7IHBhZGRpbmc6IDJweCA0cHggOHB4OyB3aWR0aDogbWF4LWNvbnRlbnQ7IH0KLmhhYml0LXN0YXQtY2FyZCB7IHdpZHRoOiAxNTBweDsgYm9yZGVyLXRvcDogM3B4IHNvbGlkOyBwYWRkaW5nOiAxMnB4OyBmbGV4LXNocmluazogMDsgfQouc3RhdC1jYXJkLWhlYWQgeyBkaXNwbGF5OiBmbGV4OyBhbGlnbi1pdGVtczogY2VudGVyOyBnYXA6IDZweDsgb3ZlcmZsb3c6IGhpZGRlbjsgfQouc3RhdC1pY29uIHsgd2lkdGg6IDI0cHg7IGhlaWdodDogMjRweDsgYm9yZGVyLXJhZGl1czogN3B4OyBkaXNwbGF5OiBmbGV4OyBhbGlnbi1pdGVtczogY2VudGVyOyBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsgZm9udC1zaXplOiAxM3B4OyBmbGV4LXNocmluazogMDsgfQouc3RhdC1uYW1lIHsgZm9udC1zaXplOiAxMnB4OyBmb250LXdlaWdodDogNjAwOyBjb2xvcjogdmFyKC0tdGV4dC0xKTsgb3ZlcmZsb3c6IGhpZGRlbjsgdGV4dC1vdmVyZmxvdzogZWxsaXBzaXM7IHdoaXRlLXNwYWNlOiBub3dyYXA7IH0KLnN0cmVhay1saW5lIHsgZGlzcGxheTogZmxleDsgYWxpZ24taXRlbXM6IGJhc2VsaW5lOyBnYXA6IDRweDsgbWFyZ2luOiAxMnB4IDAgNHB4OyB9Ci5zdHJlYWstbnVtIHsgZm9udC1zaXplOiAzNHB4OyBmb250LXdlaWdodDogODAwOyBsaW5lLWhlaWdodDogMTsgfQouc3RyZWFrLXVuaXQgeyBmb250LXNpemU6IDEycHg7IGNvbG9yOiB2YXIoLS10ZXh0LTMpOyB9Ci5zdGF0LW1ldGEgeyBmb250LXNpemU6IDEwcHg7IGNvbG9yOiB2YXIoLS10ZXh0LTMpOyB9Ci5yYXRlLXRyYWNrIHsgaGVpZ2h0OiA0cHg7IGJhY2tncm91bmQ6IHZhcigtLWJvcmRlcik7IGJvcmRlci1yYWRpdXM6IDRweDsgb3ZlcmZsb3c6IGhpZGRlbjsgbWFyZ2luLXRvcDogOHB4OyB9Ci5yYXRlLWZpbGwgeyBoZWlnaHQ6IDEwMCU7IGJvcmRlci1yYWRpdXM6IDRweDsgfQoubm8taGFiaXQgeyBmb250LXNpemU6IDEzcHg7IGNvbG9yOiB2YXIoLS10ZXh0LTMpOyBwYWRkaW5nOiAyMHB4OyB9Ci5tb250aC1zd2l0Y2ggeyBkaXNwbGF5OiBmbGV4OyBhbGlnbi1pdGVtczogY2VudGVyOyBnYXA6IDhweDsgfQoubXMtYnRuIHsgd2lkdGg6IDI0cHg7IGhlaWdodDogMjRweDsgYm9yZGVyLXJhZGl1czogN3B4OyBiYWNrZ3JvdW5kOiB2YXIoLS1jYXJkKTsgYm9yZGVyOiBub25lOyBjb2xvcjogdmFyKC0tdGV4dC0yKTsgZm9udC1zaXplOiAxOHB4OyB9Ci5tcy10aXRsZSB7IGZvbnQtc2l6ZTogMTJweDsgY29sb3I6IHZhcigtLXRleHQtMik7IG1pbi13aWR0aDogODBweDsgdGV4dC1hbGlnbjogY2VudGVyOyB9Ci5jaGFydC1jYXJkIHsgcGFkZGluZzogMTRweDsgbWFyZ2luLWJvdHRvbTogMTJweDsgfQouY2hhcnQtdGl0bGUgeyBmb250LXNpemU6IDEzcHg7IGZvbnQtd2VpZ2h0OiA2MDA7IGNvbG9yOiB2YXIoLS10ZXh0LTIpOyBtYXJnaW4tYm90dG9tOiAxMHB4OyB9Ci5saW5lLWNoYXJ0IHsgd2lkdGg6IDEwMCU7IGhlaWdodDogMTcwcHg7IH0KLmRvbnV0LXdyYXAgeyBkaXNwbGF5OiBmbGV4OyBqdXN0aWZ5LWNvbnRlbnQ6IGNlbnRlcjsgfQouZG9udXQgeyB3aWR0aDogMTgwcHg7IGhlaWdodDogMTgwcHg7IH0KLm1vb2QtY291bnRzIHsgZGlzcGxheTogZmxleDsgZmxleC13cmFwOiB3cmFwOyBnYXA6IDZweDsganVzdGlmeS1jb250ZW50OiBjZW50ZXI7IG1hcmdpbjogMTBweCAwOyB9Ci5jb3VudC1jaGlwIHsgZGlzcGxheTogZmxleDsgYWxpZ24taXRlbXM6IGNlbnRlcjsgZ2FwOiA0cHg7IGJhY2tncm91bmQ6IHZhcigtLWJvcmRlcik7IGJvcmRlci1yYWRpdXM6IDIwcHg7IHBhZGRpbmc6IDVweCAxMHB4OyBmb250LXNpemU6IDExcHg7IGNvbG9yOiB2YXIoLS10ZXh0LTIpOyB9Ci5jaGlwLWRvdCB7IHdpZHRoOiA4cHg7IGhlaWdodDogOHB4OyBib3JkZXItcmFkaXVzOiA1MCU7IH0KLnN1bW1hcnktYm94IHsgYmFja2dyb3VuZDogdmFyKC0tcHJpbWFyeS1zb2Z0KTsgY29sb3I6IHZhcigtLXByaW1hcnkpOyBib3JkZXItcmFkaXVzOiAxMHB4OyBwYWRkaW5nOiAxMnB4OyBmb250LXNpemU6IDEycHg7IGxpbmUtaGVpZ2h0OiAxLjY7IH0KPC9zdHlsZT4K
+<script setup lang="ts">
+import { computed, ref } from 'vue'
+import { useDataStore } from '@/stores/data'
+import { MOODS } from '@/utils/storage'
+import { pad } from '@/utils/date'
+
+const store = useDataStore()
+const now = new Date()
+const year = ref(now.getFullYear())
+const month = ref(now.getMonth() + 1)
+
+const habitCards = computed(() => store.habits.map((h) => {
+  const r = store.rate(h.id)
+  return {
+    habit: h,
+    streak: store.streak(h.id),
+    total: store.total(h.id),
+    rateDone: r.done,
+    rateTotal: r.total,
+    ratePercent: r.total ? Math.round(r.done / r.total * 100) : 0
+  }
+}).sort((a, b) => b.streak - a.streak))
+
+const monthTitle = computed(() => `${year.value}年${month.value}月`)
+const prefix = computed(() => `${year.value}-${pad(month.value)}-`)
+
+const monthMoods = computed(() => store.data.moods.filter((m) => m.date.startsWith(prefix.value)))
+
+const moodCounts = computed(() => MOODS.map((m) => ({
+  ...m,
+  count: monthMoods.value.filter((x) => x.level === m.level).length
+})))
+
+const summaryText = computed(() => {
+  if (!monthMoods.value.length) return '本月暂无心情记录。'
+  const max = moodCounts.value.reduce((a, b) => b.count > a.count ? b : a)
+  return `本月有 ${max.count} 天心情${max.name}，${max.name}出现最多（${max.count} 天），整体状态平稳。`
+})
+
+// 折线图数据点
+const chartPoints = computed(() => {
+  const map: Record<string, number> = {}
+  monthMoods.value.forEach((m) => { map[m.date] = m.level })
+  const daysInMonth = new Date(year.value, month.value, 0).getDate()
+  const points: { day: number; level: number }[] = []
+  for (let d = 1; d <= daysInMonth; d++) {
+    const key = prefix.value + pad(d)
+    if (map[key]) points.push({ day: d, level: map[key] })
+  }
+  return points
+})
+
+// SVG 折线路径
+const CHART_W = 300, CHART_H = 140, PAD_L = 34, PAD_R = 8, PAD_T = 12, PAD_B = 20
+const linePath = computed(() => {
+  const pts = chartPoints.value
+  if (!pts.length) return ''
+  const days = new Date(year.value, month.value, 0).getDate()
+  const x = (d: number) => PAD_L + ((d - 1) / Math.max(1, days - 1)) * (CHART_W - PAD_L - PAD_R)
+  const y = (lv: number) => PAD_T + (CHART_H - PAD_T - PAD_B) - ((lv - 1) / 4) * (CHART_H - PAD_T - PAD_B)
+  return pts.map((p, i) => `${i === 0 ? 'M' : 'L'} ${x(p.day).toFixed(1)} ${y(p.level).toFixed(1)}`).join(' ')
+})
+const areaPath = computed(() => {
+  const pts = chartPoints.value
+  if (!pts.length) return ''
+  const days = new Date(year.value, month.value, 0).getDate()
+  const x = (d: number) => PAD_L + ((d - 1) / Math.max(1, days - 1)) * (CHART_W - PAD_L - PAD_R)
+  const y = (lv: number) => PAD_T + (CHART_H - PAD_T - PAD_B) - ((lv - 1) / 4) * (CHART_H - PAD_T - PAD_B)
+  const bottom = CHART_H - PAD_B
+  const start = x(pts[0].day), end = x(pts[pts.length - 1].day)
+  return `${linePath.value} L ${end.toFixed(1)} ${bottom} L ${start.toFixed(1)} ${bottom} Z`
+})
+function pointX(day: number) {
+  const days = new Date(year.value, month.value, 0).getDate()
+  return PAD_L + ((day - 1) / Math.max(1, days - 1)) * (CHART_W - PAD_L - PAD_R)
+}
+function pointY(level: number) {
+  return PAD_T + (CHART_H - PAD_T - PAD_B) - ((level - 1) / 4) * (CHART_H - PAD_T - PAD_B)
+}
+const gridLines = [5, 4, 3, 2, 1]
+
+// 环形图：用 stroke-dasharray 绘制
+const R = 52, C = 2 * Math.PI * R
+const donutSegments = computed(() => {
+  const total = monthMoods.value.length
+  if (!total) return []
+  let offset = 0
+  return moodCounts.value.filter((m) => m.count > 0).map((m) => {
+    const len = (m.count / total) * C
+    const seg = { color: m.color, dash: `${len} ${C - len}`, offset: -offset }
+    offset += len
+    return seg
+  })
+})
+
+function prevMonth() {
+  month.value--
+  if (month.value < 1) { month.value = 12; year.value-- }
+}
+function nextMonth() {
+  month.value++
+  if (month.value > 12) { month.value = 1; year.value++ }
+}
+</script>
+
+<template>
+  <div class="stats-view">
+    <header class="header">
+      <div class="header-sub">数据复盘</div>
+      <div class="header-title">统计</div>
+    </header>
+
+    <main class="content">
+      <section class="block">
+        <div class="block-head">
+          <span class="section-title">习惯坚持</span>
+          <span class="subtle">按连续天数排序</span>
+        </div>
+        <div class="habit-scroll">
+          <div class="habit-cards">
+            <div v-for="item in habitCards" :key="item.habit.id" class="card habit-stat-card" :style="{ borderTopColor: item.habit.color }">
+              <div class="stat-card-head">
+                <span class="stat-icon" :style="{ background: item.habit.color + '1A' }">{{ item.habit.icon }}</span>
+                <span class="stat-name">{{ item.habit.name }}</span>
+              </div>
+              <div class="streak-line">
+                <span class="streak-num" :style="{ color: item.habit.color }">{{ item.streak }}</span>
+                <span class="streak-unit">天连续</span>
+              </div>
+              <div class="stat-meta">累计 {{ item.total }} 天 · 本月 {{ item.rateDone }}/{{ item.rateTotal }}</div>
+              <div class="rate-track"><div class="rate-fill" :style="{ width: item.ratePercent + '%', background: item.habit.color }"></div></div>
+            </div>
+            <div v-if="!habitCards.length" class="no-habit">暂无习惯数据</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="block">
+        <div class="block-head">
+          <span class="section-title">情绪复盘</span>
+          <div class="month-switch">
+            <button class="ms-btn" @click="prevMonth">‹</button>
+            <span class="ms-title">{{ monthTitle }}</span>
+            <button class="ms-btn" @click="nextMonth">›</button>
+          </div>
+        </div>
+
+        <div class="card chart-card">
+          <div class="chart-title">月度心情曲线</div>
+          <svg class="line-chart" :viewBox="`0 0 ${CHART_W} ${CHART_H}`" preserveAspectRatio="none">
+            <defs>
+              <linearGradient id="lineGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#4CAF93" stop-opacity="0.28" />
+                <stop offset="100%" stop-color="#4CAF93" stop-opacity="0.01" />
+              </linearGradient>
+            </defs>
+            <g v-for="lv in gridLines" :key="lv">
+              <line :x1="PAD_L" :y1="pointY(lv)" :x2="CHART_W - PAD_R" :y2="pointY(lv)" stroke="var(--border)" stroke-width="1" />
+              <text :x="PAD_L - 5" :y="pointY(lv) + 4" text-anchor="end" font-size="10" fill="var(--text-3)">{{ MOODS.find(m => m.level === lv)?.name }}</text>
+            </g>
+            <path v-if="areaPath" :d="areaPath" fill="url(#lineGrad)" />
+            <path v-if="linePath" :d="linePath" fill="none" stroke="#4CAF93" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+            <circle v-for="p in chartPoints" :key="p.day" :cx="pointX(p.day)" :cy="pointY(p.level)" r="3" fill="#4CAF93" />
+            <text v-if="!chartPoints.length" :x="CHART_W / 2" :y="CHART_H / 2" text-anchor="middle" font-size="11" fill="var(--text-3)">暂无心情数据</text>
+          </svg>
+        </div>
+
+        <div class="card chart-card donut-card">
+          <div class="chart-title">心情占比</div>
+          <div class="donut-wrap">
+            <svg viewBox="0 0 140 140" class="donut">
+              <circle cx="70" cy="70" :r="R" fill="none" stroke="var(--border)" :stroke-width="16" />
+              <circle
+                v-for="(seg, i) in donutSegments" :key="i"
+                cx="70" cy="70" :r="R" fill="none"
+                :stroke="seg.color" stroke-width="16"
+                :stroke-dasharray="seg.dash" :stroke-dashoffset="seg.offset"
+                transform="rotate(-90 70 70)"
+              />
+              <text x="70" y="66" text-anchor="middle" font-size="24" font-weight="700" fill="var(--text-1)">{{ monthMoods.length }}</text>
+              <text x="70" y="84" text-anchor="middle" font-size="10" fill="var(--text-3)">天有记录</text>
+            </svg>
+          </div>
+          <div class="mood-counts">
+            <span v-for="m in moodCounts" :key="m.level" class="count-chip">
+              <span class="chip-dot" :style="{ background: m.color }"></span>{{ m.name }} {{ m.count }} 天
+            </span>
+          </div>
+          <div class="summary-box">{{ summaryText }}</div>
+        </div>
+      </section>
+    </main>
+  </div>
+</template>
+
+<style scoped>
+.stats-view { min-height: 100vh; background: var(--bg); padding-bottom: 70px; }
+.header { padding: 16px 20px 12px; }
+.header-sub { font-size: 12px; color: var(--text-3); }
+.header-title { font-size: 26px; font-weight: 800; color: var(--text-1); margin-top: 2px; }
+.content { padding: 4px 16px 20px; }
+.block { margin-bottom: 20px; }
+.block-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; padding: 0 4px; }
+.section-title { font-size: 17px; font-weight: 700; color: var(--text-1); }
+.subtle { font-size: 12px; color: var(--text-3); }
+.habit-scroll { overflow-x: auto; }
+.habit-cards { display: flex; gap: 10px; padding: 2px 4px 8px; width: max-content; }
+.habit-stat-card { width: 150px; border-top: 3px solid; padding: 12px; flex-shrink: 0; }
+.stat-card-head { display: flex; align-items: center; gap: 6px; overflow: hidden; }
+.stat-icon { width: 24px; height: 24px; border-radius: 7px; display: flex; align-items: center; justify-content: center; font-size: 13px; flex-shrink: 0; }
+.stat-name { font-size: 12px; font-weight: 600; color: var(--text-1); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.streak-line { display: flex; align-items: baseline; gap: 4px; margin: 12px 0 4px; }
+.streak-num { font-size: 34px; font-weight: 800; line-height: 1; }
+.streak-unit { font-size: 12px; color: var(--text-3); }
+.stat-meta { font-size: 10px; color: var(--text-3); }
+.rate-track { height: 4px; background: var(--border); border-radius: 4px; overflow: hidden; margin-top: 8px; }
+.rate-fill { height: 100%; border-radius: 4px; }
+.no-habit { font-size: 13px; color: var(--text-3); padding: 20px; }
+.month-switch { display: flex; align-items: center; gap: 8px; }
+.ms-btn { width: 24px; height: 24px; border-radius: 7px; background: var(--card); border: none; color: var(--text-2); font-size: 18px; }
+.ms-title { font-size: 12px; color: var(--text-2); min-width: 80px; text-align: center; }
+.chart-card { padding: 14px; margin-bottom: 12px; }
+.chart-title { font-size: 13px; font-weight: 600; color: var(--text-2); margin-bottom: 10px; }
+.line-chart { width: 100%; height: 170px; }
+.donut-wrap { display: flex; justify-content: center; }
+.donut { width: 180px; height: 180px; }
+.mood-counts { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 10px 0; }
+.count-chip { display: flex; align-items: center; gap: 4px; background: var(--border); border-radius: 20px; padding: 5px 10px; font-size: 11px; color: var(--text-2); }
+.chip-dot { width: 8px; height: 8px; border-radius: 50%; }
+.summary-box { background: var(--primary-soft); color: var(--primary); border-radius: 10px; padding: 12px; font-size: 12px; line-height: 1.6; }
+</style>

@@ -1,1 +1,165 @@
-Ly8g5pys5Zyw5a2Y5YKo5bGC77ya5ryU56S65pWw5o2u55Sf5oiQ5LiO6K+75YaZ77yI5LiO5bCP56iL5bqP54mI5pys5pWw5o2u5a6M5YWo5LiA6Ie077yJCmltcG9ydCB0eXBlIHsgQXBwRGF0YSwgSGFiaXQsIENoZWNrSW4sIE1vb2QsIE1vb2RDb25maWcgfSBmcm9tICdAL3R5cGVzJwppbXBvcnQgeyBmb3JtYXREYXRlLCBvZmZzZXREYXRlLCBwYWQgfSBmcm9tICcuL2RhdGUnCgpleHBvcnQgY29uc3QgU1RPUkFHRV9LRVkgPSAnc3Ryb25nX21vb2RfZGF0YV92MScKCmV4cG9ydCBjb25zdCBNT09EUzogTW9vZENvbmZpZ1tdID0gWwogIHsgbGV2ZWw6IDUsIG5hbWU6ICflvIDlv4MnLCBlbW9qaTogJ/CfmIonLCBjb2xvcjogJyNGRkI3NEQnLCBzb2Z0OiAnI0ZGRjNFMCcgfSwKICB7IGxldmVsOiA0LCBuYW1lOiAn5bmz6Z2ZJywgZW1vamk6ICfwn5mCJywgY29sb3I6ICcjODFDNzg0Jywgc29mdDogJyNFOEY1RTknIH0sCiAgeyBsZXZlbDogMywgbmFtZTogJ+eWsuaDqycsIGVtb2ppOiAn8J+YlCcsIGNvbG9yOiAnIzkwQTRBRScsIHNvZnQ6ICcjRUNFRkYxJyB9LAogIHsgbGV2ZWw6IDIsIG5hbWU6ICfkvY7okL0nLCBlbW9qaTogJ/CfmJ4nLCBjb2xvcjogJyM3OTg2Q0InLCBzb2Z0OiAnI0U4RUFGNicgfSwKICB7IGxldmVsOiAxLCBuYW1lOiAn54Sm6JmRJywgZW1vamk6ICfwn5iWJywgY29sb3I6ICcjRTU3MzczJywgc29mdDogJyNGRkVCRUUnIH0KXQoKZXhwb3J0IGNvbnN0IElDT05fT1BUSU9OUyA9IFsn8J+TlicsICfwn5KqJywgJ/CfkqcnLCAn8J+MmScsICfwn42DJywgJ+KYgO+4jycsICfinI/vuI8nLCAn8J+PgycsICfwn461JywgJ+KdpO+4jyddCmV4cG9ydCBjb25zdCBDT0xPUl9PUFRJT05TID0gWycjNENBRjkzJywgJyNGRkI3NEQnLCAnIzY0QjVGNicsICcjNzk4NkNCJywgJyM4MUM3ODQnLCAnI0U1NzM3MycsICcjOTBBNEFFJywgJyNCQTY4QzgnXQoKZXhwb3J0IGZ1bmN0aW9uIHVpZCgpOiBzdHJpbmcgewogIHJldHVybiBEYXRlLm5vdygpLnRvU3RyaW5nKDM2KSArIE1hdGgucmFuZG9tKCkudG9TdHJpbmcoMzYpLnNsaWNlKDIsIDgpCn0KCmZ1bmN0aW9uIG1ha2VSYW5kb20oc2VlZDogbnVtYmVyKTogKCkgPT4gbnVtYmVyIHsKICBsZXQgcyA9IHNlZWQgPj4+IDAKICByZXR1cm4gKCkgPT4gewogICAgcyA9IChzICogMTY2NDUyNSArIDEwMTM5MDQyMjMpID4+PiAwCiAgICByZXR1cm4gcyAvIDQyOTQ5NjcyOTYKICB9Cn0KCmZ1bmN0aW9uIHBpY2soYXJyOiBudW1iZXJbXSwgY291bnQ6IG51bWJlciwgcmFuZDogKCkgPT4gbnVtYmVyKTogbnVtYmVyW10gewogIGNvbnN0IGNvcHkgPSBhcnIuc2xpY2UoKQogIGZvciAobGV0IGkgPSBjb3B5Lmxlbmd0aCAtIDE7IGkgPiAwOyBpLS0pIHsKICAgIGNvbnN0IGogPSBNYXRoLmZsb29yKHJhbmQoKSAqIChpICsgMSkpCiAgICBjb25zdCB0ID0gY29weVtpXTsgY29weVtpXSA9IGNvcHlbal07IGNvcHlbal0gPSB0CiAgfQogIHJldHVybiBjb3B5LnNsaWNlKDAsIGNvdW50KQp9CgpmdW5jdGlvbiByYW5nZShzdGFydDogbnVtYmVyLCBlbmQ6IG51bWJlcik6IG51bWJlcltdIHsKICBjb25zdCBhcnI6IG51bWJlcltdID0gW10KICBmb3IgKGxldCBpID0gc3RhcnQ7IGkgPCBlbmQ7IGkrKykgYXJyLnB1c2goaSkKICByZXR1cm4gYXJyCn0KCi8vIOeUn+aIkOS4juWOn+Wei+S4gOiHtOeahOa8lOekuuaVsOaNrgpleHBvcnQgZnVuY3Rpb24gYnVpbGREZW1vRGF0YSgpOiBBcHBEYXRhIHsKICBjb25zdCBub3cgPSBEYXRlLm5vdygpCiAgY29uc3QgcmFuZCA9IG1ha2VSYW5kb20oMjAyNjEyMTApCiAgY29uc3QgaGFiaXRzOiBIYWJpdFtdID0gWwogICAgeyBpZDogJ2gxJywgbmFtZTogJ+aZqOmXtOmYheivuyAyMCDliIbpkp8nLCBpY29uOiAn8J+TlicsIGNvbG9yOiAnIzRDQUY5MycsIHN0YXR1czogMSwgY3JlYXRlVGltZTogbm93IC0gNjAgKiA4NjQwMDAwMCwgdXBkYXRlVGltZTogbm93IH0sCiAgICB7IGlkOiAnaDInLCBuYW1lOiAn6L+Q5YqoIDMwIOWIhumSnycsIGljb246ICfwn5KqJywgY29sb3I6ICcjRkZCNzREJywgc3RhdHVzOiAxLCBjcmVhdGVUaW1lOiBub3cgLSA2MCAqIDg2NDAwMDAwLCB1cGRhdGVUaW1lOiBub3cgfSwKICAgIHsgaWQ6ICdoMycsIG5hbWU6ICfllp3mu6EgOCDmna/msLQnLCBpY29uOiAn8J+SpycsIGNvbG9yOiAnIzY0QjVGNicsIHN0YXR1czogMSwgY3JlYXRlVGltZTogbm93IC0gNjAgKiA4NjQwMDAwMCwgdXBkYXRlVGltZTogbm93IH0sCiAgICB7IGlkOiAnaDQnLCBuYW1lOiAnMjM6MzAg5YmN5YWl552hJywgaWNvbjogJ/CfjJknLCBjb2xvcjogJyM3OTg2Q0InLCBzdGF0dXM6IDEsIGNyZWF0ZVRpbWU6IG5vdyAtIDYwICogODY0MDAwMDAsIHVwZGF0ZVRpbWU6IG5vdyB9LAogICAgeyBpZDogJ2g1JywgbmFtZTogJ+WGpeaDsyAxMCDliIbpkp8nLCBpY29uOiAn8J+NgycsIGNvbG9yOiAnIzgxQzc4NCcsIHN0YXR1czogMSwgY3JlYXRlVGltZTogbm93IC0gNjAgKiA4NjQwMDAwMCwgdXBkYXRlVGltZTogbm93IH0KICBdCgogIGNvbnN0IGNoZWNrSW5zOiBDaGVja0luW10gPSBbXQogIGZ1bmN0aW9uIGFkZENoZWNrSW5zKGhhYml0SWQ6IHN0cmluZywgaW5kaWNlczogbnVtYmVyW10pIHsKICAgIGluZGljZXMuZm9yRWFjaCgoaSkgPT4gewogICAgICBjaGVja0lucy5wdXNoKHsKICAgICAgICBpZDogdWlkKCksIGhhYml0SWQsIGRhdGU6IG9mZnNldERhdGUoLWkpLAogICAgICAgIGNyZWF0ZVRpbWU6IG5vdyAtIGkgKiA4NjQwMDAwMCwgdXBkYXRlVGltZTogbm93IC0gaSAqIDg2NDAwMDAwCiAgICAgIH0pCiAgICB9KQogIH0KCiAgY29uc3QgcmVhZElkeCA9IFswLDEsMiwzLDQsNSw2LDcsOCw5LDEwLDExLDEyXS5jb25jYXQocGljayhyYW5nZSgxMywgNDYpLCAyOCwgcmFuZCkpCiAgY29uc3Qgd2F0ZXJJZHggPSBbMCwxLDIsMyw1LDddLmNvbmNhdChwaWNrKHJhbmdlKDEwLCA0NiksIDI1LCByYW5kKSkKICBjb25zdCBzcG9ydElkeCA9IFsyLDUsOF0uY29uY2F0KHBpY2socmFuZ2UoMTAsIDQ2KSwgMTgsIHJhbmQpKQogIGNvbnN0IHNsZWVwSWR4ID0gWzEsMiw0LDUsNyw5XS5jb25jYXQocGljayhyYW5nZSgxMCwgNDYpLCAyNCwgcmFuZCkpCiAgY29uc3QgbWVkaXRhdGVJZHggPSBbMyw0LDYsOF0uY29uY2F0KHBpY2socmFuZ2UoMTAsIDQ2KSwgMjAsIHJhbmQpKQoKICBhZGRDaGVja0lucygnaDEnLCByZWFkSWR4KQogIGFkZENoZWNrSW5zKCdoMicsIHNwb3J0SWR4KQogIGFkZENoZWNrSW5zKCdoMycsIHdhdGVySWR4KQogIGFkZENoZWNrSW5zKCdoNCcsIHNsZWVwSWR4KQogIGFkZENoZWNrSW5zKCdoNScsIG1lZGl0YXRlSWR4KQoKICBjb25zdCBtb29kczogTW9vZFtdID0gW10KICBmdW5jdGlvbiBhZGRNb29kKGluZGV4OiBudW1iZXIsIGxldmVsOiBudW1iZXIsIHJlbWFyayA9ICcnKSB7CiAgICBtb29kcy5wdXNoKHsKICAgICAgaWQ6IHVpZCgpLCBkYXRlOiBvZmZzZXREYXRlKC1pbmRleCksIGxldmVsLCByZW1hcmssCiAgICAgIGNyZWF0ZVRpbWU6IG5vdyAtIGluZGV4ICogODY0MDAwMDAsIHVwZGF0ZVRpbWU6IG5vdyAtIGluZGV4ICogODY0MDAwMDAKICAgIH0pCiAgfQogIGFkZE1vb2QoOSwgNSwgJ+aciOWIneeKtuaAgeS4jemUmScpCiAgYWRkTW9vZCg4LCAxLCAnJykKICBhZGRNb29kKDcsIDIsICfmnInngrnntK8nKQogIGFkZE1vb2QoNSwgNSwgJycpCiAgYWRkTW9vZCg0LCA1LCAn5ZGo5pyr5pS+5p2+JykKICBhZGRNb29kKDMsIDMsICcnKQogIGFkZE1vb2QoMiwgNSwgJycpCiAgYWRkTW9vZCgxLCA0LCAnJykKICBwaWNrKHJhbmdlKDEwLCA0NiksIDI5LCByYW5kKS5mb3JFYWNoKChpKSA9PiBhZGRNb29kKGksIDEgKyBNYXRoLmZsb29yKHJhbmQoKSAqIDUpLCAnJykpCgogIHJldHVybiB7CiAgICBoYWJpdHMsIGNoZWNrSW5zLCBtb29kcywKICAgIGFjY291bnQ6IHsgbG9nZ2VkSW46IGZhbHNlLCBlbWFpbDogJycgfSwKICAgIHNldHRpbmdzOiB7IGRhcmtNb2RlOiBmYWxzZSB9LAogICAgZGVtbzogdHJ1ZSwgdmVyc2lvbjogMQogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIHJlYWREYXRhKCk6IEFwcERhdGEgewogIHRyeSB7CiAgICBjb25zdCByYXcgPSBsb2NhbFN0b3JhZ2UuZ2V0SXRlbShTVE9SQUdFX0tFWSkKICAgIGlmIChyYXcpIHsKICAgICAgY29uc3QgcGFyc2VkID0gSlNPTi5wYXJzZShyYXcpIGFzIEFwcERhdGEKICAgICAgaWYgKHBhcnNlZCAmJiBBcnJheS5pc0FycmF5KHBhcnNlZC5oYWJpdHMpKSByZXR1cm4gcGFyc2VkCiAgICB9CiAgfSBjYXRjaCAoZSkgeyAvKiBpZ25vcmUgKi8gfQogIGNvbnN0IGRhdGEgPSBidWlsZERlbW9EYXRhKCkKICB3cml0ZURhdGEoZGF0YSkKICByZXR1cm4gZGF0YQp9CgpleHBvcnQgZnVuY3Rpb24gd3JpdGVEYXRhKGRhdGE6IEFwcERhdGEpOiB2b2lkIHsKICB0cnkgewogICAgbG9jYWxTdG9yYWdlLnNldEl0ZW0oU1RPUkFHRV9LRVksIEpTT04uc3RyaW5naWZ5KGRhdGEpKQogIH0gY2F0Y2ggKGUpIHsgLyogaWdub3JlICovIH0KfQoKLy8g57uf6K6h5pa55rOVCmV4cG9ydCBmdW5jdGlvbiBpc0NoZWNrZWQoZGF0YTogQXBwRGF0YSwgaGFiaXRJZDogc3RyaW5nLCBkYXRlOiBzdHJpbmcpOiBib29sZWFuIHsKICByZXR1cm4gZGF0YS5jaGVja0lucy5zb21lKChjKSA9PiBjLmhhYml0SWQgPT09IGhhYml0SWQgJiYgYy5kYXRlID09PSBkYXRlKQp9CgpleHBvcnQgZnVuY3Rpb24gc3RyZWFrT2YoZGF0YTogQXBwRGF0YSwgaGFiaXRJZDogc3RyaW5nKTogbnVtYmVyIHsKICBjb25zdCBkYXRlczogUmVjb3JkPHN0cmluZywgYm9vbGVhbj4gPSB7fQogIGRhdGEuY2hlY2tJbnMuZm9yRWFjaCgoYykgPT4geyBpZiAoYy5oYWJpdElkID09PSBoYWJpdElkKSBkYXRlc1tjLmRhdGVdID0gdHJ1ZSB9KQogIGxldCBjdXJzb3IgPSBmb3JtYXREYXRlKG5ldyBEYXRlKCkpCiAgaWYgKCFkYXRlc1tjdXJzb3JdKSByZXR1cm4gMAogIGxldCBzdHJlYWsgPSAwCiAgd2hpbGUgKGRhdGVzW2N1cnNvcl0pIHsKICAgIHN0cmVhaysrCiAgICBjdXJzb3IgPSBvZmZzZXREYXRlKC0xLCBjdXJzb3IpCiAgfQogIHJldHVybiBzdHJlYWsKfQoKZXhwb3J0IGZ1bmN0aW9uIHRvdGFsT2YoZGF0YTogQXBwRGF0YSwgaGFiaXRJZDogc3RyaW5nKTogbnVtYmVyIHsKICByZXR1cm4gZGF0YS5jaGVja0lucy5maWx0ZXIoKGMpID0+IGMuaGFiaXRJZCA9PT0gaGFiaXRJZCkubGVuZ3RoCn0KCmV4cG9ydCBmdW5jdGlvbiBtb250aFJhdGUoZGF0YTogQXBwRGF0YSwgaGFiaXRJZDogc3RyaW5nKTogeyBkb25lOiBudW1iZXI7IHRvdGFsOiBudW1iZXIgfSB7CiAgY29uc3Qgbm93ID0gbmV3IERhdGUoKQogIGNvbnN0IHByZWZpeCA9IG5vdy5nZXRGdWxsWWVhcigpICsgJy0nICsgcGFkKG5vdy5nZXRNb250aCgpICsgMSkgKyAnLScKICBjb25zdCBkb25lID0gZGF0YS5jaGVja0lucy5maWx0ZXIoKGMpID0+IGMuaGFiaXRJZCA9PT0gaGFiaXRJZCAmJiBjLmRhdGUuc3RhcnRzV2l0aChwcmVmaXgpKS5sZW5ndGgKICBjb25zdCB0b3RhbCA9IG5vdy5nZXREYXRlKCkKICByZXR1cm4geyBkb25lOiBNYXRoLm1pbihkb25lLCB0b3RhbCksIHRvdGFsIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIHRvdGFsQ2hlY2tJbkRheXMoZGF0YTogQXBwRGF0YSk6IG51bWJlciB7CiAgY29uc3Qgc2V0OiBSZWNvcmQ8c3RyaW5nLCBib29sZWFuPiA9IHt9CiAgZGF0YS5jaGVja0lucy5mb3JFYWNoKChjKSA9PiB7IHNldFtjLmRhdGVdID0gdHJ1ZSB9KQogIHJldHVybiBPYmplY3Qua2V5cyhzZXQpLmxlbmd0aAp9CgpleHBvcnQgZnVuY3Rpb24gZW5hYmxlZEhhYml0cyhkYXRhOiBBcHBEYXRhKTogSGFiaXRbXSB7CiAgcmV0dXJuIGRhdGEuaGFiaXRzLmZpbHRlcigoaCkgPT4gaC5zdGF0dXMgPT09IDEpCn0KCmV4cG9ydCBmdW5jdGlvbiBnZXRNb29kKGRhdGE6IEFwcERhdGEsIGRhdGU6IHN0cmluZyk6IE1vb2QgfCBudWxsIHsKICByZXR1cm4gZGF0YS5tb29kcy5maW5kKChtKSA9PiBtLmRhdGUgPT09IGRhdGUpIHx8IG51bGwKfQo=
+// 本地存储层：演示数据生成与读写（与小程序版本数据完全一致）
+import type { AppData, Habit, CheckIn, Mood, MoodConfig } from '@/types'
+import { formatDate, offsetDate, pad } from './date'
+
+export const STORAGE_KEY = 'strong_mood_data_v1'
+
+export const MOODS: MoodConfig[] = [
+  { level: 5, name: '开心', emoji: '😊', color: '#FFB74D', soft: '#FFF3E0' },
+  { level: 4, name: '平静', emoji: '🙂', color: '#81C784', soft: '#E8F5E9' },
+  { level: 3, name: '疲惫', emoji: '😔', color: '#90A4AE', soft: '#ECEFF1' },
+  { level: 2, name: '低落', emoji: '😞', color: '#7986CB', soft: '#E8EAF6' },
+  { level: 1, name: '焦虑', emoji: '😖', color: '#E57373', soft: '#FFEBEE' }
+]
+
+export const ICON_OPTIONS = ['📖', '💪', '💧', '🌙', '🍃', '☀️', '✏️', '🏃', '🎵', '❤️']
+export const COLOR_OPTIONS = ['#4CAF93', '#FFB74D', '#64B5F6', '#7986CB', '#81C784', '#E57373', '#90A4AE', '#BA68C8']
+
+export function uid(): string {
+  return Date.now().toString(36) + Math.random().toString(36).slice(2, 8)
+}
+
+function makeRandom(seed: number): () => number {
+  let s = seed >>> 0
+  return () => {
+    s = (s * 1664525 + 1013904223) >>> 0
+    return s / 4294967296
+  }
+}
+
+function pick(arr: number[], count: number, rand: () => number): number[] {
+  const copy = arr.slice()
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1))
+    const t = copy[i]; copy[i] = copy[j]; copy[j] = t
+  }
+  return copy.slice(0, count)
+}
+
+function range(start: number, end: number): number[] {
+  const arr: number[] = []
+  for (let i = start; i < end; i++) arr.push(i)
+  return arr
+}
+
+// 生成与原型一致的演示数据
+export function buildDemoData(): AppData {
+  const now = Date.now()
+  const rand = makeRandom(20261210)
+  const habits: Habit[] = [
+    { id: 'h1', name: '晨间阅读 20 分钟', icon: '📖', color: '#4CAF93', status: 1, createTime: now - 60 * 86400000, updateTime: now },
+    { id: 'h2', name: '运动 30 分钟', icon: '💪', color: '#FFB74D', status: 1, createTime: now - 60 * 86400000, updateTime: now },
+    { id: 'h3', name: '喝满 8 杯水', icon: '💧', color: '#64B5F6', status: 1, createTime: now - 60 * 86400000, updateTime: now },
+    { id: 'h4', name: '23:30 前入睡', icon: '🌙', color: '#7986CB', status: 1, createTime: now - 60 * 86400000, updateTime: now },
+    { id: 'h5', name: '冥想 10 分钟', icon: '🍃', color: '#81C784', status: 1, createTime: now - 60 * 86400000, updateTime: now }
+  ]
+
+  const checkIns: CheckIn[] = []
+  function addCheckIns(habitId: string, indices: number[]) {
+    indices.forEach((i) => {
+      checkIns.push({
+        id: uid(), habitId, date: offsetDate(-i),
+        createTime: now - i * 86400000, updateTime: now - i * 86400000
+      })
+    })
+  }
+
+  const readIdx = [0,1,2,3,4,5,6,7,8,9,10,11,12].concat(pick(range(13, 46), 28, rand))
+  const waterIdx = [0,1,2,3,5,7].concat(pick(range(10, 46), 25, rand))
+  const sportIdx = [2,5,8].concat(pick(range(10, 46), 18, rand))
+  const sleepIdx = [1,2,4,5,7,9].concat(pick(range(10, 46), 24, rand))
+  const meditateIdx = [3,4,6,8].concat(pick(range(10, 46), 20, rand))
+
+  addCheckIns('h1', readIdx)
+  addCheckIns('h2', sportIdx)
+  addCheckIns('h3', waterIdx)
+  addCheckIns('h4', sleepIdx)
+  addCheckIns('h5', meditateIdx)
+
+  const moods: Mood[] = []
+  function addMood(index: number, level: number, remark = '') {
+    moods.push({
+      id: uid(), date: offsetDate(-index), level, remark,
+      createTime: now - index * 86400000, updateTime: now - index * 86400000
+    })
+  }
+  addMood(9, 5, '月初状态不错')
+  addMood(8, 1, '')
+  addMood(7, 2, '有点累')
+  addMood(5, 5, '')
+  addMood(4, 5, '周末放松')
+  addMood(3, 3, '')
+  addMood(2, 5, '')
+  addMood(1, 4, '')
+  pick(range(10, 46), 29, rand).forEach((i) => addMood(i, 1 + Math.floor(rand() * 5), ''))
+
+  return {
+    habits, checkIns, moods,
+    account: { loggedIn: false, email: '' },
+    settings: { darkMode: false },
+    demo: true, version: 1
+  }
+}
+
+export function readData(): AppData {
+  try {
+    const raw = localStorage.getItem(STORAGE_KEY)
+    if (raw) {
+      const parsed = JSON.parse(raw) as AppData
+      if (parsed && Array.isArray(parsed.habits)) return parsed
+    }
+  } catch (e) { /* ignore */ }
+  const data = buildDemoData()
+  writeData(data)
+  return data
+}
+
+export function writeData(data: AppData): void {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(data))
+  } catch (e) { /* ignore */ }
+}
+
+// 统计方法
+export function isChecked(data: AppData, habitId: string, date: string): boolean {
+  return data.checkIns.some((c) => c.habitId === habitId && c.date === date)
+}
+
+export function streakOf(data: AppData, habitId: string): number {
+  const dates: Record<string, boolean> = {}
+  data.checkIns.forEach((c) => { if (c.habitId === habitId) dates[c.date] = true })
+  let cursor = formatDate(new Date())
+  if (!dates[cursor]) return 0
+  let streak = 0
+  while (dates[cursor]) {
+    streak++
+    cursor = offsetDate(-1, cursor)
+  }
+  return streak
+}
+
+export function totalOf(data: AppData, habitId: string): number {
+  return data.checkIns.filter((c) => c.habitId === habitId).length
+}
+
+export function monthRate(data: AppData, habitId: string): { done: number; total: number } {
+  const now = new Date()
+  const prefix = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-'
+  const done = data.checkIns.filter((c) => c.habitId === habitId && c.date.startsWith(prefix)).length
+  const total = now.getDate()
+  return { done: Math.min(done, total), total }
+}
+
+export function totalCheckInDays(data: AppData): number {
+  const set: Record<string, boolean> = {}
+  data.checkIns.forEach((c) => { set[c.date] = true })
+  return Object.keys(set).length
+}
+
+export function enabledHabits(data: AppData): Habit[] {
+  return data.habits.filter((h) => h.status === 1)
+}
+
+export function getMood(data: AppData, date: string): Mood | null {
+  return data.moods.find((m) => m.date === date) || null
+}

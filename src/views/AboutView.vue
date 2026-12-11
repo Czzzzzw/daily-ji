@@ -1,1 +1,46 @@
-PHNjcmlwdCBzZXR1cCBsYW5nPSJ0cyI+CmltcG9ydCB7IHVzZVJvdXRlciB9IGZyb20gJ3Z1ZS1yb3V0ZXInCmNvbnN0IHJvdXRlciA9IHVzZVJvdXRlcigpCgpjb25zdCBzZWN0aW9ucyA9IFsKICB7IHRpdGxlOiAn5YWz5LqO5pel5bi457qqJywgY29udGVudDogJ+aXpeW4uOe6quaYr+S4gOasvuS9jui0n+aLheOAgemrmOmakOengeeahOS4quS6uuaXpeW4uOiusOW9leW3peWFt++8jOW4ruWKqeS9oOavj+aXpeWujOaIkOS5oOaDr+aJk+WNoeS4juW/g+aDheiusOW9leOAguW9k+WJjeS4uua8lOekuueJiOacrOOAgicgfSwKICB7IHRpdGxlOiAn5pWw5o2u5a2Y5YKoJywgY29udGVudDogJ+aJgOacieS5oOaDr+OAgeaJk+WNoeS4juW/g+aDheiusOW9lem7mOiupOS7heS/neWtmOWcqOacrOacuua1j+iniOWZqOS4re+8jOS4jeS8muS4iuS8oOacjeWKoeWZqOOAguivt+WLv+a4hemZpOa1j+iniOWZqOaVsOaNru+8jOS7peWFjeaVsOaNruS4ouWkseOAgicgfSwKICB7IHRpdGxlOiAn5LqR56uv5ZCM5q2lJywgY29udGVudDogJ+W9k+WJjeeJiOacrOS4reeahOeZu+W9leS4juS6keerr+WQjOatpeWdh+S4uuS6pOS6kua8lOekuu+8jOS4jei/nuaOpeecn+WunuWQjuerr+OAguWmgumcgOWkmuiuvuWkh+WQjOatpe+8jOivt+acn+W+heWQjue7reato+W8j+eJiOacrOOAgicgfSwKICB7IHRpdGxlOiAn6ZqQ56eB6K+05piOJywgY29udGVudDogJ+aIkeS7rOS4jeaUtumbhuS7u+S9leS4quS6uuS/oeaBr++8jOS4jeS9v+eUqOaVsOaNruWIhuaekOaIluW5v+WRiiBTREvjgILlr7zlh7ov5a+85YWl5pWw5o2u5a6M5YWo5Zyo5pys5Zyw5a6M5oiQ44CCJyB9Cl0KPC9zY3JpcHQ+Cgo8dGVtcGxhdGU+CiAgPGRpdiBjbGFzcz0iYWJvdXQtdmlldyI+CiAgICA8aGVhZGVyIGNsYXNzPSJoZWFkZXIiPgogICAgICA8YnV0dG9uIGNsYXNzPSJiYWNrLWJ0biIgQGNsaWNrPSJyb3V0ZXIuYmFjaygpIj7igLk8L2J1dHRvbj4KICAgICAgPHNwYW4gY2xhc3M9ImhlYWRlci10aXRsZSI+5YWz5LqO5LiO6ZqQ56eB6K+05piOPC9zcGFuPgogICAgPC9oZWFkZXI+CiAgICA8bWFpbiBjbGFzcz0iY29udGVudCI+CiAgICAgIDxkaXYgY2xhc3M9ImJyYW5kIj4KICAgICAgICA8ZGl2IGNsYXNzPSJicmFuZC1sb2dvIj7wn4y/PC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0iYnJhbmQtbmFtZSI+5pel5bi457qqPC9kaXY+CiAgICAgICAgPGRpdiBjbGFzcz0iYnJhbmQtdmVyIj7niYjmnKwgMS4wIMK3IOa8lOekuueJiDwvZGl2PgogICAgICA8L2Rpdj4KICAgICAgPGRpdiB2LWZvcj0icyBpbiBzZWN0aW9ucyIgOmtleT0icy50aXRsZSIgY2xhc3M9ImNhcmQgc2VjdGlvbiI+CiAgICAgICAgPGRpdiBjbGFzcz0ic2VjdGlvbi10aXRsZSI+e3sgcy50aXRsZSB9fTwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9InNlY3Rpb24tY29udGVudCI+e3sgcy5jb250ZW50IH19PC9kaXY+CiAgICAgIDwvZGl2PgogICAgPC9tYWluPgogIDwvZGl2Pgo8L3RlbXBsYXRlPgoKPHN0eWxlIHNjb3BlZD4KLmFib3V0LXZpZXcgeyBtaW4taGVpZ2h0OiAxMDB2aDsgYmFja2dyb3VuZDogdmFyKC0tYmcpOyB9Ci5oZWFkZXIgeyBkaXNwbGF5OiBmbGV4OyBhbGlnbi1pdGVtczogY2VudGVyOyBnYXA6IDEwcHg7IHBhZGRpbmc6IDE0cHggMTZweDsgYmFja2dyb3VuZDogdmFyKC0tY2FyZCk7IGJvcmRlci1ib3R0b206IDFweCBzb2xpZCB2YXIoLS1ib3JkZXIpOyB9Ci5iYWNrLWJ0biB7IGJhY2tncm91bmQ6IHRyYW5zcGFyZW50OyBib3JkZXI6IG5vbmU7IGZvbnQtc2l6ZTogMjZweDsgY29sb3I6IHZhcigtLXRleHQtMik7IHBhZGRpbmc6IDAgNHB4OyB9Ci5oZWFkZXItdGl0bGUgeyBmb250LXNpemU6IDE3cHg7IGZvbnQtd2VpZ2h0OiA3MDA7IGNvbG9yOiB2YXIoLS10ZXh0LTEpOyB9Ci5jb250ZW50IHsgcGFkZGluZzogMjRweCAxNnB4OyB9Ci5icmFuZCB7IHRleHQtYWxpZ246IGNlbnRlcjsgbWFyZ2luLWJvdHRvbTogMjRweDsgfQouYnJhbmQtbG9nbyB7IGZvbnQtc2l6ZTogNDZweDsgfQouYnJhbmQtbmFtZSB7IGZvbnQtc2l6ZTogMjBweDsgZm9udC13ZWlnaHQ6IDgwMDsgY29sb3I6IHZhcigtLXRleHQtMSk7IG1hcmdpbi10b3A6IDhweDsgfQouYnJhbmQtdmVyIHsgZm9udC1zaXplOiAxMXB4OyBjb2xvcjogdmFyKC0tdGV4dC0zKTsgbWFyZ2luLXRvcDogNHB4OyB9Ci5zZWN0aW9uIHsgcGFkZGluZzogMTZweDsgbWFyZ2luLWJvdHRvbTogMTBweDsgfQouc2VjdGlvbi10aXRsZSB7IGZvbnQtc2l6ZTogMTRweDsgZm9udC13ZWlnaHQ6IDcwMDsgY29sb3I6IHZhcigtLXRleHQtMSk7IG1hcmdpbi1ib3R0b206IDdweDsgfQouc2VjdGlvbi1jb250ZW50IHsgZm9udC1zaXplOiAxM3B4OyBjb2xvcjogdmFyKC0tdGV4dC0yKTsgbGluZS1oZWlnaHQ6IDEuNzsgfQo8L3N0eWxlPgo=
+<script setup lang="ts">
+import { useRouter } from 'vue-router'
+const router = useRouter()
+
+const sections = [
+  { title: '关于日常纪', content: '日常纪是一款低负担、高隐私的个人日常记录工具，帮助你每日完成习惯打卡与心情记录。当前为演示版本。' },
+  { title: '数据存储', content: '所有习惯、打卡与心情记录默认仅保存在本机浏览器中，不会上传服务器。请勿清除浏览器数据，以免数据丢失。' },
+  { title: '云端同步', content: '当前版本中的登录与云端同步均为交互演示，不连接真实后端。如需多设备同步，请期待后续正式版本。' },
+  { title: '隐私说明', content: '我们不收集任何个人信息，不使用数据分析或广告 SDK。导出/导入数据完全在本地完成。' }
+]
+</script>
+
+<template>
+  <div class="about-view">
+    <header class="header">
+      <button class="back-btn" @click="router.back()">‹</button>
+      <span class="header-title">关于与隐私说明</span>
+    </header>
+    <main class="content">
+      <div class="brand">
+        <div class="brand-logo">🌿</div>
+        <div class="brand-name">日常纪</div>
+        <div class="brand-ver">版本 1.0 · 演示版</div>
+      </div>
+      <div v-for="s in sections" :key="s.title" class="card section">
+        <div class="section-title">{{ s.title }}</div>
+        <div class="section-content">{{ s.content }}</div>
+      </div>
+    </main>
+  </div>
+</template>
+
+<style scoped>
+.about-view { min-height: 100vh; background: var(--bg); }
+.header { display: flex; align-items: center; gap: 10px; padding: 14px 16px; background: var(--card); border-bottom: 1px solid var(--border); }
+.back-btn { background: transparent; border: none; font-size: 26px; color: var(--text-2); padding: 0 4px; }
+.header-title { font-size: 17px; font-weight: 700; color: var(--text-1); }
+.content { padding: 24px 16px; }
+.brand { text-align: center; margin-bottom: 24px; }
+.brand-logo { font-size: 46px; }
+.brand-name { font-size: 20px; font-weight: 800; color: var(--text-1); margin-top: 8px; }
+.brand-ver { font-size: 11px; color: var(--text-3); margin-top: 4px; }
+.section { padding: 16px; margin-bottom: 10px; }
+.section-title { font-size: 14px; font-weight: 700; color: var(--text-1); margin-bottom: 7px; }
+.section-content { font-size: 13px; color: var(--text-2); line-height: 1.7; }
+</style>

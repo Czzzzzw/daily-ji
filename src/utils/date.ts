@@ -1,1 +1,74 @@
-Ly8g5pel5pyf5bel5YW377ya57uf5LiA5L2/55So5pys5Zyw5pe25Yy6CmNvbnN0IFdFRUtfTkFNRVMgPSBbJ+aYn+acn+aXpScsICfmmJ/mnJ/kuIAnLCAn5pif5pyf5LqMJywgJ+aYn+acn+S4iScsICfmmJ/mnJ/lm5snLCAn5pif5pyf5LqUJywgJ+aYn+acn+WFrSddCgpleHBvcnQgZnVuY3Rpb24gcGFkKG46IG51bWJlcik6IHN0cmluZyB7CiAgcmV0dXJuIG4gPCAxMCA/ICcwJyArIG4gOiAnJyArIG4KfQoKZXhwb3J0IGZ1bmN0aW9uIGZvcm1hdERhdGUoZGF0ZTogRGF0ZSB8IG51bWJlcik6IHN0cmluZyB7CiAgY29uc3QgZCA9IGRhdGUgaW5zdGFuY2VvZiBEYXRlID8gZGF0ZSA6IG5ldyBEYXRlKGRhdGUpCiAgcmV0dXJuIGQuZ2V0RnVsbFllYXIoKSArICctJyArIHBhZChkLmdldE1vbnRoKCkgKyAxKSArICctJyArIHBhZChkLmdldERhdGUoKSkKfQoKZXhwb3J0IGZ1bmN0aW9uIHBhcnNlRGF0ZShzdHI6IHN0cmluZyk6IERhdGUgewogIGNvbnN0IHBhcnRzID0gc3RyLnNwbGl0KCctJykKICByZXR1cm4gbmV3IERhdGUoTnVtYmVyKHBhcnRzWzBdKSwgTnVtYmVyKHBhcnRzWzFdKSAtIDEsIE51bWJlcihwYXJ0c1syXSkpCn0KCmV4cG9ydCBmdW5jdGlvbiBvZmZzZXREYXRlKGRheXM6IG51bWJlciwgYmFzZT86IHN0cmluZyk6IHN0cmluZyB7CiAgY29uc3QgZCA9IGJhc2UgPyBwYXJzZURhdGUoYmFzZSkgOiBuZXcgRGF0ZSgpCiAgZC5zZXREYXRlKGQuZ2V0RGF0ZSgpICsgZGF5cykKICByZXR1cm4gZm9ybWF0RGF0ZShkKQp9CgpleHBvcnQgZnVuY3Rpb24gd2Vla05hbWUoZGF0ZVN0cjogc3RyaW5nKTogc3RyaW5nIHsKICByZXR1cm4gV0VFS19OQU1FU1twYXJzZURhdGUoZGF0ZVN0cikuZ2V0RGF5KCldCn0KCmV4cG9ydCBmdW5jdGlvbiBncmVldGluZygpOiBzdHJpbmcgewogIGNvbnN0IGggPSBuZXcgRGF0ZSgpLmdldEhvdXJzKCkKICBpZiAoaCA8IDYpIHJldHVybiAn5aSc5rex5LqGJwogIGlmIChoIDwgMTEpIHJldHVybiAn5pep5LiK5aW9JwogIGlmIChoIDwgMTQpIHJldHVybiAn5Lit5Y2I5aW9JwogIGlmIChoIDwgMTgpIHJldHVybiAn5LiL5Y2I5aW9JwogIHJldHVybiAn5pma5LiK5aW9Jwp9CgpleHBvcnQgZnVuY3Rpb24gZGF0ZUhlYWRpbmcoZGF0ZVN0cjogc3RyaW5nKTogc3RyaW5nIHsKICBjb25zdCBkID0gcGFyc2VEYXRlKGRhdGVTdHIpCiAgcmV0dXJuIChkLmdldE1vbnRoKCkgKyAxKSArICfmnIgnICsgZC5nZXREYXRlKCkgKyAn5pelIMK3ICcgKyBXRUVLX05BTUVTW2QuZ2V0RGF5KCldCn0KCi8vIOeUn+aIkOaciOWOhue9keagvO+8muWRqOS4gOS4uui1t+eCue+8jOihpem9kOS4uiA0MiDmoLwKZXhwb3J0IGludGVyZmFjZSBSYXdDZWxsIHsKICBkYXRlOiBzdHJpbmcKICBkYXk6IG51bWJlcgogIGN1cnJlbnQ6IGJvb2xlYW4KICBmdXR1cmU6IGJvb2xlYW4KfQoKZXhwb3J0IGZ1bmN0aW9uIGJ1aWxkTW9udGhHcmlkKHllYXI6IG51bWJlciwgbW9udGg6IG51bWJlcik6IFJhd0NlbGxbXSB7CiAgY29uc3QgZmlyc3QgPSBuZXcgRGF0ZSh5ZWFyLCBtb250aCAtIDEsIDEpCiAgY29uc3QgZmlyc3RXZWVrZGF5ID0gKGZpcnN0LmdldERheSgpICsgNikgJSA3CiAgY29uc3QgZGF5c0luTW9udGggPSBuZXcgRGF0ZSh5ZWFyLCBtb250aCwgMCkuZ2V0RGF0ZSgpCiAgY29uc3QgcHJldkRheXMgPSBuZXcgRGF0ZSh5ZWFyLCBtb250aCAtIDEsIDApLmdldERhdGUoKQogIGNvbnN0IGNlbGxzOiBSYXdDZWxsW10gPSBbXQogIGZvciAobGV0IGkgPSAwOyBpIDwgZmlyc3RXZWVrZGF5OyBpKyspIHsKICAgIGNlbGxzLnB1c2goewogICAgICBkYXRlOiBmb3JtYXREYXRlKG5ldyBEYXRlKHllYXIsIG1vbnRoIC0gMiwgcHJldkRheXMgLSBmaXJzdFdlZWtkYXkgKyAxICsgaSkpLAogICAgICBkYXk6IHByZXZEYXlzIC0gZmlyc3RXZWVrZGF5ICsgMSArIGksCiAgICAgIGN1cnJlbnQ6IGZhbHNlLAogICAgICBmdXR1cmU6IGZhbHNlCiAgICB9KQogIH0KICBjb25zdCB0b2RheSA9IGZvcm1hdERhdGUobmV3IERhdGUoKSkKICBmb3IgKGxldCBkID0gMTsgZCA8PSBkYXlzSW5Nb250aDsgZCsrKSB7CiAgICBjb25zdCBkcyA9IGZvcm1hdERhdGUobmV3IERhdGUoeWVhciwgbW9udGggLSAxLCBkKSkKICAgIGNlbGxzLnB1c2goeyBkYXRlOiBkcywgZGF5OiBkLCBjdXJyZW50OiB0cnVlLCBmdXR1cmU6IGRzID4gdG9kYXkgfSkKICB9CiAgY29uc3QgbmV4dENvdW50ID0gNDIgLSBjZWxscy5sZW5ndGgKICBmb3IgKGxldCBpID0gMTsgaSA8PSBuZXh0Q291bnQ7IGkrKykgewogICAgY2VsbHMucHVzaCh7IGRhdGU6IGZvcm1hdERhdGUobmV3IERhdGUoeWVhciwgbW9udGgsIGkpKSwgZGF5OiBpLCBjdXJyZW50OiBmYWxzZSwgZnV0dXJlOiB0cnVlIH0pCiAgfQogIHJldHVybiBjZWxscwp9Cg==
+// 日期工具：统一使用本地时区
+const WEEK_NAMES = ['星期日', '星期一', '星期二', '星期三', '星期四', '星期五', '星期六']
+
+export function pad(n: number): string {
+  return n < 10 ? '0' + n : '' + n
+}
+
+export function formatDate(date: Date | number): string {
+  const d = date instanceof Date ? date : new Date(date)
+  return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate())
+}
+
+export function parseDate(str: string): Date {
+  const parts = str.split('-')
+  return new Date(Number(parts[0]), Number(parts[1]) - 1, Number(parts[2]))
+}
+
+export function offsetDate(days: number, base?: string): string {
+  const d = base ? parseDate(base) : new Date()
+  d.setDate(d.getDate() + days)
+  return formatDate(d)
+}
+
+export function weekName(dateStr: string): string {
+  return WEEK_NAMES[parseDate(dateStr).getDay()]
+}
+
+export function greeting(): string {
+  const h = new Date().getHours()
+  if (h < 6) return '夜深了'
+  if (h < 11) return '早上好'
+  if (h < 14) return '中午好'
+  if (h < 18) return '下午好'
+  return '晚上好'
+}
+
+export function dateHeading(dateStr: string): string {
+  const d = parseDate(dateStr)
+  return (d.getMonth() + 1) + '月' + d.getDate() + '日 · ' + WEEK_NAMES[d.getDay()]
+}
+
+// 生成月历网格：周一为起点，补齐为 42 格
+export interface RawCell {
+  date: string
+  day: number
+  current: boolean
+  future: boolean
+}
+
+export function buildMonthGrid(year: number, month: number): RawCell[] {
+  const first = new Date(year, month - 1, 1)
+  const firstWeekday = (first.getDay() + 6) % 7
+  const daysInMonth = new Date(year, month, 0).getDate()
+  const prevDays = new Date(year, month - 1, 0).getDate()
+  const cells: RawCell[] = []
+  for (let i = 0; i < firstWeekday; i++) {
+    cells.push({
+      date: formatDate(new Date(year, month - 2, prevDays - firstWeekday + 1 + i)),
+      day: prevDays - firstWeekday + 1 + i,
+      current: false,
+      future: false
+    })
+  }
+  const today = formatDate(new Date())
+  for (let d = 1; d <= daysInMonth; d++) {
+    const ds = formatDate(new Date(year, month - 1, d))
+    cells.push({ date: ds, day: d, current: true, future: ds > today })
+  }
+  const nextCount = 42 - cells.length
+  for (let i = 1; i <= nextCount; i++) {
+    cells.push({ date: formatDate(new Date(year, month, i)), day: i, current: false, future: true })
+  }
+  return cells
+}

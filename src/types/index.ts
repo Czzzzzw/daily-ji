@@ -1,1 +1,69 @@
-Ly8g5Lia5Yqh57G75Z6L5a6a5LmJ77yI5LiO5Lqn5ZOB6K6+6K6h5paH5qGjIFYyLjAg56ysIDUg56ug5a+55bqU77yJCgpleHBvcnQgaW50ZXJmYWNlIEhhYml0IHsKICBpZDogc3RyaW5nCiAgbmFtZTogc3RyaW5nCiAgaWNvbjogc3RyaW5nCiAgY29sb3I6IHN0cmluZwogIHN0YXR1czogbnVtYmVyIC8vIDEg5ZCv55SoIDAg56aB55SoCiAgY3JlYXRlVGltZTogbnVtYmVyCiAgdXBkYXRlVGltZTogbnVtYmVyCn0KCmV4cG9ydCBpbnRlcmZhY2UgQ2hlY2tJbiB7CiAgaWQ6IHN0cmluZwogIGhhYml0SWQ6IHN0cmluZwogIGRhdGU6IHN0cmluZyAvLyBZWVlZLU1NLURECiAgY3JlYXRlVGltZTogbnVtYmVyCiAgdXBkYXRlVGltZTogbnVtYmVyCn0KCmV4cG9ydCBpbnRlcmZhY2UgTW9vZCB7CiAgaWQ6IHN0cmluZwogIGRhdGU6IHN0cmluZyAvLyBZWVlZLU1NLURECiAgbGV2ZWw6IG51bWJlciAvLyAxLTUKICByZW1hcms6IHN0cmluZwogIGNyZWF0ZVRpbWU6IG51bWJlcgogIHVwZGF0ZVRpbWU6IG51bWJlcgp9CgpleHBvcnQgaW50ZXJmYWNlIEFjY291bnQgewogIGxvZ2dlZEluOiBib29sZWFuCiAgZW1haWw6IHN0cmluZwp9CgpleHBvcnQgaW50ZXJmYWNlIFNldHRpbmdzIHsKICBkYXJrTW9kZTogYm9vbGVhbgp9CgpleHBvcnQgaW50ZXJmYWNlIEFwcERhdGEgewogIGhhYml0czogSGFiaXRbXQogIGNoZWNrSW5zOiBDaGVja0luW10KICBtb29kczogTW9vZFtdCiAgYWNjb3VudDogQWNjb3VudAogIHNldHRpbmdzOiBTZXR0aW5ncwogIGRlbW86IGJvb2xlYW4KICB2ZXJzaW9uOiBudW1iZXIKfQoKZXhwb3J0IGludGVyZmFjZSBNb29kQ29uZmlnIHsKICBsZXZlbDogbnVtYmVyCiAgbmFtZTogc3RyaW5nCiAgZW1vamk6IHN0cmluZwogIGNvbG9yOiBzdHJpbmcKICBzb2Z0OiBzdHJpbmcKfQoKZXhwb3J0IGludGVyZmFjZSBEYXlDZWxsIHsKICBkYXRlOiBzdHJpbmcKICBkYXk6IG51bWJlcgogIGN1cnJlbnQ6IGJvb2xlYW4KICBmdXR1cmU6IGJvb2xlYW4KICBpc1RvZGF5OiBib29sZWFuCiAgY291bnQ6IG51bWJlcgogIGRvdHM6IG51bWJlcltdCiAgZXh0cmE6IG51bWJlcgogIGxldmVsOiBudW1iZXIKICBtb29kQ29sb3I6IHN0cmluZwogIG1vb2RTb2Z0OiBzdHJpbmcKfQo=
+// 业务类型定义（与产品设计文档 V2.0 第 5 章对应）
+
+export interface Habit {
+  id: string
+  name: string
+  icon: string
+  color: string
+  status: number // 1 启用 0 禁用
+  createTime: number
+  updateTime: number
+}
+
+export interface CheckIn {
+  id: string
+  habitId: string
+  date: string // YYYY-MM-DD
+  createTime: number
+  updateTime: number
+}
+
+export interface Mood {
+  id: string
+  date: string // YYYY-MM-DD
+  level: number // 1-5
+  remark: string
+  createTime: number
+  updateTime: number
+}
+
+export interface Account {
+  loggedIn: boolean
+  email: string
+}
+
+export interface Settings {
+  darkMode: boolean
+}
+
+export interface AppData {
+  habits: Habit[]
+  checkIns: CheckIn[]
+  moods: Mood[]
+  account: Account
+  settings: Settings
+  demo: boolean
+  version: number
+}
+
+export interface MoodConfig {
+  level: number
+  name: string
+  emoji: string
+  color: string
+  soft: string
+}
+
+export interface DayCell {
+  date: string
+  day: number
+  current: boolean
+  future: boolean
+  isToday: boolean
+  count: number
+  dots: number[]
+  extra: number
+  level: number
+  moodColor: string
+  moodSoft: string
+}
