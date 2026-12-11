@@ -109,9 +109,19 @@ export function readData(): AppData {
       if (parsed && Array.isArray(parsed.habits)) return parsed
     }
   } catch (e) { /* ignore */ }
-  const data = buildDemoData()
+  // 首次访问：空数据启动，不预置任何演示数据
+  const data = emptyData()
   writeData(data)
   return data
+}
+
+export function emptyData(): AppData {
+  return {
+    habits: [], checkIns: [], moods: [],
+    account: { loggedIn: false, email: '' },
+    settings: { darkMode: false },
+    demo: false, version: 1
+  }
 }
 
 export function writeData(data: AppData): void {

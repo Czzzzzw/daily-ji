@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ref } from 'vue'
 import { MOODS } from '@/utils/storage'
 
 const props = withDefaults(defineProps<{
@@ -16,12 +17,23 @@ const emit = defineEmits<{
   'update:remark': [value: string]
 }>()
 
+const saved = ref(false)
+let timer: ReturnType<typeof setTimeout> | null = null
+
+function flashSaved() {
+  saved.value = true
+  if (timer) clearTimeout(timer)
+  timer = setTimeout(() => { saved.value = false }, 1800)
+}
+
 function select(level: number) {
   emit('update:modelValue', props.modelValue === level ? 0 : level)
+  flashSaved()
 }
 
 function onInput(e: Event) {
   emit('update:remark', (e.target as HTMLTextAreaElement).value)
+  flashSaved()
 }
 </script>
 
@@ -54,6 +66,10 @@ function onInput(e: Event) {
       />
       <span v-else class="remark-readonly">{{ remark || '暂无备注' }}</span>
       <span class="counter">{{ remark.length }}/200</span>
+    </div>
+    <div v-if="editable" class="save-hint">
+      <span v-if="saved" class="saved">✓ 已自动保存</span>
+      <span v-else class="idle">选择心情或输入内容后自动保存，无需提交</span>
     </div>
   </div>
 </template>
@@ -88,4 +104,7 @@ function onInput(e: Event) {
 .remark-input::placeholder { color: var(--text-3); }
 .remark-readonly { color: var(--text-2); }
 .counter { position: absolute; right: 10px; bottom: 6px; font-size: 11px; color: var(--text-3); }
+.save-hint { margin-top: 8px; font-size: 11px; line-height: 1.4; padding: 0 2px; }
+.save-hint .saved { color: var(--primary); font-weight: 600; }
+.save-hint .idle { color: var(--text-3); }
 </style>

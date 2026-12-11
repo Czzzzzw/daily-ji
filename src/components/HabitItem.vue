@@ -1,12 +1,16 @@
 <script setup lang="ts">
 import type { Habit } from '@/types'
 
-defineProps<{
+// 注意：Boolean 类型的 prop 未传入时会被 Vue 转为 false，
+// 因此必须用 withDefaults 显式声明默认值 true，否则按钮永远不渲染
+withDefaults(defineProps<{
   habit: Habit
   checked: boolean
   subtitle: string
   showCheck?: boolean
-}>()
+}>(), {
+  showCheck: true
+})
 
 const emit = defineEmits<{ toggle: [] }>()
 </script>
@@ -19,10 +23,13 @@ const emit = defineEmits<{ toggle: [] }>()
       <span class="habit-subtitle">{{ subtitle }}</span>
     </div>
     <div
-      v-if="showCheck !== false"
+      v-if="showCheck"
       class="check-btn"
       :class="{ checked }"
       :style="checked ? { background: habit.color, borderColor: habit.color } : {}"
+      :aria-label="checked ? '取消打卡' : '打卡'"
+      role="checkbox"
+      :aria-checked="checked"
     >
       <span v-if="checked" class="check-mark">✓</span>
     </div>
@@ -52,11 +59,13 @@ const emit = defineEmits<{ toggle: [] }>()
 .habit-subtitle { font-size: 12px; color: var(--text-3); margin-top: 2px; }
 .check-btn {
   width: 34px; height: 34px; border-radius: 50%;
-  border: 2px solid var(--border);
+  border: 2px solid var(--check-border);
+  background: transparent;
   display: flex; align-items: center; justify-content: center;
-  flex-shrink: 0; margin-left: 10px; transition: transform 0.12s;
+  flex-shrink: 0; margin-left: 10px;
+  transition: transform 0.12s, border-color 0.15s, background 0.15s;
 }
 .check-btn:active { transform: scale(0.88); }
-.check-btn.checked { border-width: 0; }
+.check-btn.checked { border-width: 2px; }
 .check-mark { color: #fff; font-size: 19px; font-weight: 700; }
 </style>

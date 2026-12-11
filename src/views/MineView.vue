@@ -85,6 +85,7 @@ function onMenu(key: string) {
     case 'export': exportJson(); break
     case 'import': importJson(); break
     case 'clear': askConfirm('清空所有数据？', '所有习惯、打卡与心情记录将被清除，此操作不可恢复。', '清空', true, 'clear'); break
+    case 'demo': askConfirm('载入演示数据？', '将载入 5 个示例习惯及历史打卡、心情记录，并覆盖当前本地数据。', '载入', false, 'demo'); break
     case 'about': router.push('/about'); break
     case 'desktop': alert('在浏览器中通过菜单「安装应用 / 添加到主屏幕」即可快速访问。'); break
   }
@@ -97,17 +98,13 @@ function onDarkChange(e: Event) {
 function onConfirm() {
   if (pendingAction.value === 'clear') store.clearAll()
   else if (pendingAction.value === 'import') store.importData(pendingPayload.value)
+  else if (pendingAction.value === 'demo') store.resetDemo()
   confirmShow.value = false
 }
 </script>
 
 <template>
   <div class="mine-view">
-    <header class="header">
-      <div class="header-sub">账号与数据</div>
-      <div class="header-title">我的</div>
-    </header>
-
     <main class="content">
       <div class="card account-card" @click="onAccountTap">
         <div class="avatar">👤</div>
@@ -150,6 +147,7 @@ function onConfirm() {
         <div class="card menu-card">
           <div class="menu-row" @click="onMenu('export')"><span class="menu-icon blue">⬇️</span><span class="menu-text">导出 JSON</span><span class="chevron">›</span></div>
           <div class="menu-row" @click="onMenu('import')"><span class="menu-icon orange">📥</span><span class="menu-text">导入 JSON</span><span class="menu-hint">全量覆盖</span><span class="chevron">›</span></div>
+          <div class="menu-row" @click="onMenu('demo')"><span class="menu-icon green">✨</span><span class="menu-text">载入演示数据</span><span class="menu-hint">示例数据</span><span class="chevron">›</span></div>
           <div class="menu-row" @click="onMenu('clear')"><span class="menu-icon red">🗑️</span><span class="menu-text danger-text">清空所有数据</span><span class="chevron">›</span></div>
         </div>
       </div>
@@ -179,10 +177,7 @@ function onConfirm() {
 
 <style scoped>
 .mine-view { min-height: 100vh; background: var(--bg); padding-bottom: 70px; }
-.header { padding: 16px 20px 12px; }
-.header-sub { font-size: 12px; color: var(--text-3); }
-.header-title { font-size: 26px; font-weight: 800; color: var(--text-1); margin-top: 2px; }
-.content { padding: 4px 16px 20px; }
+.content { padding: 16px 16px 20px; }
 .account-card { display: flex; align-items: center; padding: 16px 14px; margin-bottom: 10px; cursor: pointer; }
 .avatar { width: 46px; height: 46px; border-radius: 50%; background: var(--primary-soft); display: flex; align-items: center; justify-content: center; font-size: 22px; margin-right: 12px; flex-shrink: 0; }
 .account-info { flex: 1; min-width: 0; }

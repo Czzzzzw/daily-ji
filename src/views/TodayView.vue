@@ -10,19 +10,21 @@ import MoodPicker from '@/components/MoodPicker.vue'
 const store = useDataStore()
 const router = useRouter()
 
-const moodLevel = computed({
-  get: () => store.moodOf(store.today)?.level || 0,
-  set: (level: number) => {
-    if (level === 0) store.removeMood(store.today)
-    else store.setMood(store.today, level, remark.value)
-  }
-})
-const remark = computed({
-  get: () => store.moodOf(store.today)?.remark || '',
-  set: (value: string) => {
-    if (moodLevel.value > 0) store.setMood(store.today, moodLevel.value, value)
-  }
-})
+// 心情与备注用本地状态，避免「先打字后选心情」时文字被 store 空值覆盖
+const moodLevel = ref(store.moodOf(store.today)?.level || 0)
+const remark = ref(store.moodOf(store.today)?.remark || '')
+
+function onMoodChange(level: number) {
+  moodLevel.value = level
+  if (level === 0) store.removeMood(store.today)
+  else store.setMood(store.today, level, remark.value)
+}
+
+function onRemarkChange(value: string) {
+  remark.value = value
+  // 未选心情时先保留在输入框，选中后再一并保存
+  if (moodLevel.value > 0) store.setMood(store.today, moodLevel.value, value)
+}
 
 const habitList = computed(() => store.habits.map((h) => {
   const checked = store.checked(h.id, store.today)
@@ -117,7 +119,10 @@ function onTouchEnd() {
           <span class="subtle">选一个最接近的</span>
         </div>
         <div class="card mood-card">
-          <MoodPicker v-model="moodLevel" v-model:remark="remark" />
+          <MoodPicker
+            :model-value="moodLevel" :remark="remark"
+            @update:model-value="onMoodChange" @update:remark="onRemarkChange"
+          />
         </div>
       </section>
 
